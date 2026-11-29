@@ -1,0 +1,41 @@
+﻿test,cresta_id,lob,factor,result_TIV,change_pct,interpretation
+P01_premium_change,IRL_CE,COMMERCIAL,0.9,10572346944.041447,3.6269430051813156,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_CE,COMMERCIAL,1.0,10202314800.999998,0.0,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_CE,COMMERCIAL,1.1,9857308986.473427,-3.3816425120773097,Synthetic sensitivity only; not change to official PERILS data
+P02_effect_given_P01,IRL_CE,COMMERCIAL,(P02|P01),-62656717.68628883,,"Output sensitivity, not economic contribution"
+P02_effect_given_P01_P03,IRL_CE,COMMERCIAL,"(P02|P01,P03)",-140524795.41695976,,"Output sensitivity, not economic contribution"
+P01_premium_change,IRL_CE,RESIDENTIAL,0.9,10255630343.298973,3.0927835051546504,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_CE,RESIDENTIAL,1.0,9947961433.000004,0.0,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_CE,RESIDENTIAL,1.1,9658214983.495152,-2.9126213592232775,Synthetic sensitivity only; not change to official PERILS data
+P02_effect_given_P01,IRL_CE,RESIDENTIAL,(P02|P01),534242176.9584179,,"Output sensitivity, not economic contribution"
+P02_effect_given_P01_P03,IRL_CE,RESIDENTIAL,"(P02|P01,P03)",605160977.8690205,,"Output sensitivity, not economic contribution"
+P01_premium_change,IRL_CN,COMMERCIAL,0.9,5530736441.450776,3.62694300518136,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_CN,COMMERCIAL,1.0,5337160665.999998,0.0,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_CN,COMMERCIAL,1.1,5156676971.980675,-3.3816425120772875,Synthetic sensitivity only; not change to official PERILS data
+P02_effect_given_P01,IRL_CN,COMMERCIAL,(P02|P01),-32777754.423256874,,"Output sensitivity, not economic contribution"
+P02_effect_given_P01_P03,IRL_CN,COMMERCIAL,"(P02|P01,P03)",-73513062.99856377,,"Output sensitivity, not economic contribution"
+P01_premium_change,IRL_CN,RESIDENTIAL,0.9,6031398767.010311,3.092783505154628,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_CN,RESIDENTIAL,1.0,5850456804.000002,0.0,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_CN,RESIDENTIAL,1.1,5680055149.5145645,-2.912621359223311,Synthetic sensitivity only; not change to official PERILS data
+P02_effect_given_P01,IRL_CN,RESIDENTIAL,(P02|P01),314191083.29087734,,"Output sensitivity, not economic contribution"
+P02_effect_given_P01_P03,IRL_CN,RESIDENTIAL,"(P02|P01,P03)",355898862.7302551,,"Output sensitivity, not economic contribution"
+P01_premium_change,IRL_D,COMMERCIAL,0.9,118547363151.2953,3.62694300518136,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_D,COMMERCIAL,1.0,114398205440.99995,0.0,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_D,COMMERCIAL,1.1,110529667092.7536,-3.3816425120772764,Synthetic sensitivity only; not change to official PERILS data
+P02_effect_given_P01,IRL_D,COMMERCIAL,(P02|P01),-702567623.323288,,"Output sensitivity, not economic contribution"
+P02_effect_given_P01_P03,IRL_D,COMMERCIAL,"(P02|P01,P03)",-1575699704.3541565,,"Output sensitivity, not economic contribution"
+P01_premium_change,IRL_D,RESIDENTIAL,0.9,106773134335.05159,3.0927835051546504,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_D,RESIDENTIAL,1.0,103569940305.00003,0.0,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_D,RESIDENTIAL,1.1,100553340101.94179,-2.9126213592232886,Synthetic sensitivity only; not change to official PERILS data
+P02_effect_given_P01,IRL_D,RESIDENTIAL,(P02|P01),5562087343.085968,,"Output sensitivity, not economic contribution"
+P02_effect_given_P01_P03,IRL_D,RESIDENTIAL,"(P02|P01,P03)",6300435197.19487,,"Output sensitivity, not economic contribution"
+P01_premium_change,IRL_G,COMMERCIAL,0.9,20762057671.502586,3.626943005181338,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_G,COMMERCIAL,1.0,20035385652.999996,0.0,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_G,COMMERCIAL,1.1,19357860534.29951,-3.3816425120773097,Synthetic sensitivity only; not change to official PERILS data
+P02_effect_given_P01,IRL_G,COMMERCIAL,(P02|P01),-123045752.56517792,,"Output sensitivity, not economic contribution"
+P02_effect_given_P01_P03,IRL_G,COMMERCIAL,"(P02|P01,P03)",-275963693.0348129,,"Output sensitivity, not economic contribution"
+P01_premium_change,IRL_G,RESIDENTIAL,0.9,20852411654.639183,3.092783505154628,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_G,RESIDENTIAL,1.0,20226839305.000008,0.0,Synthetic sensitivity only; not change to official PERILS data
+P01_premium_change,IRL_G,RESIDENTIAL,1.1,19637708063.106804,-2.9126213592232997,Synthetic sensitivity only; not change to official PERILS data
+P02_effect_given_P01,IRL_G,RESIDENTIAL,(P02|P01),1086255785.7778587,,"Output sensitivity, not economic contribution"
+P02_effect_given_P01_P03,IRL_G,RESIDENTIAL,"(P02|P01,P03)",1230452483.7026901,,"Output sensitivity, not economic contribution"

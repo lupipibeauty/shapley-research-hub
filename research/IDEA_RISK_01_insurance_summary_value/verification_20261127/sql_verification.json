@@ -1,0 +1,12 @@
+{
+  "duckdb_version": "2.0.1",
+  "cardinality": {
+    "locations": 96,
+    "accounts": 32,
+    "joined_location_accounts": 96,
+    "official_rows": 8,
+    "output_rows": 8
+  },
+  "max_sql_vs_pandas_eur": 7.62939453125e-06,
+  "max_sql_vs_official_eur": 1.52587890625e-05
+}

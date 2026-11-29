@@ -1,0 +1,5 @@
+﻿provider,loc_rows,covered_cells,raw_sample_TIV_eur,sample_TIV_share_pct,premium_sum_eur,sum_abs_LOO_industry_TIV_change_eur,mean_abs_LOO_output_change_pct,max_abs_LOO_output_change_pct,actual_duplicate_risk_identity_observed,overlap_type
+P01,24,8,75616525228.126,33.600823596313255,69000000.0,4440327873.212392,1.5621894719944338,2.364638124038554,False,Same CRESTA x LOB coverage; each location is a synthetic bundle; not duplicate-policy identity
+P02,24,8,66800420281.665985,29.683315006505637,58500000.0,8116635156.101129,2.9059249712693775,5.777433143272715,False,Same CRESTA x LOB coverage; each location is a synthetic bundle; not duplicate-policy identity
+P03,24,8,49353461466.44399,21.930615663685742,46500000.0,8446434325.225831,2.946492981630064,3.772040740470861,False,Same CRESTA x LOB coverage; each location is a synthetic bundle; not duplicate-policy identity
+P04,24,8,33273259026.113995,14.785245733495357,36000000.0,9420329270.471367,3.277309497895173,3.94911373616047,False,Same CRESTA x LOB coverage; each location is a synthetic bundle; not duplicate-policy identity

@@ -1,0 +1,40 @@
+{
+  "archived_vs_rerun": {
+    "T1_leave_one_out_coverage.csv": {
+      "rows": 32,
+      "max_numeric_difference": 0.0
+    },
+    "T2_formula_identity.csv": {
+      "rows": 120,
+      "max_numeric_difference": 0.0
+    },
+    "T2_interactions_and_premium_sensitivity.csv": {
+      "rows": 40,
+      "max_numeric_difference": 0.0
+    },
+    "T3_provider_record_exposure_impact.csv": {
+      "rows": 4,
+      "max_numeric_difference": 1.52587890625e-05
+    }
+  },
+  "loo_rows": 32,
+  "coverage_drops": 32,
+  "industry_tiv_decreases": 20,
+  "industry_tiv_increases": 12,
+  "matrix_shape": [
+    15,
+    8
+  ],
+  "singular_values_normalized": [
+    4.908631671012936,
+    0.21123970821307833,
+    1.6258460079037047e-16,
+    1.0296423477153563e-16,
+    7.077724688048298e-17,
+    3.545169831944987e-17,
+    1.867739514076917e-17,
+    1.4258338867537954e-17
+  ],
+  "numerical_rank_relative_1e_12": 2,
+  "max_identity_difference_eur": 3.0517578125e-05
+}

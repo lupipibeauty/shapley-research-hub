@@ -1,0 +1,120 @@
+{
+  "phase": "perils_V1_frozen_three_tests_2026-11-27",
+  "data_nature": "PERILS 8-row official extract; provider/loc/premium/coverage/proxy synthetic and calibrated",
+  "test1": {
+    "minimum_coverage_after_leave_one_out": 0.44344599137120533,
+    "maximum_coverage_after_leave_one_out": 0.6841738152584312,
+    "all_coverage_drops": true,
+    "output_increased_cases": 12,
+    "output_decreased_cases": 20,
+    "output_no_change_cases": 0,
+    "by_provider": {
+      "P01": {
+        "coverage_drop_pp_mean": -17.445969938541754,
+        "output_change_pct_mean": -1.5621894719944338,
+        "output_change_pct_min": -2.364638124038554,
+        "output_change_pct_max": -0.7597408199503053
+      },
+      "P02": {
+        "coverage_drop_pp_mean": -17.910647915730216,
+        "output_change_pct_mean": -2.9059249712693775,
+        "output_change_pct_min": -5.777433143272715,
+        "output_change_pct_max": -0.03441679926605712
+      },
+      "P03": {
+        "coverage_drop_pp_mean": -19.208013256702976,
+        "output_change_pct_mean": 0.8255477588407861,
+        "output_change_pct_min": -2.1209452227892944,
+        "output_change_pct_max": 3.772040740470861
+      },
+      "P04": {
+        "coverage_drop_pp_mean": -17.24993073609124,
+        "output_change_pct_mean": 3.277309497895173,
+        "output_change_pct_min": 2.6055052596299033,
+        "output_change_pct_max": 3.94911373616047
+      }
+    }
+  },
+  "test2": {
+    "max_identity_difference_eur": 3.0517578125e-05,
+    "all_8_geo_lob_cell_industry_total_depend_on_market_proxy_and_LOB_TIV_premium_ratio_only": true,
+    "premium_minus_10pct_change_irl_d_commercial_pct": 3.62694300518136,
+    "premium_plus_10pct_change_irl_d_commercial_pct": -3.3816425120772764,
+    "interaction_irl_d_commercial": {
+      "P02_given_P01": -702567623.323288,
+      "P02_given_P01_P03": -1575699704.3541565
+    }
+  },
+  "test3": {
+    "provider_results": [
+      {
+        "provider": "P01",
+        "loc_rows": 24,
+        "covered_cells": 8,
+        "raw_sample_TIV_eur": 75616525228.126,
+        "sample_TIV_share_pct": 33.600823596313255,
+        "premium_sum_eur": 69000000.0,
+        "sum_abs_LOO_industry_TIV_change_eur": 4440327873.212392,
+        "mean_abs_LOO_output_change_pct": 1.5621894719944338,
+        "max_abs_LOO_output_change_pct": 2.364638124038554,
+        "actual_duplicate_risk_identity_observed": false,
+        "overlap_type": "Same CRESTA x LOB coverage; each location is a synthetic bundle; not duplicate-policy identity"
+      },
+      {
+        "provider": "P02",
+        "loc_rows": 24,
+        "covered_cells": 8,
+        "raw_sample_TIV_eur": 66800420281.665985,
+        "sample_TIV_share_pct": 29.683315006505637,
+        "premium_sum_eur": 58500000.0,
+        "sum_abs_LOO_industry_TIV_change_eur": 8116635156.101129,
+        "mean_abs_LOO_output_change_pct": 2.9059249712693775,
+        "max_abs_LOO_output_change_pct": 5.777433143272715,
+        "actual_duplicate_risk_identity_observed": false,
+        "overlap_type": "Same CRESTA x LOB coverage; each location is a synthetic bundle; not duplicate-policy identity"
+      },
+      {
+        "provider": "P03",
+        "loc_rows": 24,
+        "covered_cells": 8,
+        "raw_sample_TIV_eur": 49353461466.44399,
+        "sample_TIV_share_pct": 21.930615663685742,
+        "premium_sum_eur": 46500000.0,
+        "sum_abs_LOO_industry_TIV_change_eur": 8446434325.225831,
+        "mean_abs_LOO_output_change_pct": 2.946492981630064,
+        "max_abs_LOO_output_change_pct": 3.772040740470861,
+        "actual_duplicate_risk_identity_observed": false,
+        "overlap_type": "Same CRESTA x LOB coverage; each location is a synthetic bundle; not duplicate-policy identity"
+      },
+      {
+        "provider": "P04",
+        "loc_rows": 24,
+        "covered_cells": 8,
+        "raw_sample_TIV_eur": 33273259026.113995,
+        "sample_TIV_share_pct": 14.785245733495357,
+        "premium_sum_eur": 36000000.0,
+        "sum_abs_LOO_industry_TIV_change_eur": 9420329270.471367,
+        "mean_abs_LOO_output_change_pct": 3.277309497895173,
+        "max_abs_LOO_output_change_pct": 3.94911373616047,
+        "actual_duplicate_risk_identity_observed": false,
+        "overlap_type": "Same CRESTA x LOB coverage; each location is a synthetic bundle; not duplicate-policy identity"
+      }
+    ],
+    "all_provider_loc_row_counts_equal": true,
+    "all_provider_covered_cells_equal": true,
+    "split_record_counts_original_and_new": [
+      96,
+      97
+    ],
+    "split_max_industry_TIV_change_eur": 0.0,
+    "missing_cell_status": "NOT_ESTIMABLE",
+    "actual_policy_duplicate_overlap_test_possible": false
+  },
+  "interpretation": "LOO output changes are estimation sensitivity under calibrated synthetic data, not valuation or provider revenue shares.",
+  "validation": {
+    "pass": true,
+    "fixed_market_proxy": true,
+    "full_coalition_matches_calibrated_official_TIV": true,
+    "no_shapley": true
+  }
+}

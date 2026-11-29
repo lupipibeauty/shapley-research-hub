@@ -1,5 +1,7 @@
 # 从第二轮核验到 GitHub 科研工作流（迁移草案）
 
+> 历史迁移快照：本文的“尚未创建 GitHub 仓库”描述仅适用于当时。当前入口请先读 `RESEARCH_STATUS.md`、`RESEARCH_MAP.md`，保险方向另见 `research/IDEA_RISK_01_insurance_summary_value/README.md`。
+
 > 状态：待用户审核；尚未在真实 GitHub 创建仓库、Issues、分支或 Pull Requests，也未重跑任何实验。
 
 ## 核心结论

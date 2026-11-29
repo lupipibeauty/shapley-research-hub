@@ -1,0 +1,94 @@
+{
+  "claims_top25": {
+    "rows": 25,
+    "unique_id": 25,
+    "fields_in_first_row": 84,
+    "eventDesignationNumber": {
+      "non_null": 0,
+      "distinct_non_null": 0
+    },
+    "dateOfLoss": {
+      "non_null": 25,
+      "distinct_non_null": 7
+    },
+    "state": {
+      "non_null": 25,
+      "distinct_non_null": 11
+    },
+    "countyCode": {
+      "non_null": 9,
+      "distinct_non_null": 9
+    },
+    "censusGeoid": {
+      "non_null": 12,
+      "distinct_non_null": 12
+    },
+    "amountPaidOnBuildingClaim": {
+      "non_null": 24,
+      "distinct_non_null": 21
+    },
+    "totalBuildingInsuranceCoverage": {
+      "non_null": 25,
+      "distinct_non_null": 18
+    },
+    "event_designation_counts": {}
+  },
+  "policies_top25": {
+    "rows": 25,
+    "unique_id": 25,
+    "fields_in_first_row": 87,
+    "propertyState": {
+      "non_null": 25,
+      "distinct_non_null": 1
+    },
+    "censusGeoid": {
+      "non_null": 25,
+      "distinct_non_null": 15
+    },
+    "totalBuildingInsuranceCoverage": {
+      "non_null": 25,
+      "distinct_non_null": 7
+    },
+    "totalInsurancePremiumOfThePolicy": {
+      "non_null": 25,
+      "distinct_non_null": 24
+    }
+  },
+  "claims_eventtag_top100": {
+    "rows": 100,
+    "unique_id": 100,
+    "fields_in_first_row": 84,
+    "eventDesignationNumber": {
+      "non_null": 100,
+      "distinct_non_null": 2
+    },
+    "dateOfLoss": {
+      "non_null": 100,
+      "distinct_non_null": 4
+    },
+    "state": {
+      "non_null": 100,
+      "distinct_non_null": 2
+    },
+    "countyCode": {
+      "non_null": 95,
+      "distinct_non_null": 4
+    },
+    "censusGeoid": {
+      "non_null": 90,
+      "distinct_non_null": 43
+    },
+    "amountPaidOnBuildingClaim": {
+      "non_null": 84,
+      "distinct_non_null": 67
+    },
+    "totalBuildingInsuranceCoverage": {
+      "non_null": 100,
+      "distinct_non_null": 19
+    },
+    "event_designation_counts": {
+      "PR0220": 2,
+      "TX0120": 98
+    }
+  }
+}

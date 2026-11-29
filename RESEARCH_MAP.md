@@ -9,5 +9,6 @@
 | IDEA03 共享谱系成本 | 共享来源是否改变重复计算成本 | `IDEA03_shared_lineage_cost/` | 设计与证据分开保存 |
 | IDEA04 GNN 摊销估计 | 同一来源模式下能否学习贡献估计 | `IDEA04_gnn_amortized_estimation/` | 是摊销近似，不是精确算法 |
 | IDEA05 玩家粒度 | 玩家绑定粒度如何影响价值分配 | `IDEA05_player_granularity/` | 需要以生成器映射为准 |
+| IDEA-RISK-01 保险行业汇总 | 多机构完整暴露与损失产品的信息价值如何形成，再讨论固定收入分配 | `research/IDEA_RISK_01_insurance_summary_value/` | V1 为合成且反向校准；阶段四 SQL 未运行，真实损失及买方组合映射待证 |
 
 每个方向尽量保持“问题与设计、主要代码、实验结果、证据与限制”四层结构。未执行方案、执行失败和待核实事项不得与已完成实验混在一起。
