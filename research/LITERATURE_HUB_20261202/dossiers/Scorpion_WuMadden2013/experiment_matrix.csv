@@ -1,0 +1,5 @@
+experiment,dataset/query,methods,metrics,reported_finding,relation_to_D1P
+SYNTH-2D/3D/4D,合成异常组与hold-out,NAIVE/DT/MC,F-score precision recall runtime,DT/MC接近NAIVE且快，维度增大最坏指数,只可作聚合状态和剪枝启示
+INTEL,传感器温度按小时AVG,DT/MC/NAIVE,解释谓词质量,识别问题传感器与电压/时间属性,AVG单组解释而非报表Shapley
+EXPENSES,竞选支出按日期SUM,MC等,解释谓词质量,找出高支出机构/文件,非负SUM满足反单调
+caching,合成数据多阈值,DT+Merger缓存,运行时间,低阈值时缓存可显著降成本,缓存思想不能直接代替Shapley共享

@@ -1,0 +1,17 @@
+{
+  "title": "The Shapley Value in Data Science: Advances in Computation, Extensions, and Applications",
+  "authors": [
+    "Lei Qin",
+    "Yingqiu Zhu",
+    "Shaonan Liu",
+    "Xingjian Zhang",
+    "Yining Zhao"
+  ],
+  "venue": "Mathematics 2025, 13, 1581",
+  "doi": "10.3390/math13101581",
+  "local_file": "<USER_HOME>/Downloads/mathematics-13-01581-v3.pdf",
+  "local_version": "MDPI v3 PDF，物理页21页",
+  "sha256": "644E35123127DB075CEE4A181EECD6CED1D0348F821A3FE3B1355C7A9F7EC754",
+  "read_scope": "全文文本精读，覆盖定义、模型无关近似、模型特定算法、数据Shapley扩展、应用与结论",
+  "evidence_status": "FULL_LOCAL_PDF_TEXT_AUDITED / REVIEW-PAPER-NOT-PRIMARY-THEOREM"
+}

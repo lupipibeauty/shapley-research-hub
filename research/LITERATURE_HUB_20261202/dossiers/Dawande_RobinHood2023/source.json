@@ -1,0 +1,15 @@
+{
+  "title": "Robin Hood to the Rescue: Sustainable Revenue-Allocation Schemes for Data Cooperatives",
+  "authors": [
+    "Milind Dawande",
+    "Sameer Mehta",
+    "Liying Mu"
+  ],
+  "venue": "Production and Operations Management",
+  "local_file": "<USER_HOME>/Downloads/Dawande 等 - Robin Hood to the Rescue Sustainable Revenue-Allocation Schemes for Data Cooperatives.pdf",
+  "local_version": "电子版，正文与附录，PDF物理页57页；正文页码从1开始",
+  "sha256": "45FD0B917F9CF1F7892297F6AE171B2AB5DE77CEAA0028D6AD59C7EC72275471",
+  "source_markers": "pdftotext -layout；正文页码锚点可由PDF页眉页码核对",
+  "read_scope": "全文逐页文本精读，重点覆盖模型、定理1-13、RobinHood方案、数值研究和附录D/P；图表未逐像素渲染复核",
+  "evidence_status": "FULL_LOCAL_PDF_TEXT_AUDITED / FIGURE_VISUAL_AUDIT_PENDING"
+}

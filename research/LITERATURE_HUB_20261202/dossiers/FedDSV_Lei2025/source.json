@@ -1,0 +1,21 @@
+{
+  "paper_id": "P2108bf6c0edc77",
+  "title": "FedDSV: Shapley Value-Based Contribution Estimation in Federated Learning With Dynamic Participation",
+  "authors": [
+    "Kaijia Lei",
+    "Xuebin Ren",
+    "Shusen Yang",
+    "Xiaocheng Wang",
+    "Fangyuan Zhao"
+  ],
+  "year": 2025,
+  "venue": "IEEE Transactions on Mobile Computing, Vol. 24, No. 10, Oct. 2025",
+  "doi": "10.1109/TMC.2025.3574784",
+  "zotero_pdf": "<USER_HOME>\\Zotero\\storage\\NA6YF7DR\\Lei 等 - 2025 - FedDSV Shapley Value-Based Contribution Estimation in Federated Learning With Dynamic Participation.pdf",
+  "page_count": 15,
+  "sha256": "8548dbbfab71bd080d8dbe9a6919d910ad3aff018108447a817736a2053a4b56",
+  "read_scope": "FULL_ORIGINAL_AUDITED",
+  "version_note": "当前 Zotero 检出英文原始 PDF；下载页眉包含 IEEE Xplore 授权使用声明。",
+  "text_source": "workspace/batch7_text/P2108bf6c0edc77.txt",
+  "evidence_status": "已完成全文结构、FedDSV/SMC 算法、复杂度、实验与限制核验。"
+}

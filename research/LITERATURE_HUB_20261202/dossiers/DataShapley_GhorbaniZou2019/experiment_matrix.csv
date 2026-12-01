@@ -1,0 +1,6 @@
+experiment_id,section,task,data_or_game,players,model,utility,noise_or_setting,repetitions,metrics,evidence_status,relation_to_D1P
+DS-E1,4.1,合成数据价值排序,20个合成数据集,n varies 100/1000,逻辑回归或神经网络,测试准确率,线性/三次生成关系,未明确,相对准确率/标准差,正文图2,仅ML控制实验
+DS-E2,4.2,疾病预测,乳腺癌与皮肤癌训练数据,记录玩家,分类模型,测试准确率,按高低价值移除/添加,未明确,相对性能,正文图1,验证价值排序而非SQL
+DS-E3,4.3,标签噪声检测,Spam 3000; Flowers 1000; Fashion-MNIST 1000,记录玩家,朴素贝叶斯/多项逻辑回归/CNN,测试准确率,20%或10%标签翻转,多轮,纠错优先级/F1式识别,正文图3–4,同目标抽象不同实现
+DS-E4,4.4,数据质量,ImageNet子集,记录玩家,Inception表示+模型,测试性能,10%白噪声不同水平,重复实验,平均Shapley与噪声水平,正文图5a,无数据库语义
+DS-E5,4.5,组级价值,医院再入院 60000训练记录,146交叉组,梯度提升分类器,准确率,按性别/种族/年龄分组,未明确,组Shapley排名,正文图5b,可与owner事后汇总类比但非SQL

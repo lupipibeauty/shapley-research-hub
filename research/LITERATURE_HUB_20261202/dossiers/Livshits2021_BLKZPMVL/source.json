@@ -1,0 +1,19 @@
+{
+  "paper_id": "EDXFR7IS",
+  "title": "The Shapley Value of Tuples in Query Answering",
+  "authors": [
+    "Eli Livshits",
+    "Benny Kimelfeld"
+  ],
+  "year": 2021,
+  "venue": "Proceedings of the VLDB Endowment",
+  "parent_item": "EDXFR7IS",
+  "original_attachment": "BLKZPMVL",
+  "child_title": "PDF",
+  "pdf_path": "<USER_HOME>\\Zotero\\storage\\BLKZPMVL\\Livshits 等 - 2021 - The Shapley Value of Tuples in Query Answering.pdf",
+  "sha256": "7ea2d69b90454cee1f27c24c16bad56c0bff0d71386f64f0f43c8d9acca5d561",
+  "pages": 19,
+  "selection_rule": "selected original PDF; excluded mono/dual/translation/OCR variants",
+  "status": "LOCAL_TEXT_AUDITED_HUMAN_REVIEW_REQUIRED",
+  "deepseek": "NOT_RUN_HTTP_402_INSUFFICIENT_BALANCE"
+}

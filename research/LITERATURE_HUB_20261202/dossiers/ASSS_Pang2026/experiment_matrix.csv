@@ -1,0 +1,7 @@
+experiment,players,data_or_game,utility_or_value,methods,metrics,evidence_page,scope
+Voting,51,非对称美国总统选举投票博弈,投票胜负,MC/GELS/S-GELS/ASSS-A/ASSS-B,RMSE与时间,139:20-23,论文实验
+Airport,1000,机场跑道成本博弈,最大机型需求,同上,RMSE与时间/内存,139:20-23,论文实验
+Iris,100,150条UCI Iris中随机100训练+50验证,SVM验证准确率,同上,139:20-23,论文实验
+BreastCancer,600,699条UCI Breast Cancer中600训练+99验证,SVM验证准确率,同上,RMSE/95%CI/时间/内存,139:20-24,论文实验
+BetaRobustness,600,Breast Cancer,四组Beta参数(4,1)/(1,4)/(1/4,1)/(1,1/4),GELS/S-GELS/ASSS-A/ASSS-B,RMSE,139:23-24,论文实验
+Current-D1P,12,冻结D1-P记录,整表V1/V2,ASSS-A/B与MC/Exact,逐玩家误差和调用预算,UNVERIFIED,本项目后续适配

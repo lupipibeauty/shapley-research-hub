@@ -1,0 +1,4 @@
+evidence_id,location,setting,comparators,metric,reported_result,evidence_state
+SPO-EXP-01,"p.13--14 Figs.2--3","two-edge shortest path toy examples","LS,SPO,SPO+","decision residual","LS can fit costs while moving the decision boundary; SPO/SPO+ align it","SLICE_LOCATED_NEEDS_PAGE_IMAGE"
+SPO-EXP-02,"p.26--28 Fig.4","5x5 grid shortest path; n=100/1000/5000; degrees 1/2/4/6/8; 50 trials","LS,random forest,SPO+","normalized test SPO loss","SPO+ generally strongest under nonlinear misspecification; small-data exceptions noted","SLICE_LOCATED_NEEDS_PAGE_IMAGE"
+SPO-EXP-03,"p.29--30 Fig.5","portfolio; n=100/1000; polynomial degrees 1/4/8/16; 50 trials","LS,random forest,SPO+","normalized test SPO loss","SPO+ near best or dominant when misspecified","SLICE_LOCATED_NEEDS_PAGE_IMAGE"

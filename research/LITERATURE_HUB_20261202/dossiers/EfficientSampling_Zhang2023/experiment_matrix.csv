@@ -1,0 +1,6 @@
+experiment,players,utility,baseline,metric,evidence_page,scope
+Voting,51,非对称投票胜负,MC/CC/CCN/CCB,平均误差比/最大误差比/CV,48:13-16,论文实验
+Airport,100,机场跑道成本,MC/CC/CCN/CCB,平均误差比/最大误差比/CV,48:13-16,论文实验
+MinimumSpanningTree,100,最小生成树成本,MC/CC/CCN/CCB,平均误差比/最大误差比/CV,48:13-16,论文实验
+BreastCancer,600训练记录+99验证记录,SVM固定验证集准确率,MC/CC/CCN/CCB,平均误差比/最大误差比/CV,48:13-17,论文实验
+Current-D1P,12逻辑记录,35坐标整表V1/V2,需同目标适配,逐玩家误差/效用调用/耗时,UNVERIFIED,本项目后续适配

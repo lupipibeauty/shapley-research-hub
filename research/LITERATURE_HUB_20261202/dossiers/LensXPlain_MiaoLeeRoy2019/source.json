@@ -1,0 +1,14 @@
+{
+  "title": "LensXPlain: Visualizing and Explaining Contributing Subsets for Aggregate Query Answers",
+  "authors": "Miao, Zhengjie; Lee, Andrew; Roy, Sudeepa",
+  "year": 2019,
+  "venue": "PVLDB 12(12):1898-1901",
+  "doi": "10.14778/3352063.3352094",
+  "source_type": "Zotero 中英 dual PDF；完整 4 页演示论文",
+  "pdf_path": "<USER_HOME>\\Zotero\\storage\\B8KN8RF3\\Miao 等 - 2019 - LensXPlain Visualizing and Explaining Contributing Subsets for Aggregate Query Answers.no_watermark.zh-CN.LR_dual.pdf",
+  "physical_pages": 4,
+  "sha256": "8382df30bd7d9c4170101e7f9e75624059cd0103572be7f763e47b155928ee95",
+  "extraction": "workspace/batch9_text/LensXPlain_MiaoLeeRoy2019.txt",
+  "verification_status": "FULL_DUAL_TEXT_AUDITED / DUAL_FALLBACK",
+  "code_status": "本文为系统演示论文；本轮未运行作者系统或固定版本代码"
+}

@@ -1,0 +1,6 @@
+experiment_id,goal,input,algorithm,target,verification,status
+KARA-R0-1,复现式(1)(2)小型Boolean函数,论文Example 2.2,独立Python计数,Boolean变量Shapley,排列枚举逐变量核对,READY
+KARA-R0-2,复现定理3.1方向,小型正Boolean函数,OR-substitution+固定大小计数,与直接Shapley一致,READY
+KARA-R1-1,AB-J1 Boolean DNF同目标适配,AB-J1来源表达,模型计数/来源编译,记录级COUNT或存在性目标,不得预先读全联盟,PLANNED
+KARA-R1-2,AB-J2 DISTINCT/HAVING边界,AB-J2来源表达,分别测试OR与门槛表达,与DuckDB 64联盟真值一致,PLANNED
+KARA-R1-3,D1-P完整整表价值,V1/V2,仅做数学适用性审计,不宣称Boolean算法直接支持,UNVERIFIED

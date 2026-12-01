@@ -1,0 +1,5 @@
+experiment_id,workload,relations,utility,methods,budget_or_setting,reported_metrics,limitation
+RSS-E1,L1-Q10,TPC-H relations,aggregate revenue,MCS SS RSS ARSS,low-cost sample budgets,error and runtime,not D1-P
+RSS-E2,H1/H2-Q10,TPC-H relations,aggregate query result,MCS SS RSS ARSS,high-cost budgets,error variance convergence,runtime dominated by query evaluation
+RSS-E3,H3-Q21,TPC-H multi-relation join,aggregate query result,MCS SS RSS ARSS,high-cost convergence,accuracy/time/memory,only sampling not exact target
+RSS-E4,ablation,relation-aware versus adaptive allocation,same utility,RSS/ARSS/ASS,matched samples,component gains,does not test logical record packages

@@ -1,0 +1,4 @@
+实验对象,论文设置,玩家定义,价值/查询,基线,论文结论,对D1-P可迁移性
+Boolean CQ,World/TPC-H查询,内生事实,Boolean答案,Exact/近似计数,层次查询可精确计算,仅来源层且需玩家等价
+aggregate-relational,CQ上的SUM/COUNT/MAX/MIN,内生事实,聚合答案,精确Shapley,分聚合类别讨论复杂度,需逐项核对V1/V2
+non-hierarchical q_RST,三表交叉查询,内生事实,Boolean/聚合,复杂度归约,FP#P-complete边界,可作J1/J2结构警示

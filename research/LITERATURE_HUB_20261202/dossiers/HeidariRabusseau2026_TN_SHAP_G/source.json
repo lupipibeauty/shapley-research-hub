@@ -1,0 +1,16 @@
+{
+  "citation_key": "BCRel_2026_Heidari_18",
+  "paper_id": "P4b35ba14c9e08b",
+  "title": "TN-SHAP-G: Graph-Structured Tensor Network Surrogates for Shapley Values and Interactions",
+  "authors": [
+    "Farzaneh Heidari",
+    "Guillaume Rabusseau"
+  ],
+  "year": 2026,
+  "venue": "International Conference on Machine Learning (PMLR 306:42516--42549)",
+  "canonical_landing_page": "https://proceedings.mlr.press/v306/heidari26a.html",
+  "local_attachment": "<USER_HOME>\\Zotero\\storage\\LBMDJ6YU\\Heidari和Rabusseau - 2026 - TN-SHAP-g Graph-structured tensor network surrogates for Shapley values and interactions.pdf",
+  "sha256": "2f71674afadd19cfa7515c50b16d0538fa3d4ff5231ade5c2f816594ded7c84c",
+  "page_count": 34,
+  "dossier_status": "PARTIALLY_VERIFIED_FIRST_PASS"
+}

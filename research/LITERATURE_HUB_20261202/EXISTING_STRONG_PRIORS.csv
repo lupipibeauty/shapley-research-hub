@@ -1,0 +1,16 @@
+﻿id,title,idea,reason,bibtex_key,year,library_status
+E01,On the Value of Information Across Decision Problems,C1/R3,同一组织不同决策问题下信息价值排序，避免重复发明任务差异,abbasValueInformationDecision2025,2025,已有（题名）
+E02,The Design and Price of Information,C1,私人先验强竞争，Ai G1 已核过，不重复全文,BCRel_2018_Bergemann_06,2018,已有（题名）
+E03,Robin Hood to the Rescue: Sustainable Revenue-Allocation Schemes for Data Cooperatives,C3,质量内生、参与与收益分配，下一篇 G1 候选,dawandeRobinHoodRescue2023,2023,已有（题名）
+E04,The Data Provision Game: Researching Revenue Sharing in Collaborative Data Networks,C3,投入质量与 LOO/Shapley 激励，需检查原定理和实际假设,badewitzDataProvisionGame2020,2020,已有（题名）
+E05,"Data Brokers Competition, Synergic Datasets, and Endogenous Information Value",A+B,新文献，研究多数据源与数据代理竞争；查原文再判增量,NewDataMarket2026_011,2025,已有（题名）
+E06,Too Much Data: Prices and Inefficiencies in Data Markets,A+B,反向审查“数据越多越有价值”的直觉,acemogluTooMuchData2022,2022,已有（题名）
+E07,The Economics of Data Unions: Optimal Data Sharing and Coordination,B,2026 新近合作机制，当前 Zotero 已收录，不重复新增,IDEA06_C08_2026,2026,已有（题名）
+E08,Data Valuation Model for Non-Monetary Exchanges,A+B,无市场价格下的 Shapley 价值分配，直接竞争整体 R,NewDataMarket2026_050,2026,已有（题名）
+E09,Do Data Valuations Make Good Data Prices?,A+B,区分数据价值和市场价格，直接对应第四轮经济门槛,fanDataValuationsMake2025,2025,已有（题名）
+E10,From Fairness to Truthfulness: Rethinking Data Valuation Design,B,数据估值规则与诚实激励，不直接等同事后固定份额,IDEA06_C06_2025,2025,已有（题名）
+E11,Credit Distribution in Relational Scientific Databases,C,关系来源与贡献信用，IDEA-06 最强竞争之一,dossoCreditDistributionRelational2022,2022,已有（题名）
+E12,Tractability Frontiers of the Shapley Value for Aggregate Conjunctive Queries,C,聚合 Shapley 可解边界，IDEA-02 已读过，避免重读,standkeTractabilityFrontiersShapley2025,2025,已有（题名）
+E13,Information Leakage from Prices in Query-Based Data Markets,A+C,查询定价和信息泄漏，别混入固定收益分配主线,BCRel_2026_Tu_16,2026,已有（题名）
+E14,"Data-Sharing Markets: Model, Protocol, and Algorithms to Incentivize the Formation of Data-Sharing Consortia",B+C,多方共享的真实机制/可行性，可能与 IDEAs 互补,castrofernandezDataSharingMarketsModel2023,2023,已有（题名）
+E15,Toward Replication-Robust Analytics Markets,A+C,查询统计数据产品中的复制策略/收入规则,Falconer2025ReplicationRobustMarkets,2025,已有（题名）

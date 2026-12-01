@@ -1,0 +1,4 @@
+evidence_id,location,evidence_type,setting,reported_support,evidence_state
+CM-REV-01,"p.3--8,Fig.1","review taxonomy","methods mapped to preference/impact/option-value families","no single consensus method applies to every data type/purpose","PDF_TEXT_AND_SLICE_LOCATED"
+CM-REV-02,"p.14--15","review of Data Shapley/computational methods","model-performance payoff and point-level compensation weighting","Shapley value is not itself a monetary compensation level; computation is costly","PDF_TEXT_AND_SLICE_LOCATED"
+CM-REV-03,"p.17--22,Fig.2,Table 3","selection framework","data value chain and four selection dimensions","method depends on object, valuer, timing, and purpose","PDF_TEXT_AND_SLICE_LOCATED"

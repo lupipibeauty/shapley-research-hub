@@ -1,0 +1,5 @@
+evidence_id,location,evidence_type,setting,reported_support,evidence_state
+NC-01,"§4/Table 1, pp.9--10","empirical design","Pendigits (13,821), Medicare (611,785), Open City (250,000); external data real or simulated","demonstrates decision scenarios, not a universal algorithm leaderboard","PDF_TEXT_AND_SLICE_LOCATED"
+NC-02,"§5.1--5.6, pp.10--14","strategy heatmaps","external-data price/amount, model complexity, and cost factor alter feasibility","a data source can improve prediction yet be economically infeasible","PDF_TEXT_AND_SLICE_LOCATED"
+NC-03,"§5.2, p.12","case result","Medicare favours in-house dynamic cost-sensitive tree; external data becomes infeasible beyond a cost range","dataset-specific illustration, not transferable threshold","PDF_TEXT_AND_SLICE_LOCATED"
+NC-04,"§5.7--§6, pp.14--15","scalability/limitations","classifier cost plus parameter-grid and instances; no data aging","not an end-to-end database-query cost study","PDF_TEXT_AND_SLICE_LOCATED"

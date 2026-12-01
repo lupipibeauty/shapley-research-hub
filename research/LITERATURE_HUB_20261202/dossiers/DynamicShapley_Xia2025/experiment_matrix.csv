@@ -1,0 +1,5 @@
+experiment_id,setting,update,utility,methods,metrics,limitation
+DS-E1,synthetic/static utility,add one point,black-box U,MC pivot delta,accuracy time sample cost,no SQL semantics
+DS-E2,synthetic/static utility,add multiple points,black-box U,progressive and batched delta,unbiasedness convergence,no logical record package
+DS-E3,synthetic/static utility,delete points,black-box U,YN-NN delta heuristic,accuracy space time,cache assumptions differ from D1-P
+DS-E4,hybrid updates,add/delete mix,black-box U,heuristics,accuracy efficiency,not full report V1/V2

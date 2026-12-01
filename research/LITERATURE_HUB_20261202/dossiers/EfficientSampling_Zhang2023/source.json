@@ -1,0 +1,22 @@
+{
+  "paper_id": "Pdf23fc015104ba",
+  "title": "Efficient Sampling Approaches to Shapley Value Approximation",
+  "authors": [
+    "Jiayao Zhang",
+    "Qiheng Sun",
+    "Jinfei Liu",
+    "Li Xiong",
+    "Jian Pei",
+    "Kui Ren"
+  ],
+  "year": 2023,
+  "venue": "Proceedings of the ACM on Management of Data, Article 48",
+  "doi": "10.1145/3588728",
+  "zotero_pdf": "<USER_HOME>\\Zotero\\storage\\2R6BYB7K\\Zhang 等 - 2023 - Efficient Sampling Approaches to Shapley Value Approximation.no_watermark.zh-CN.mono.pdf",
+  "page_count": 24,
+  "sha256": "25e14d50db0f48b9b6f6b92a078c4d817e451bf6b8bde924d4b151dbeb0c6374",
+  "read_scope": "FULL_MONO_TEXT_AUDITED",
+  "version_note": "当前 Zotero 仅检出中文 mono 译本；未将其标记为原始英文 PDF。公式、定理、算法和实验页码按译本 ACM 页码锚点记录。",
+  "text_source": "workspace/batch7_text/Pdf23fc015104ba.txt",
+  "evidence_status": "已完成全文结构和关键理论/算法/实验核验；译文排版导致部分公式符号待回看原版。"
+}

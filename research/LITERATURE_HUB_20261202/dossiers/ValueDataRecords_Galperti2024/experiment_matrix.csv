@@ -1,0 +1,4 @@
+experiment_id,setting,object,method,result,limitation
+VDR-E1,two record types and one seller,unit record value,information design plus LP duality,demonstrates positive/negative pooling externality,theoretical example
+VDR-E2,scarcity and record refinement,record type counts,comparative statics,scarcity and substitutability results,no SQL data
+VDR-E3,figures/tables in platform example,optimal disclosure/pooling,closed-form LP solutions,illustrates value differences,no Shapley benchmark

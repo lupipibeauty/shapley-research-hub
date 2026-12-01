@@ -1,0 +1,7 @@
+experiment,object,parameters,reported_output,evidence,relation_to_D1P
+prop_homogeneous,机制均衡,n,c,p0,p1,Q,sigma,阈值与总剩余,正文13页/附录A-C,仅作二次收入特例参照
+prop_heterogeneous,机制均衡,n,gamma,cl,ch,τ1-τ3,三类均衡区域与first-best差异,正文16-17页,不是固定SQL联盟价值
+hyb,收入调节,kl=(1-gamma)(ch-cl),kh=gamma(ch-cl),失配区域first-best,正文18-20页,不可替代记录Shapley
+robinhood,稳定性机制,beta,beta0,k,IR/煤合稳定/first-best,正文22-24页,可作为收益分配机制文献对照
+numerical_regions,参数敏感性,n=50或10,p0,p1,Q,sigma,gamma,区域面积与beta0图4-5,正文24-25页,无SQL数据集
+s_shape_extension,机制扩展,确定性Q=1,c=np1/3,S形收入,Theorem9-13及图7,仅理论扩展

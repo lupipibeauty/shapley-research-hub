@@ -1,0 +1,5 @@
+experiment,target,data,method,metric,status
+PROV-R0,TPC-H provenance and probability,TPC-H scale factors 1-10,ProvSQL vs GProM/MayBMS,circuit size/runtime/memory,READ_FROM_PAPER
+PROV-R1,D1-P Boolean lineage,D1-P SQL and physical facts,ProvSQL source compilation,player/coalition equivalence,NOT_RUN
+PROV-R2,D1-P aggregate semantics,D1-P COUNT/SUM/DISTINCT,ProvSQL semiring/semimodule,SQL value equivalence,NOT_RUN
+PROV-R3,V1/V2 full report,D1-P full report,not assumed supported,mathematical target equivalence,UNVERIFIED

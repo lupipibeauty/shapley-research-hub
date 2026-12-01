@@ -38,3 +38,7 @@
 证据等级与研究状态必须分开记录。报告文本不自动等价于 A 级证据；“环境阻塞”“用户暂停”“仅设计”也不得记为失败。无法回到代码、配置、CSV、JSON 或日志的判断保持待核实。
 
 详细证据参见 `evidence/round1/`、`evidence/round2/`、`research/EXPERIMENT_INDEX_CURRENT.csv`、`IDEA03_shared_lineage_cost/IDEA03_2A_2F_BRANCH_REGISTRY.md`、`IDEA03_shared_lineage_cost/IDEA03_2A_2F_LATEST_PROGRESS_20261119.md`、`research/IDEA03_3_branch_audit_20261114/`、`research/IDEA03_story_literature_deepread_v1/`、`research/IDEA03_theory_extension_deepread_v2/` 与 `research/IDEA03_literature_limitation_atlas_v1/`。
+
+## 2026-12-02 文献同步
+
+[文献总入口](research/LITERATURE_HUB_20261202/README.md)汇合 942 条 Zotero 导出记录的去附件元数据、600 个题名组、173 个补充表非示例题名、47 组 Research Lab 主档案、11 篇首轮精读与最新原文局限/G1 审计。各集合重叠，不相加为论文总数；“创新点”仍是候选问题及研究者笔记，未获新颖性认定。

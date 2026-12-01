@@ -1,0 +1,4 @@
+experiment_id,section,game_or_data,players,grouping,utility,replications,budget_or_setting,metrics,evidence_status,relation_to_D1P
+L-E1,4.1,SOU cooperative game,n=64/128/256,4 groups by index mod 4,closed-form SOU,30,20000 utility evaluations,AUCC/ARE/runtime per iteration,正文物理页7-8,仅是标准公式的可解析控制游戏
+L-E2,4.2,FlickrLogo-27 + Stable Diffusion v1.4,4 brands with 30 images each,brand groups vs Google/Sprite 20/10 split,average log-likelihood on 20 generated images,未明确独立重复数,两种分组方案,royalty share stability under shell-company attack,正文物理页8-9,群组公平性应用；非SQL
+L-E3,4.3,Diabetes 442 individuals,442 records,7 schemes from nonempty subsets of sex/age/BMI,negative MSE on held-out test set; null=variance,FGSV 30 MC replications; GSV exact,2-18 groups,category-level stability/ranking,正文物理页9-10,组值稳定性；可映射为记录级组内汇总

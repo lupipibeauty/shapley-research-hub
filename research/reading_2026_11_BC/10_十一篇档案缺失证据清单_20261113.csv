@@ -1,0 +1,12 @@
+paper,dossier_status,pdf_visual_check,formula_theorem_check,appendix_check,code_check,upgrade_block
+Ai_2025_InstrumentalValueDataProduction,DOSSIER_FIRST_PASS,"正文图表与关键页未逐页视觉核验","定义(1)-(2)已查；其余定理公式待逐项核验","附录已定位但未逐定理审计","CODE_UNVERIFIED","不得由切片完成状态升级"
+AbbasHazen_2025_ValueInformation,DOSSIER_FIRST_PASS,"图表与页码版式待核","BPI/EUI/CEI陈述已交叉定位；条件和推导待核","附录已定位，尚未逐项核验","CODE_UNVERIFIED","跨决策问题结论不可超出原条件"
+Cui_InformationSharingSupplyChain,DOSSIER_FIRST_PASS,"作者摘要、期刊元数据与表格数值待视觉核验","理论/实证页已索引，公式与均衡推导待核","附录待核","CODE_UNVERIFIED","不可将供应链模型直接迁移为报表价值"
+ElmachtoubGrigas_SPO,DOSSIER_FIRST_PASS,"图形与表格数值待核","SPO/SPO+定义和核心定理已定位；完整条件/证明待核","附录待核","CODE_UNVERIFIED","不得将SPO保证泛化到任意行动任务"
+Jethani_FastSHAP,DOSSIER_FIRST_PASS,"图表及实现数值待核","加权LS和条件性精确性已定位；证明细节待核","附录待核","CODE_UNVERIFIED","效率归一化不等于全部Shapley公理"
+HeidariRabusseau_TN_SHAP_G,DOSSIER_FIRST_PASS,"表格/图形数值待核","教师游戏与代理游戏边界已定位；定理条件/证明待核","附录已索引，待逐项核验","CODE_UNVERIFIED","代理精确性不推出原游戏精确性"
+CoyleManley_ValueData,DOSSIER_FIRST_PASS,"分类图表和表格待视觉核验","综述性论文，无待验证新定理；二手算法说法不可升级","不适用/待确认补充材料","CODE_NOT_APPLICABLE","不可把Data Shapley当货币价格"
+BergemannBonattiSmolin_DesignPriceInformation,DOSSIER_FIRST_PASS,"§4/§6构造与图示待核","核心命题已定位；特例、附录证明和版本差异待核","主PDF附录待核","CODE_NOT_APPLICABLE","信息定价不等于数据记录分配"
+EbieleBendechacheBrennan_Taxonomy,DOSSIER_FIRST_PASS,"Figure 7和Table 8待逐格核验","taxonomy非定理；二手Shapley描述需回原论文","不适用/待确认","CODE_NOT_APPLICABLE","taxonomy不构成算法性能证据"
+NagrechaChawla_NPVModel,DOSSIER_FIRST_PASS,"Figure 3--8与表格数值待核","NPV矩阵排版、条件和推导待核","Additional File 1未核验","CODE_UNVERIFIED","项目NPV不是联盟价值"
+MandiEtAl_DFL,DOSSIER_FIRST_PASS,"benchmark图表、超参数与表格待核","regret定义已定位；各方法原始定理/条件待回原论文","附录公式与结果待核","CODE_UNVERIFIED","DFL regret不是Shapley/记录贡献"

@@ -1,0 +1,4 @@
+experiment_id,model,data,method,metrics,limitation
+DSH-E1,linear/ridge regression,synthetic Gaussian,analytic DShapley versus MC,utility and time,distributional model
+DSH-E2,binary classification,synthetic and real datasets,bounds/MC,approximation and variance,no SQL joins
+DSH-E3,nonparametric density estimation,synthetic/real,closed-form components plus MC,computation and value curves,no relational players

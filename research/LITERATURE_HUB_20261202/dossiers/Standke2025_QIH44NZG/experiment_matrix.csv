@@ -1,0 +1,7 @@
+主题,查询/聚合,玩家,理论前沿,算法状态,对D1-P的关系
+基础来源,CQ membership,内生事实,∃-hierarchical,满足子集计数,用于来源层基线
+线性聚合,SUM/COUNT,内生事实,∃-hierarchical,线性期望/计数,可对逐坐标线性部分核对
+去重聚合,COUNT DISTINCT,内生事实,all-hierarchical,按值的存在性分解,AB-J1/J2必须独立审计
+极值,MIN/MAX,内生事实,all-hierarchical,值分布与联盟大小,不自动覆盖整表评分
+平均/分位数,AVG/quantile,内生事实,q-hierarchical,值与数量状态,与V1比例结构相关但不等价
+重复检测,has-duplicates,内生事实,sq-hierarchical,重复值状态,HAVING/重复路径的理论参照

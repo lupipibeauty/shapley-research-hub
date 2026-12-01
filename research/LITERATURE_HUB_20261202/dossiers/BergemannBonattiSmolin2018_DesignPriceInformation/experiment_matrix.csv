@@ -1,0 +1,3 @@
+evidence_id,location,evidence_type,setting,reported_support,evidence_state
+BBS-THEORY-01,"PDF p.7--15","theoretical model","finite states/actions and menus of statistical experiments","defines type-dependent incremental information value and revenue-maximizing IC/IR menu","PDF_TEXT_AND_FULL_SLICE_LOCATED"
+BBS-THEORY-02,"PDF p.16 onward","explicit constructions","binary actions/types then many actions","derives structural and special-case menu results","FULL_SLICE_LOCATED_VISUAL_PENDING"

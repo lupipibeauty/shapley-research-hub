@@ -1,0 +1,21 @@
+{
+  "paper_id": "P427f7286f52e4f",
+  "title": "Computing the Shapley Value of Facts in Query Answering",
+  "authors": [
+    "Daniel Deutch",
+    "Nave Frost",
+    "Benny Kimelfeld",
+    "Mikaël Monet"
+  ],
+  "year": 2022,
+  "venue": "SIGMOD 2022 / arXiv:2112.08874v2",
+  "doi": null,
+  "zotero_status": "METADATA_ONLY",
+  "source_type": "official_remote_original_pdf",
+  "remote_pdf_url": "https://arxiv.org/pdf/2112.08874",
+  "pages": 14,
+  "local_pdf_path": null,
+  "local_pdf_sha256": null,
+  "read_scope": "full_remote_pdf_text_audited",
+  "version_caveat": "Zotero 未找到本地附件；本轮使用 arXiv 官方全文 PDF 逐页阅读。由于未下载到本地，未填写本地文件哈希。"
+}

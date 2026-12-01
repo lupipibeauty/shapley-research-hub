@@ -1,0 +1,5 @@
+experiment_id,task,data,methods,metrics,limitation
+BS-E1,noisy-label detection,15 classification datasets,Data Shapley and Beta variants,F1 score,ML training utility
+BS-E2,subsample learning,classification datasets,eight valuation methods,accuracy,not database query
+BS-E3,point addition/removal,synthetic and real datasets,Beta/Data Shapley,relative area and accuracy,weight choice affects target
+BS-E4,ablation/model change,logistic regression and SVM,Beta variants,performance summary,not standard efficiency game

@@ -1,0 +1,14 @@
+{
+  "title": "Ensemble Shapley: Toward an Efficient and Reliable Data Valuation With Guided Ensemble Aggregation",
+  "authors": "Jiang 等",
+  "year": 2026,
+  "doi": "10.1109/TKDE.2026.3656661",
+  "source_type": "Zotero 原文条目下的中文 mono OCR/PDF 文本；未找到可核验的英文原始 PDF",
+  "pdf_path": "<USER_HOME>\\Zotero\\storage\\9ND4L42X\\Jiang 等 - 2026 - Ensemble Shapley Toward an Efficient and Reliable Data Valuation With Guided Ensemble Aggregation.no_watermark.zh-CN.mono.pdf",
+  "physical_pages": 14,
+  "sha256": "0fb056decd67a33c35cfd40d6e300fc21dfdd075a698070ad9d567db63e9f173",
+  "extraction": "workspace/batch8_text/Jiang_EnsembleShapley2026.txt",
+  "read_scope": "完整 14 页文本；正文、算法、定理、实验段落逐段核对；未声称存在附录或英文版本",
+  "verification_status": "FULL_MONO_TEXT_AUDITED / MONO_FALLBACK",
+  "code_status": "论文正文给出复现实验网址线索，但本轮未核验固定 commit、作者代码运行结果或官方数据生成脚本"
+}

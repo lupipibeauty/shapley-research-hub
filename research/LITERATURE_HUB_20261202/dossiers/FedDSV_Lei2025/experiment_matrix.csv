@@ -1,0 +1,9 @@
+experiment,model/data,participants,participation_setting,methods,metrics,evidence_page,scope
+Weighting,MNIST/CIFAR-10,动态用户集合,固定50轮，比较uniform/step/linear/exponential/cosine,FedDSV exact per round,归一化MAE,11028,论文实验
+Fairness,MNIST/CIFAR-10,单个固定数据集参与比例0.1–1,动态加入/离开,TMC/TGMC/SMC/GMC,原始和归一化SV,11028–11029,论文实验
+Effectiveness,MNIST/CIFAR-10,5个动态用户,比较i.i.d./non-i.i.d.,Exact/GMC/TMC/TGMC/SMC,MAE/MSE,11029,论文实验
+Similarity,MNIST/CIFAR-10,10个参与者,50 epochs,Exact/GMC/TMC/TGMC/SMC,SV相似度,11029,论文实验
+Efficiency,MNIST/CIFAR-10,动态参与,仅计SV估计时间,Exact/GMC/TMC/TGMC/SMC,时间及相对精确时间比例,11030,论文实验
+Switching,MNIST/CIFAR-10,动态切换概率q,10次重复,Exact/GMC/TMC/TGMC/SMC,MAE,11030,论文实验
+LowQuality,MNIST/CIFAR-10,20%参与者注入0.3%错误数据,10次重复,贡献排序与随机,低质量识别比例,11030–11031,论文实验
+Current-D1P,12逻辑记录,记录玩家,可选阶段映射,不能直接视为FedDSV,需另建同目标实验,UNVERIFIED,仅概念映射

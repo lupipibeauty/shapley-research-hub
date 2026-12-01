@@ -1,0 +1,4 @@
+experiment_id,source_location,query_or_data,player_definition,utility,reported_result,relevance,boundary
+QG-E1,PDF p.1-2,Boolean CQ Store(x)^Receives(x,y)^Store(y),database tuples,Boolean 0/1,illustrative cause and Shapley values,shows tuple-level game,self-join appears in example
+QG-E2,PDF p.3,scalar SUM and MAX over conjunctive query,selected tuples endogenous,aggregate answer,complexity discussion,not full benchmark,no GROUP BY
+QG-E3,PDF p.6-7,hierarchical versus non-hierarchical CQs,fixed target tuple,Shapley of query answer,tractability dichotomy and FPRAS boundary,not multi-coordinate report value

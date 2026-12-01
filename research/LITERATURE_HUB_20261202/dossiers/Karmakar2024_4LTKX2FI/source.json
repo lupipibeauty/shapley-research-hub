@@ -1,0 +1,26 @@
+{
+  "paper_id": "UM4AXWTR",
+  "title": "Expected Shapley-Like Scores of Boolean Functions: Complexity and Applications to Probabilistic Databases",
+  "authors": [
+    "Pratik Karmakar",
+    "Mikaël Monet",
+    "Pierre Senellart",
+    "Stéphane Bressan"
+  ],
+  "year": 2024,
+  "venue": "arXiv preprint arXiv:2401.06493v2",
+  "doi": "10.48550/arXiv.2401.06493",
+  "parent_item": "UM4AXWTR",
+  "original_attachment": "4LTKX2FI",
+  "child_title": "PDF",
+  "pdf_path": "<USER_HOME>\\Zotero\\storage\\4LTKX2FI\\Karmakar 等 - 2024 - Expected Shapley-Like Scores of Boolean Functions Complexity and Applications to Probabilistic Data.pdf",
+  "sha256": "6FDF709B23D3C578462F1FD35D40243EE3F2C70B283F0D6EB5286731E2782DE8",
+  "pages": 27,
+  "selection_rule": "selected original PDF; no mono/dual/translation marker",
+  "status": "LOCAL_TEXT_AUDITED_HUMAN_REVIEW_REQUIRED",
+  "deepseek": {
+    "flash_scan": "COMPLETED_OR_CACHED_PAGES_1_3",
+    "v4_deep": "API_RETURNED_BLANK_JSON_NOT_USED_AS_EVIDENCE",
+    "balance_test": "AVAILABLE"
+  }
+}

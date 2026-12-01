@@ -1,0 +1,4 @@
+experiment_id,setting,object,method,result,limitation
+PA-E1,cell-count example,8-cell count vector,linear query matrix,展示COUNT/SUM/AVG与span,示例性而非大规模实验
+PA-E2,interactive pricing,query sets and prior purchases,conditional pricing,讨论无披露无套利无遗憾,不是记录级支付
+PA-E3,complexity,arbitrary query sets,price deduction and consistency,NP-complete边界,价值函数不是Shapley

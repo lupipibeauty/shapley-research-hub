@@ -1,0 +1,13 @@
+{
+  "title": "Scorpion: Explaining Away Outliers in Aggregate Queries",
+  "authors": [
+    "Eugene Wu",
+    "Samuel Madden"
+  ],
+  "venue": "PVLDB 6(8), 2013",
+  "local_file": "<USER_HOME>/Downloads/scorpion-vldb13.pdf",
+  "local_version": "作者PVLDB PDF，正文12页",
+  "sha256": "55F19BCA67547E75E172F277C30F3AB60B5DD90937975BAC95C346A92EF82596",
+  "read_scope": "全文文本精读，覆盖问题定义、影响函数、三类聚合性质、DT/MC/NAIVE算法、Merger、实验和限制",
+  "evidence_status": "FULL_LOCAL_PDF_TEXT_AUDITED / FIGURE_VISUAL_AUDIT_PENDING"
+}

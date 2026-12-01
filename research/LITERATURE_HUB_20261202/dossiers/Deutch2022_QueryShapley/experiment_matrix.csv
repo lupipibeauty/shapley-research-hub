@@ -1,0 +1,5 @@
+实验部分,数据/查询,方法,指标,原文证据,支持度
+精确算法,40个查询；TPC-H 1.4GB、IMDB 1.2GB；95,803个输出元组, d-D 电路精确 Shapley,编译成功率、运行时间、内存、超时,PDF pp.8–10,支持工程可行性而非任意查询保证
+CNF Proxy,同一40查询,Proxy 与 Monte Carlo/Kernel SHAP, nDCG、Precision@k、时间,PDF pp.8–10,支持排序代理的经验效果
+混合策略,同一基准,2.5秒精确超时后切换 Proxy,排名质量与时间,PDF p.2、pp.9–10,支持工程折中
+环境,Python 3.6、PostgreSQL 11.10、ProvSQL、c2d、Debian 14.04,固定硬件 1TB RAM、Xeon Gold 6252,完整端到端成本,PDF p.8,环境记录充分但与当前 Windows 不同

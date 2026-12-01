@@ -1,0 +1,6 @@
+experiment,setup,reported_result,data_or_model,limitations,relation_to_D1P
+conceptual_value_chain,文献综合,主阶段与辅助活动,无实证数据,框架性描述,可用于定义数据产品角色
+theorem_1,线性回归与独立预测变量,福利最优误差条件,解析模型,不含SQL,不可直接迁移
+shapley_pricing,联盟边际误差收益,Shapley支付激励最优精度,所有提供者子集的解析/期望边际,计算O(2^J),可作机制语义对照
+loo_pricing,只算全体减一人,O(J)支付且在假设下福利最优,独立预测变量,不是标准Shapley一般等价,不适用于JOIN互补
+numerical_example,两预测变量,约10和1.8美分支付,作者手算示例,非数据库数据,仅说明支付尺度

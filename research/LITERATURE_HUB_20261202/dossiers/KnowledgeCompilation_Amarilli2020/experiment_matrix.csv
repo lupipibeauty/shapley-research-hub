@@ -1,0 +1,5 @@
+experiment,target,input,method,metric,status
+KC-R0,bounded pathwidth,Boolean circuits,uOBDD compilation,size/width/time,THEOREM
+KC-R1,bounded treewidth,Boolean circuits,d-SDNNF compilation,size/width/time,THEOREM
+KC-R2,lower bounds,monotone CNF/DNF,OBDD/SDNNF targets,exponential width/size,THEOREM
+KC-R3,D1-P lineage,SQL source circuit,compile then model-count,source width and Shapley cost,NOT_RUN

@@ -1,0 +1,21 @@
+{
+  "paper_id": "P020d91febbdde8",
+  "title": "ASSS: Adaptive Stratified Sampling for Shapley-like Values",
+  "authors": [
+    "Junyuan Pang",
+    "Jiayao Zhang",
+    "Jiazheng Song",
+    "Jinfei Liu",
+    "Kui Ren"
+  ],
+  "year": 2026,
+  "venue": "Proc. ACM Manag. Data, Vol. 4, No. 3 (SIGMOD), Article 139",
+  "doi": "10.1145/3802016",
+  "zotero_pdf": "<USER_HOME>\\Zotero\\storage\\9QURVFKB\\Pang 等 - 2026 - ASSS  Adaptive Stratified Sampling for Shapley-like Values.no_watermark.zh-CN.LR_dual.pdf",
+  "page_count": 28,
+  "sha256": "750f7832b8e62e37a56e07f316912136bb11e6f66aadd5367e40383dfa77eae4",
+  "read_scope": "FULL_DUAL_TEXT_AUDITED",
+  "version_note": "当前 Zotero 检出 dual 双语版本；未检出可直接核验的单语原文。正文英文与中文并列，按 ACM 页码记录。",
+  "text_source": "workspace/batch7_text/P020d91febbdde8.txt",
+  "evidence_status": "已完成全文结构、关键定理、Algorithm 1/3/4、实验设置和结论审计。"
+}

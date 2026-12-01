@@ -1,0 +1,14 @@
+{
+  "title": "Faithful Group Shapley Value",
+  "authors": "Lee 等",
+  "year": 2026,
+  "doi": "10.48550/arXiv.2505.19013",
+  "source_type": "Zotero 原文条目下的中英 dual PDF 文本；本轮按双语全文读取",
+  "pdf_path": "<USER_HOME>\\Zotero\\storage\\AYZXJH6G\\Lee 等 - 2026 - Faithful Group Shapley Value.no_watermark.zh-CN.LR_dual.pdf",
+  "physical_pages": 53,
+  "sha256": "f766e6a005defe6025f61aafc6a6d1b051dd947177ce210839f79c07f45aca1d",
+  "extraction": "workspace/batch8_text/Lee_FaithfulGroupShapley2026.txt",
+  "read_scope": "正文10页、附录A及附录C至物理页53；定理、算法、主要证明和实验逐段检查",
+  "verification_status": "FULL_DUAL_TEXT_AUDITED / DUAL_FALLBACK",
+  "code_status": "论文给出 Faithful_GSV GitHub 地址；本轮未把仓库代码运行结果混入论文证据，固定 commit 尚待单独核验"
+}

@@ -1,0 +1,19 @@
+{
+  "citation_key": "BCRel_2022_Jethani_17",
+  "paper_id": "Pe81860416e8917",
+  "title": "FastSHAP: Real-Time Shapley Value Estimation",
+  "authors": [
+    "Neil Jethani",
+    "Mukund Sudarshan",
+    "Ian Covert",
+    "Su-In Lee",
+    "Rajesh Ranganath"
+  ],
+  "year": 2022,
+  "venue": "International Conference on Learning Representations",
+  "canonical_landing_page": "https://openreview.net/pdf?id=Zq2G_VTV53T",
+  "local_attachment": "<USER_HOME>\\Zotero\\storage\\CDCNRG5Y\\Jethani 等 - 2022 - FastSHAP Real-time shapley value estimation.no_watermark.zh-CN.LR_dual.pdf",
+  "sha256": "c4240fdd6d48aa33cd0ec0ee079bc6f813b3d806abc4cb74894a3fa0d550a672",
+  "page_count": 23,
+  "dossier_status": "PARTIALLY_VERIFIED_FIRST_PASS"
+}

@@ -1,0 +1,5 @@
+evidence_id,location,evidence_type,setting,reported_support,evidence_state
+EB-REV-01,"Abstract; §2, PDF pp.1--6","systematic-review method","five databases; studies before 2024-02-29; 75 included","the paper maps literature rather than running a shared benchmark","PDF_TEXT_AND_SLICE_LOCATED"
+EB-REV-02,"§5.1; Fig.7/Table 8, PDF pp.14--20","taxonomy construction","input type, application context, and technique categories","a comparison matrix must preserve these axes rather than conflate them","PDF_TEXT_AND_SLICE_LOCATED"
+EB-REV-03,"§6.1.3, PDF pp.20--22","secondary algorithm discussion","exact and approximate Shapley-related methods in ML/federated settings","use only to locate original papers; no new accuracy claim is verified here","PDF_TEXT_AND_SLICE_LOCATED"
+EB-REV-04,"§9.2--9.4, PDF pp.30--32","review conclusion/limitations","cross-domain definition, taxonomy, agenda; incomplete database coverage and subjective primary categorisation","taxonomy coverage is useful but not exhaustive or an empirical performance result","PDF_TEXT_AND_SLICE_LOCATED"

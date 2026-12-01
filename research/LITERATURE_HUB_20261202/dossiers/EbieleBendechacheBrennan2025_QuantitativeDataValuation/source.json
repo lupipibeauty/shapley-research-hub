@@ -1,0 +1,23 @@
+{
+  "citation_key": "BCRel_2025_Ebiele_03",
+  "paper_id": "P7f9aeccaa907fa",
+  "title": "Quantitative Data Valuation Methods: A Systematic Review and Taxonomy",
+  "authors": [
+    "M. Ebiele",
+    "O. Bendechache",
+    "P. Brennan"
+  ],
+  "year": 2025,
+  "venue": "ACM Journal of Data and Information Quality, 17(2), Article 10",
+  "doi": "10.1145/3736178",
+  "local_attachment": "<USER_HOME>\\Downloads\\3736178.pdf",
+  "attachment_version": "ACM published article PDF",
+  "sha256": "07c86eaf756f82db207bfbd3dd63d10e0c96b724e446c930f70086778cd6e027",
+  "page_count": 39,
+  "processing": {
+    "scan_chunks": 14,
+    "deep_chunks": 14,
+    "source_text": "<SOURCE_WORKSPACE>\\tmp\\3736178.txt"
+  },
+  "dossier_status": "PARTIALLY_VERIFIED_FIRST_PASS"
+}

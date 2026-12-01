@@ -1,0 +1,33 @@
+{
+  "paper_id": "Pd318a3e3e1cebc",
+  "title": "Dynamic Shapley Computation",
+  "authors": [
+    "Xuan Yang",
+    "Hsi-Wen Chen",
+    "Ming-Syan Chen",
+    "Jian Pei"
+  ],
+  "year": 2026,
+  "venue": "arXiv:2605.20620v1",
+  "doi": "10.48550/arXiv.2605.20620",
+  "zotero_item": "Pd318a3e3e1cebc",
+  "source_type": "original_english_pdf",
+  "original_english_pdf_found": true,
+  "pdf_path": "<USER_HOME>\\Zotero\\storage\\EJGMZF2P\\Yang 等 - 2026 - Dynamic Shapley Computation.pdf",
+  "pages": 27,
+  "pdf_sha256": "37d6b1ac7d1285b38af63ab29606e47a4cf2ccc11e72b0cc63f097bb2f213da5",
+  "read_scope": "full_original_text_extracted_and_audited",
+  "fallback_files": [
+    {
+      "path": "<USER_HOME>\\Zotero\\storage\\2RC6JIDJ\\Yang 等 - 2026 - Dynamic Shapley Computation.no_watermark.zh-CN.LR_dual.pdf",
+      "sha256": "de5e4abdf2e22530de3ef3bff258e1c00a4bf3ca988ff89d58f6ff663b27954c",
+      "pages": 27
+    },
+    {
+      "path": "<USER_HOME>\\Zotero\\storage\\B5RBJ5R2\\Yang 等 - 2026 - Dynamic Shapley Computation.no_watermark.zh-CN.mono.pdf",
+      "sha256": "b4fb83b5c89c88f83f627024b8d421d1e72d3a47ea928bc9d80de6c41ed19479",
+      "pages": 27
+    }
+  ],
+  "version_caveat": "已找到并优先使用独立英文原文 PDF；双语 dual 和 mono 仅作为交叉核对附件。"
+}

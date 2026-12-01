@@ -1,0 +1,4 @@
+experiment_id,data,query,player,utility,comparison,limitation
+CD-E1,GtoPdb,真实BJP论文中的数据引用查询,输入tuple,固定credit k,三种Distribution Strategy,不是D1-P整表价值
+CD-E2,GtoPdb,复杂/合成SPJ查询,输入tuple,固定credit k,策略敏感性,未比较动态更新
+CD-E3,GtoPdb,真实与合成查询,tuple及curator,分配后的credit,传统引用与credit distribution,不是来源编译复杂度实验

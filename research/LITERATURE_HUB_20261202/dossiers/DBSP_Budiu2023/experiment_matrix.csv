@@ -1,0 +1,5 @@
+experiment,target,data,method,metric,status
+DBSP-R0,incremental relational algebra,SQL/stream examples,DBSP,correctness and delta cost,READ_FROM_PAPER
+DBSP-R1,DISTINCT/JOIN maintenance,streaming relation examples,DBSP incremental rules,work and state size,READ_FROM_PAPER
+DBSP-R2,full SQL implementation,DBSP Rust implementation,DBSP,throughput/maintenance cost,READ_FROM_PAPER
+DBSP-R3,dynamic report Shapley,D1-P update stream,DBSP plus Shapley layer,incremental payment correctness,NOT_RUN

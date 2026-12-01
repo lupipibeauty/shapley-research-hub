@@ -1,0 +1,5 @@
+experiment,target,data,method,metric,status
+FIVM-R0,three-table SUM JOIN,R/S/T toy query,F-IVM vs DBToaster/first-order IVM,update time/memory,READ_FROM_PAPER
+FIVM-R1,group-by and compound aggregates,synthetic and benchmark relational data,F-IVM,view size/runtime,READ_FROM_PAPER
+FIVM-R2,path queries,graph/path instances,F-IVM vs IVM engines,scaling,READ_FROM_PAPER
+FIVM-R3,dynamic Shapley report,D1-P updates,F-IVM plus independent Shapley layer,incremental payment correctness,NOT_RUN

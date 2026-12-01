@@ -1,0 +1,5 @@
+实验部分,数据与规模,方法,指标,原文证据,支持度
+精确计算,Academic 92 queries；IMDB 197；TPC-H 12；共301 queries,ExaBan/Sig22,成功率、运行时间、1小时超时,PDF pp.14–17,支持 d-tree 精确 Banzhaf 工程表现
+确定性近似,同上,AdaBan0.1/MC,成功率、相对误差、时间,PDF pp.17–18,支持区间近似表现
+排名/top-k,同上,IchiBan/CNFProxy/MC,排名准确性、top-k、时间,PDF pp.18–22,支持排名目标，不支持收益分配
+环境,Python 3.9、Debian 14.04、1TB RAM、Xeon Gold 6252,每次1小时超时,完整运行环境,PDF p.14,与当前 Windows 环境不同

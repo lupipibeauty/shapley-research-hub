@@ -1,0 +1,24 @@
+{
+  "paper_id": "P24F3MBX",
+  "title": "Tractability Frontiers of the Shapley Value for Aggregate Conjunctive Queries",
+  "authors": [
+    "Christoph Standke",
+    "Benny Kimelfeld"
+  ],
+  "year": 2025,
+  "venue": "Proceedings of the ACM on Management of Data",
+  "doi": "10.1145/3767720",
+  "parent_item": "P24F3MBX",
+  "original_attachment": "QIH44NZG",
+  "child_title": "Preprint PDF",
+  "pdf_path": "<USER_HOME>\\Zotero\\storage\\QIH44NZG\\Standke和Kimelfeld - 2025 - Tractability Frontiers of the Shapley Value for Aggregate Conjunctive Queries.pdf",
+  "sha256": "A275A934BBF8986762CCF035A273B83E5279F217BD3D33275097E3E371BFFF6D",
+  "pages": 38,
+  "selection_rule": "manual original preprint PDF; excluded siliconflowfree-mono and siliconflowfree-dual",
+  "status": "LOCAL_TEXT_AUDITED_HUMAN_REVIEW_REQUIRED",
+  "deepseek": {
+    "flash_scan": "COMPLETED_PAGES_1_3",
+    "v4_deep": "API_RETURNED_BLANK_JSON_NOT_USED_AS_EVIDENCE",
+    "balance_test": "AVAILABLE"
+  }
+}

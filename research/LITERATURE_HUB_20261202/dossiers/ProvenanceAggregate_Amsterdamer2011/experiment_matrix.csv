@@ -1,0 +1,5 @@
+experiment,target,input,method,metric,status
+AGG-R0,SUM annotated provenance,employee/department salary example,K-semimodule expression,semantic preservation,READ_FROM_PAPER
+AGG-R1,MIN/MAX compatibility,small set/bag examples,semimodule and homomorphism,set/bag equivalence,READ_FROM_PAPER
+AGG-R2,D1-P COUNT/SUM semantics,D1-P SQL,independent implementation,bag and NULL equivalence,NOT_RUN
+AGG-R3,D1-P V1/V2,full report,value plus provenance state,Shapley target equivalence,UNVERIFIED

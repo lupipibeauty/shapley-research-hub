@@ -1,0 +1,4 @@
+evidence_id,location,design,comparison,reported_support,evidence_state
+AH-EX-01,"p.4, Figs.2--4","single decision, exponential U(x)=1-exp(-x/rho), independent lotteries B and C","EUI vs BPI","both rankings cross at rho=$750; illustrates within-problem equivalence","SOURCE_PAGE_AND_PUBLISHER_TEXT_VERIFIED"
+AH-EX-02,"p.5, Figs.5--7","two departments, shared exponential utility, information B vs D","EUI vs BPI","for overlapping rho $2,200--$4,850 the rankings disagree","SOURCE_PAGE_AND_PUBLISHER_TEXT_VERIFIED"
+AH-EX-03,"p.7--8, Figs.8--9","combined organizational decision tree","department vs organization values","BPI/CEI agree across levels under stated assumptions; EUI curves differ","SOURCE_PAGE_AND_PUBLISHER_TEXT_VERIFIED"

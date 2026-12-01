@@ -1,0 +1,5 @@
+实验对象,数据/查询,玩家/变量,表示,指标,原文边界,对D1-P关系
+Boolean示例,DNF与d-D电路,Boolean变量,概率加权函数,expected Shapley/Banzhaf,理论演示,仅作来源电路基线
+ProvSQL TPC-H,TPC-H 1GB与8个查询,数据库事实,provenance+d-D,编译/求解时间,p.15–17,可审计ProvSQL路线
+确定性退化,概率全为1,事实变量,Algorithm 1简化版,普通Shapley,`O(|C||V|^3)`,与D1-P确定性来源更接近
+概率场景,事实独立概率,事实变量,TID provenance,expected score,不是整表固定收入价值,不直接等价

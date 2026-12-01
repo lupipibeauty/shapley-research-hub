@@ -1,0 +1,14 @@
+{
+  "title": "Data Shapley: Equitable Valuation of Data for Machine Learning",
+  "authors": "Ghorbani, Amirata; Zou, James",
+  "year": 2019,
+  "venue": "Proceedings of ICML 2019, PMLR 97",
+  "doi": "",
+  "source_type": "Zotero 中文 mono PDF；本批次按完整 10 页文本读取",
+  "pdf_path": "<USER_HOME>\\Zotero\\storage\\3NPRP26G\\Ghorbani 等 - 2019 - Data Shapley Equitable Valuation of Data for Machine Learning.no_watermark.zh-CN.mono.pdf",
+  "physical_pages": 10,
+  "sha256": "4ade9c19bcb1ad76171f46d22d1bcfa2ef97f9a9a50b0850daffda69ddeee1b7",
+  "extraction": "workspace/batch9_text/DataShapley_GhorbaniZou2019.txt",
+  "verification_status": "FULL_MONO_TEXT_AUDITED / MONO_FALLBACK",
+  "code_status": "论文正文与附录引用的 TMC-Shapley/G-Shapley 方法已重建；作者代码固定版本和原始数据脚本本轮未运行"
+}

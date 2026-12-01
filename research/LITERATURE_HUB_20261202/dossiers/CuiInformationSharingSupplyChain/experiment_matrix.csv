@@ -1,0 +1,5 @@
+evidence_id,location,data/design,metric,reported_result,evidence_state
+CUI-01,"p.11 Table 1/Fig.1","US CPG firm; 51 product lines; 126 weeks in 2009--2011","sales/order variability","order CV generally exceeds sales CV; promotions cause peaks","SLICE_LOCATED_NEEDS_PAGE_IMAGE"
+CUI-02,"p.17 Table 3","14 products held-out order forecasts","MAPE, relative RMSE, MSE improvement","InfoSharing improves nearly all products; total MAPE reported 56.45% to 33.36%","SLICE_LOCATED_NEEDS_PAGE_IMAGE"
+CUI-03,"p.25--28 Figs.2--4","ARIMA(0,1,1) numerical settings","MSE percentage improvement","value depends on policy, decision-deviation weight and lambda; declines with lambda in stated cases","SLICE_LOCATED_NEEDS_PAGE_IMAGE"
+CUI-04,"p.31 Table 4","aggregate 14-product evaluation","MAPE decomposition","reported 40.90% total improvement, separated into statistical and operational knowledge components","SLICE_LOCATED_NEEDS_PAGE_IMAGE"

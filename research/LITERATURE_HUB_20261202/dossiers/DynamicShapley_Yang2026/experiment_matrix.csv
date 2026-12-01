@@ -1,0 +1,6 @@
+实验问题,模型-数据集,更新类型,比较对象,主要指标,论文证据位置,支持度
+RQ1,WKNN/MNIST；DT/Iris；RBF-SVM/Breast Cancer；CNN/MNIST；GCN/Cora,任务增量,D-Shap/Global-MC/TMC-Shapley/Comple-S/学习型基线,Spearman rho；Pearson r；每次更新时间T,PDF p.7-8；Table 1,支持论文内任务增量结论
+RQ2,同上,玩家增量,D-Shap/Global-MC/TMC-Shapley/Comple-S/B-Delta,Spearman rho；Pearson r；每次更新时间T,PDF p.8；Table 2,支持论文内玩家增量结论
+RQ3,同上,局部性消融,D-Shap与特征距离；匹配/不匹配支持集,相关系数与支持集敏感性,PDF p.8-9；Tables 3-4；Appendix D.2,支持局部性相关结论
+RQ4,同上,矩阵构建,D-Shap与朴素自估值,构建时间与加速比,PDF p.9；Table 5；Appendix D.3,支持共享子集调度工程结论
+重复与环境,全部设置,每个实验5个随机种子；MC上限5000样本,收敛阈值、CPU/RAM/GPU环境,PDF p.7；pp.21-22,方法记录充分但不是数据库实验

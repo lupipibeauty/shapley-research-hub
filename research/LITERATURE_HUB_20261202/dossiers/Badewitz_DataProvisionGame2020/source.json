@@ -1,0 +1,14 @@
+{
+  "title": "The Data Provision Game: Researching Revenue Sharing in Collaborative Data Networks",
+  "authors": [
+    "Wolfgang Badewitz",
+    "Simon Kloker",
+    "Christof Weinhardt"
+  ],
+  "venue": "IEEE CBI 2020",
+  "local_file": "<USER_HOME>/Downloads/Badewitz-Kloker-Weinhardt--The-Data-Provision-Game.pdf",
+  "local_version": "作者会议PDF，正文10页",
+  "sha256": "D7EEB3634512A4E49AAF83A845562ED58052860BE715F6F9D6B827B7787A2EE3",
+  "read_scope": "全文文本精读，覆盖数据价值链、博弈模型、Theorem 1/2、Shapley Pricing、Leave-One-Out Pricing、数值例子和限制",
+  "evidence_status": "FULL_LOCAL_PDF_TEXT_AUDITED / FIGURE_VISUAL_AUDIT_PENDING"
+}

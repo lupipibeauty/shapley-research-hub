@@ -1,0 +1,25 @@
+{
+  "paper_id": "KaraOlteanuSuciu2024",
+  "title": "From Shapley Value to Model Counting and Back",
+  "authors": [
+    "Ahmet Kara",
+    "Dan Olteanu",
+    "Dan Suciu"
+  ],
+  "year": 2024,
+  "venue": "Proceedings of the ACM on Management of Data (PODS)",
+  "volume": 2,
+  "issue": 2,
+  "article": 79,
+  "doi": "10.1145/3651142",
+  "public_source": "https://par.nsf.gov/servlets/purl/10518839",
+  "arxiv": "https://arxiv.org/abs/2306.14211",
+  "source_class": "EXTERNAL_PUBLIC_PDF_NOT_IN_ZOTERO_BIB",
+  "pdf_path": "<SOURCE_WORKSPACE>\\tmp\\researchlab_v2\\workspace\\external_sources\\Kara2024.pdf",
+  "sha256": "D033C4FC1AF5E1ADED1FEAD0B6CB49FD5C5396D8AA44254D41FA22DF64C03B94",
+  "pages": 23,
+  "selection_rule": "public full-text PDF; no translation/mono/dual/OCR variant",
+  "status": "LOCAL_TEXT_AUDITED_HUMAN_REVIEW_REQUIRED",
+  "deepseek": "PENDING_INDEXED_RUN",
+  "notes": "The title/DOI were absent from the supplied Zotero BibTeX and local Zotero API at the time of acquisition. This record must not be treated as a Zotero attachment."
+}

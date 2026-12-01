@@ -1,0 +1,23 @@
+{
+  "citation_key": "BCRel_2025_Ai_01",
+  "paper_id": "P0b5def1397b583",
+  "title": "An Instrumental Value for Data Production and its Application to Data Pricing",
+  "authors": [
+    "Rui Ai",
+    "Boxiang Lyu",
+    "Zhaoran Wang",
+    "Zhuoran Yang",
+    "Haifeng Xu"
+  ],
+  "year": 2025,
+  "venue": "Proceedings of the 42nd International Conference on Machine Learning (PMLR 267)",
+  "pages": "822--856",
+  "doi": null,
+  "canonical_landing_page": "https://proceedings.mlr.press/v267/ai25c.html",
+  "local_attachment": "<USER_HOME>\\Zotero\\storage\\9EDITCCD\\Ai 等 - 2025 - An instrumental value for data production and its application to data pricing.no_watermark.zh-CN.mono.pdf",
+  "attachment_selection": "本地 Zotero 附件；文件名含 mono，PDF 共 35 页。原始英文作者摘要以 PMLR 论文页为准；本地附件为可阅读的中文 mono 版本。",
+  "sha256": "c800c3717ee573d6f73f35353dc477fc598fcbb4fa08c8ea493cf01cee9496ee",
+  "local_extraction_status": "TEXT_EXTRACTED; PDF 页码已保留；部分公式需以渲染页而非乱码文本复核。",
+  "dossier_status": "PARTIALLY_VERIFIED_FIRST_PASS",
+  "human_review_status": "REQUIRED: theorem statements, Appendix formulae, and all numeric experiment results"
+}

@@ -1,0 +1,4 @@
+experiment_id,section,dataset,query_or_task,players,utility_or_score,system_setting,metrics,evidence_status,relation_to_D1P
+LX-E1,§3,Natality约400万行约200属性,按收入组/种族的GROUP BY计数,输入元组,intervention/aggravation解释分数,候选谓词最多p个,top-k解释与可视化,正文已核验,直接涉及聚合查询解释但不是Shapley
+LX-E2,§3,NSF grant约140万行3表约25属性,多表聚合查询演示,输入元组,解释分数,查询/属性交互,响应速度/用户界面,正文已核验,有多源关系但未定义收益分配
+LX-E3,§3,Adult约4.8万行约14属性,GROUP BY答案比较,输入元组,解释分数,Apriori+随机森林推荐,top-k/用户反馈,正文已核验,可作为报表解释层对照

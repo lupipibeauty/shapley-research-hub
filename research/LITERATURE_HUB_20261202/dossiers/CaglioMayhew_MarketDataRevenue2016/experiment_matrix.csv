@@ -1,0 +1,6 @@
+experiment,event/data,unit,window,main_result,confounder_or_limit
+QQQ migration,QQQ从AMEX到Nasdaq,Network B其他证券,2004-12-01前后三月,边际每笔收入上升后部分rebate交易所平均交易规模下降,QQQ自身结构变化被排除但市场成分仍需控制
+ETF migration,40只ETF从AMEX到NYSE,交易所×ETF,一月/三月,多数相关交易所平均交易规模显著增加，部分>500%,iNet在2006年1月迁移造成混杂
+ETF outflow,40只ETF离开Network B,其他Network B股票,一月/三月,Arca/Nasdaq/National平均交易规模下降，AMEX上升,不同交易所市场份额变化
+tape shredding rules,7个交易所/NASD规则,Network B证券,事件窗口,NYSE Arca +87.4%，Nasdaq +35.7%，但等权检验不一致,影响集中在少数高成交量证券
+new formula,2007-04-01规则切换,Network A/B交易所,前三后三月,Network B Arca约+5%，AMEX约-13%，Network A影响弱,新规则同时引入NBBO报价激励

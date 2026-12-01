@@ -1,0 +1,4 @@
+experiment_id,source,query,semantics,reported_result,limitation
+PS-E1,论文图1-2,正关系代数示例,N[X]/N,展示多项式来源与包重数对应,示例非性能基准
+PS-E2,第5节,Datalog固定点,K关系,有限支持与固定点来源,需要omega连续条件
+PS-E3,第8节,不完整/概率数据库,有限分配格或概率半环,专门化查询求值,不是Shapley支付实验

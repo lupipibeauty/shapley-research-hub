@@ -1,0 +1,24 @@
+{
+  "citation_key": "BCRel_2024_Mandi_14",
+  "paper_id": "P33ee98c70e6158",
+  "title": "Decision-Focused Learning: Foundations, State of the Art, Benchmark and Future Opportunities",
+  "authors": [
+    "Jayanta Mandi",
+    "James Kotary",
+    "Senne Berden",
+    "Maxime Mulamba",
+    "Víctor Bucarey",
+    "Tias Guns",
+    "Ferdinando Fioretto"
+  ],
+  "year": 2024,
+  "venue": "Journal of Artificial Intelligence Research 81:1623--1701",
+  "local_attachment": "<USER_HOME>\\Zotero\\storage\\AR9WIFWP\\Mandi 等 - 2024 - Decision-focused learning Foundations, state of the art, benchmark and future opportunities.pdf",
+  "sha256": "d09c2c4291cfbe1d875bce79c9f1f93503cbf99eddea91255d988709c7161869",
+  "page_count": 79,
+  "processing": {
+    "scan_chunks": 27,
+    "deep_chunks": 27
+  },
+  "dossier_status": "PARTIALLY_VERIFIED_FIRST_PASS"
+}

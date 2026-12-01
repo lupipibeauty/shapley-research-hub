@@ -1,0 +1,4 @@
+method,target,utility,players,data,reported_metrics,scope
+Trad,exact Shapley,independent tuple utility,owners,World/TPC-H,runtime,baseline
+Perm-16/32,approximate Shapley,independent tuple utility,owners,World/TPC-H,error rate/runtime,approximation
+IUSV,exact Shapley,independent tuple utility,owners,World/TPC-H,runtime/UMOS/SC/SL,main method

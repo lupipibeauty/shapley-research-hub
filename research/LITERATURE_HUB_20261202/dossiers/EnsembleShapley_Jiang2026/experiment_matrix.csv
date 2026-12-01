@@ -1,0 +1,7 @@
+experiment_id,section,setting,players,utility,grouping_or_shards,repetitions,budget,metrics,evidence_status,relation_to_D1P
+J-E1,VI-B,噪声数据检测,100 owners,机器学习测试集性能,均匀分配到100 owners,50,多种评估迭代,F1/95%CI/迭代数/运行时间,正文已核验,不是SQL报表
+J-E2,VI-B,低价值数据移除,100 owners,分类准确率,按估值从低到高移除,未明确独立次数,有限迭代,准确率随移除比例,正文已核验,不是记录级整表价值
+J-E3,VI-B,估值相关性,100 owners,同一ML任务性能,8个数据集,未明确,同预算,Pearson/Spearman,正文已核验,用于比较估值排序而非目标等价
+J-E4,VI-C,分片数消融,MNIST简化版,ML性能,ES(m,h),50,2<=m<=50,最优F1/训练与聚合时间,正文已核验,只说明分片复用成本
+J-E5,VI-C,截断深度消融,MNIST简化版,ML性能,ES(m,h),50,h变化,训练/聚合时间与F1,正文已核验,不对应SQL来源深度
+J-E6,VI-D,非IID与扩展,8 datasets,ML测试效用,Dirichlet alpha 0.2/0.5/0.9/1000,n=100,多轮,性能/时间/相关性,正文已核验,无跨来源报表结构

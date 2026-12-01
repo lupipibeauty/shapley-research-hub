@@ -1,0 +1,6 @@
+实验对象,数据/查询,玩家定义,方法,指标,原文范围,对D1-P可迁移性
+SPJU Boolean,Academic/IMDB/TPC-H lineage,内生事实,ExaBan/ExaShap/LExaBan/LExaShap,成功率/运行时间,主要比较编译与梯度,来源层可迁移
+Aggregate COUNT/SUM,聚合 lineage 变体,内生事实,BNP+d-tree,精度/时间,支持聚合扩展,逐坐标需验证
+Aggregate MIN/MAX,聚合 lineage 变体,内生事实,semimodule d-tree,精度/时间,支持可能值集合,不等于V2联合评分
+GROUP BY,按组查询,内生事实,组级扩展,成功率/运行时间,论文给出扩展,完整35坐标需重新核对
+AVG/复杂整表评分,未解决或未来工作,记录包不明,不适用,不应伪造,论文列为未来,当前V1/V2需独立研究

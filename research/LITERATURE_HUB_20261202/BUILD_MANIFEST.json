@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-02",
+  "source_bib_sha256": "51c0ee27668a5bcb0e889c874ad001237b5870bf90c99cdb6d3ec4162393eb77",
+  "source_zip_sha256": "4927576a80225914dc9570cd0abdbf8947eae1d0892f9b9c8b691e57b2f0edc3",
+  "bib_record_count": 942,
+  "researchlab_directory_count": 50,
+  "archived_dossier_count": 47,
+  "workbook_rows_excluding_example": 174,
+  "workbook_title_groups": 173,
+  "note": "Directory count is not a unique-paper or researcher-accepted count."
+}

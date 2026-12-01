@@ -1,0 +1,6 @@
+item,setting,result,evidence,relation_to_D1P
+Fair-Revenue-Max,一般数据市场+阈值约束,指数变量线性规划,PDF第1-2页,不是固定报表Shapley
+Theorem1,单买方且阈值相同,精确求解NP-hard,PDF第2页,只能作为联合分配优化背景
+Theorem2,买方效用submodular,PST多对数双准则近似,PDF第2页,当前V2需先证明submodular且目标不同
+future,superadditive/特征互补,论文明确列为未来方向,PDF第2页,与JOIN互补具有启发但非同一问题
+implementation,作者代码/实例,扩展摘要未提供,未核验,不能登记为复现成功

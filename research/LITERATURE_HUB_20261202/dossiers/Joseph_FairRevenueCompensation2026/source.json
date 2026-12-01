@@ -1,0 +1,16 @@
+{
+  "title_in_pdf": "Fair Revenue Distribution in Data Markets",
+  "title_in_user_metadata": "Fair Revenue Compensation in Data Markets",
+  "authors": [
+    "Nathan Joe Joseph",
+    "Jiaxin Song",
+    "Bhaskar Ray Chaudhury"
+  ],
+  "venue": "AAMAS 2026 Extended Abstracts, pp. 3579-3581",
+  "doi": "10.65109/VHME3099",
+  "local_file": "<USER_HOME>/Downloads/VHME3099.pdf",
+  "local_version": "AAMAS extended abstract, PDF物理页3页",
+  "sha256": "F6951ED3F6DD815A2C008C56EB85D4DB0899B1D3D39457CF1C764B545B3B7A29",
+  "read_scope": "全文3页逐页精读；标题、模型、Theorem 1/2、PST近似框架、相关工作和未来方向均核对",
+  "evidence_status": "FULL_LOCAL_PDF_TEXT_AUDITED / EXTENDED_ABSTRACT_ONLY"
+}

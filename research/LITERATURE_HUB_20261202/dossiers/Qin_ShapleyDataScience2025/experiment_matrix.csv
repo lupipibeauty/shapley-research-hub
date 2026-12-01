@@ -1,0 +1,8 @@
+method,scope,exact_or_approx,main_assumption,reported_limitation,relation_to_D1P
+ROV/MC,模型无关,近似,可重复效用评价,高方差与重复调用,已作为完整排列MC基线
+KernelSHAP/LSV,模型无关,近似/回归,联盟抽样与核权重,样本量和回归成本,可作额外近似对照但目标需固定
+MES,模型无关,近似,多线性扩展可采样,复杂效用仍高方差,不直接处理SQL来源
+LinearSHAP,线性模型,精确,输出对输入线性可加,O(d)仅限线性,只对应V1可加部分的类比
+TreeSHAP,树模型,精确/快速,树路径结构,复杂交互和模型范围限制,不能把SQL层次当树模型
+Data Shapley,数据集训练价值,近似,固定学习算法与测试性能,训练调用昂贵,记录级黑箱基线已读
+Distributional/Beta,扩展权重,非标准权重,改变联盟分布,支付解释变化,不能与标准Shapley直接混比

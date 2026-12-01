@@ -1,0 +1,5 @@
+evidence_id,location,evidence_type,setting,reported_support,evidence_state
+MAN-01,"Abstract; §5, JAIR pp.1664 onward","benchmark design","11 DFL methods across seven public benchmark problemsets; code/data linked to PredOpt benchmark","cross-method results are task- and implementation-dependent","PDF_TEXT_AND_SLICE_LOCATED"
+MAN-02,"§2.2/Fig.2, pp.1629--1633","conceptual example","MSE and regret can disagree because decisions are piecewise constant in predicted parameters","prediction accuracy alone is insufficient for action quality","PDF_TEXT_AND_SLICE_LOCATED"
+MAN-03,"§5 results, pp.1670 onward","empirical comparison","no method dominates all problem/parameter regimes; PF can be strong when model is well specified","do not claim universal DFL superiority","PDF_TEXT_AND_SLICE_LOCATED"
+MAN-04,"§7, pp.1690 onward","research agenda","robust/risk-sensitive DFL, zeroth-order methods, theoretical guarantees and trustworthiness remain open","not an established guarantee for arbitrary learned decision pipeline","PDF_TEXT_AND_SLICE_LOCATED"
