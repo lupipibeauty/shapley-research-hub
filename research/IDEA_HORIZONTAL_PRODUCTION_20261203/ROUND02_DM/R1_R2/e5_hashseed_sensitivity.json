@@ -1,0 +1,72 @@
+[
+  {
+    "hashseed": 0,
+    "optimal_count": 70,
+    "mean_ratio": 0.9832138324097389,
+    "worst_ratio": 0.7692307692307693,
+    "paper_optimal_count": 70
+  },
+  {
+    "hashseed": 1,
+    "optimal_count": 72,
+    "mean_ratio": 0.9850246867059732,
+    "worst_ratio": 0.75,
+    "paper_optimal_count": 72
+  },
+  {
+    "hashseed": 2,
+    "optimal_count": 75,
+    "mean_ratio": 0.9882518201962647,
+    "worst_ratio": 0.6,
+    "paper_optimal_count": 75
+  },
+  {
+    "hashseed": 3,
+    "optimal_count": 69,
+    "mean_ratio": 0.9730588855588856,
+    "worst_ratio": 0.6,
+    "paper_optimal_count": 69
+  },
+  {
+    "hashseed": 4,
+    "optimal_count": 72,
+    "mean_ratio": 0.9841691528095037,
+    "worst_ratio": 0.75,
+    "paper_optimal_count": 72
+  },
+  {
+    "hashseed": 5,
+    "optimal_count": 70,
+    "mean_ratio": 0.9815016043086219,
+    "worst_ratio": 0.75,
+    "paper_optimal_count": 70
+  },
+  {
+    "hashseed": 6,
+    "optimal_count": 71,
+    "mean_ratio": 0.9758106794656501,
+    "worst_ratio": 0.6,
+    "paper_optimal_count": 71
+  },
+  {
+    "hashseed": 7,
+    "optimal_count": 71,
+    "mean_ratio": 0.9836296095068024,
+    "worst_ratio": 0.75,
+    "paper_optimal_count": 71
+  },
+  {
+    "hashseed": 8,
+    "optimal_count": 72,
+    "mean_ratio": 0.9814196091973869,
+    "worst_ratio": 0.6,
+    "paper_optimal_count": 72
+  },
+  {
+    "hashseed": 9,
+    "optimal_count": 69,
+    "mean_ratio": 0.9783637442263173,
+    "worst_ratio": 0.625,
+    "paper_optimal_count": 69
+  }
+]

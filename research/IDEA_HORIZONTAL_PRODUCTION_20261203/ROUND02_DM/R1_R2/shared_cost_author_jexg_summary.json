@@ -1,0 +1,128 @@
+[
+  {
+    "k": 2,
+    "budget": 6,
+    "budget_ratio": 0.6666666666666666,
+    "candidates": 3,
+    "author_jexg_value": 3,
+    "author_jexg_spend": 3,
+    "chosen_views": [
+      "view_XY"
+    ],
+    "oracle": 4,
+    "ratio": 0.75,
+    "oracle_check": "enumerated"
+  },
+  {
+    "k": 3,
+    "budget": 12,
+    "budget_ratio": 0.75,
+    "candidates": 4,
+    "author_jexg_value": 3,
+    "author_jexg_spend": 4,
+    "chosen_views": [
+      "view_XY"
+    ],
+    "oracle": 6,
+    "ratio": 0.5,
+    "oracle_check": "enumerated"
+  },
+  {
+    "k": 4,
+    "budget": 20,
+    "budget_ratio": 0.8,
+    "candidates": 5,
+    "author_jexg_value": 3,
+    "author_jexg_spend": 5,
+    "chosen_views": [
+      "view_XY"
+    ],
+    "oracle": 8,
+    "ratio": 0.375,
+    "oracle_check": "enumerated"
+  },
+  {
+    "k": 5,
+    "budget": 30,
+    "budget_ratio": 0.8333333333333334,
+    "candidates": 6,
+    "author_jexg_value": 3,
+    "author_jexg_spend": 6,
+    "chosen_views": [
+      "view_XY"
+    ],
+    "oracle": 10,
+    "ratio": 0.3,
+    "oracle_check": "enumerated"
+  },
+  {
+    "k": 8,
+    "budget": 72,
+    "budget_ratio": 0.8888888888888888,
+    "candidates": 9,
+    "author_jexg_value": 3,
+    "author_jexg_spend": 9,
+    "chosen_views": [
+      "view_XY"
+    ],
+    "oracle": 16,
+    "ratio": 0.1875,
+    "oracle_check": "enumerated"
+  },
+  {
+    "k": 12,
+    "budget": 156,
+    "budget_ratio": 0.9230769230769231,
+    "candidates": 13,
+    "author_jexg_value": 3,
+    "author_jexg_spend": 13,
+    "chosen_views": [
+      "view_XY"
+    ],
+    "oracle": 24,
+    "ratio": 0.125,
+    "oracle_check": "enumerated"
+  },
+  {
+    "k": 20,
+    "budget": 420,
+    "budget_ratio": 0.9523809523809523,
+    "candidates": 21,
+    "author_jexg_value": 3,
+    "author_jexg_spend": 21,
+    "chosen_views": [
+      "view_XY"
+    ],
+    "oracle": 40,
+    "ratio": 0.075,
+    "oracle_check": "analytic"
+  },
+  {
+    "k": 50,
+    "budget": 2550,
+    "budget_ratio": 0.9803921568627451,
+    "candidates": 51,
+    "author_jexg_value": 3,
+    "author_jexg_spend": 51,
+    "chosen_views": [
+      "view_XY"
+    ],
+    "oracle": 100,
+    "ratio": 0.03,
+    "oracle_check": "analytic"
+  },
+  {
+    "k": 100,
+    "budget": 10100,
+    "budget_ratio": 0.9900990099009901,
+    "candidates": 101,
+    "author_jexg_value": 3,
+    "author_jexg_spend": 101,
+    "chosen_views": [
+      "view_XY"
+    ],
+    "oracle": 200,
+    "ratio": 0.015,
+    "oracle_check": "analytic"
+  }
+]
