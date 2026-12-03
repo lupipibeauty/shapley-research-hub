@@ -24,8 +24,7 @@ best={'value':-1,'subset':None,'cost':None}
 for r in range(len(catalog)+1):
  for ss in itertools.combinations(catalog,r):
   bases=set(); tuples=set()
-  for v in ss:
-   bases.update(catalog[v]['bases']); tuples |= catalog[v]['tuples']
+  for v in ss: bases.update(catalog[v]['bases']); tuples |= catalog[v]['tuples']
   cost=sum(prices[b] for b in bases)
   if cost<=B and len(tuples)>best['value']:
    best={'value':len(tuples),'subset':list(ss),'cost':cost}
