@@ -1,0 +1,40 @@
+# 2026-12-04 四轮探索归档完整性
+
+状态：PARTIAL_GITHUB_ARCHIVE；原 ZIP 在本轮工作目录中全部通过 Python ZipFile.testzip()，未解压改写。GitHub 当前接口无法直接把本地二进制传给 create_blob；下表 ZIP 是待补传的原始文件，不是在远端已存在的文件。预期位置为本目录 archives/。四份报告保留执行时原文（含当时尚未提交的历史状态）；本清单记录最新归档状态。原历史实验文件不覆盖。
+
+## 原 ZIP
+
+|文件|字节|SHA256|预期Git blob SHA|条目数|状态|
+|---|---:|---|---|---:|---|
+|R4C1_population_mean_20261203.zip|2343718|5a1cb0f43249a807d0b5a7f45e34e44c19a2d2de5895a273e2deaa3857a1b584|f45432a13402d7bd6eb18903abd2986f37aaf7eb|20|LOCAL_VERIFIED_PENDING_UPLOAD|
+|R4C2_estimator_policy_20261203.zip|21863599|d1d7cf9655834b10b24e8d63b69a41041d0fb336218f639ae0d9f214930466cf|be7e72f8b6e7ef00e79531c4b364e5a941b8be4a|40|LOCAL_VERIFIED_PENDING_UPLOAD|
+|R5A0_matched_supply_20261204.zip|13709084|780505aadfe63fdbaf08a972c28e7aa9793f9ac6f5ab122b3fee57a4845a10db|21040fd184efe3a823233a6fff7dd526cea59f7d|27|LOCAL_VERIFIED_PENDING_UPLOAD|
+|R5A1_mixed_report_20261204.zip|12559381|f9dfc9798cc761490a0c7babb1451f12149e460ef142fa600c38554054f370b2|ad3e7898f151787c5960621633ddeb9fc4cba59e|68|LOCAL_VERIFIED_PENDING_UPLOAD|
+
+## 逐字节核验的原始文件
+
+|路径|Git blob SHA|
+|---|---|
+|R4C1_population_mean/REPORT_CN.md|54a80265f4dd516e4334a62937df304cb0a7a630|
+|R4C2_estimator_policy/REPORT_CN.md|ffcdb5c06e780227fda074d157c0df743d6e1aaf|
+|R5A0_matched_supply/REPORT_CN.md|2342e1c2e4f91ce99277ac5d987b508b1d363a08|
+|R5A1_mixed_report/REPORT_CN.md|cca0a2e92bed9763b0ba62199de104dfc4a08ecb|
+|R5A1_mixed_report/PROTOCOL.md|2b5496c235c1e0c229185cd21cfbb6b41513c77a|
+|R5A1_mixed_report/descriptive_summary.csv|6f674baa1eccd76f3a9676b0f20b64e38678e5f5|
+
+## 结果阅读导出（非原始字节）
+
+CSV经过文件接口解析及重建，浮点数文本可能改变；移除接口附加行索引。只用于阅读，不用于原始文件哈希、精确复现或替代完整档案。原始 CSV、代码、完整联盟矩阵、运行日志和内部 SHA256 清单在待补传 ZIP 中。
+
+|导出路径|导出Git blob SHA|原始Git blob SHA|
+|---|---|---|
+|R4C1_population_mean/market_summary_connector_export.csv|1aea10adaa58f545747f60f32a7dcad15cce16a9|b379734aab1f6403cb9d197f5ca2fa715e27e4c4|
+|R4C1_population_mean/estimator_choice_diagnostic_connector_export.csv|419fa3ba87afdd5515808a500527fb1e2811d59d|065b99be91a080aa52f87dc980562c21e31cbc96|
+|R4C1_population_mean/monte_carlo_connector_export.csv|52bf1d71eaf43bda3196934d5bc7d3bd076c495d|a15ef9df5836da30a9f4c69e7c4d46897a374100|
+|R4C2_estimator_policy/equal_information_summary_connector_export.csv|9475ad4f3e21a7733c772db7b24579762e003263|59cc1729c7d443a8162e59c28a6cf7e5908f29e5|
+|R4C2_estimator_policy/simulation_check_connector_export.csv|8016de8df80005cf5f9c8f398dd16e7bf815504f|7d89ad3dbc85608b963ec82232cc87e8176e0dfe|
+|R5A0_matched_supply/small_matched_comparison_connector_export.csv|c9f3db9dc5e52ea8a8a93b20ca2bcc435a28c0a5|8097c32c18c622b9dd95027cf9ff95d62f55e299|
+|R5A0_matched_supply/frozen_matched_comparison_connector_export.csv|e9475942c0cffb223aa05b26b3e82b09dbd61203|6c41615431067805624b5ea9ea70711c4b5de023|
+|R5A1_mixed_report/partial_policy_comparison_connector_export.csv|175167ad5a78bea3ef3a9c1354a008b0abbd43c9|1e07b190b769b891baa2805eb5f7ee3d99f6e11c|
+|R5A1_mixed_report/task_rank_thresholds_strict_connector_export.csv|eb0701978d1fb47d74835e622754cce8a83380f7|e42d7873f8b5d5937a0168625a4874149e11c6ac|
+|R5A1_mixed_report/simulation_check_connector_export.csv|582a600a407f572c54aa1a16b0ee50571c5a8965|3038d39ffa32a6135c71a9124c6a8c8ec4f5c513|
