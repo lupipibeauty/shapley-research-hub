@@ -15,3 +15,8 @@ Current status: E1-E5 are exploratory synthetic experiments. No final novelty cl
 - [完整原始档案 SHA-256 清单及当前上传范围](ROUND02_DM/ARCHIVE_INTEGRITY.md)
 
 核心运行代码、作者原始源码、R3 全部方法结果和 R4 汇总已提交。大表浮点显示导出版单独命名；完整原始 ZIP 仍需从本地归档包补传。当前结论为复现与探索证据，不是已确认论文创新点。
+
+## 2026-12-04 续研交接
+
+- [最新研究入口、六轮归档、研究路线和Codex任务](ROUND02_DM/R4_R5_FOLLOWUP_20261204/START_HERE_20261204.md)
+- 当前停止扩展统计估计，先整理并逐条审计横向生产的经济候选问题。完整ZIP补传状态见最新清单。

@@ -1,0 +1,11 @@
+# Codex 续研任务（完整交接及执行纪律）
+
+工作仓库：lupipibeauty/shapley-research-hub；分支 idea-horizontal-production-20261203。先 git status、git fetch、核对远端 HEAD、已有实验和归档状态；不切换/覆盖用户未提交工作，不强推。主路径 research/IDEA_HORIZONTAL_PRODUCTION_20261203/。先读 README.md、LITERATURE_AUDIT_CN.md、BIBLIOGRAPHY*.bib、E5/E5_REPORT_CN.md、ROUND02_DM/README_CN.md、R1_R2与R2A_R3_R4报告、R4_FOLLOWUP/R4A/R4B/R4B2报告，以及 ROUND02_DM/R4_R5_FOLLOWUP_20261204/ 中 RESEARCH_MAP_CN.md、ARCHIVE_STATUS_20261204.md、六轮REPORT_CN.md、代码、结果。通过实际目录检索定位 IDEA-06、FGSV、历史复现与文献库，不凭路径名臆测。先补齐原始ZIP并校验sha256；如不能取得原始材料标 ENV_BLOCKED，不能将connector_export当原始精度或宣布复现。已完成的历史实验不覆盖。完整信息为基准，受限信息为单独扩展。
+
+第一阶段只做路线梳理和准入审计。围绕横向共同生产经济现象，建立5条候选路线 A供给对象选择、B跨角色替代收益转移、C生产互补与下游使用价值、D贡献表示/有限结算信息、E备用来源（储备）。允许提出有依据的新候选，不预设创新。每条写清业务故事、原始研究问题、玩家与任务、原文具体页码/假设/公式/定理、原文结论与证明逻辑、历史已做证据、唯一拟放松假设、保持对象、最强同目标理论、可核验命题、正负结果解释、停止条件、经济意义和阻塞。文献摘要不能代替定理/证明；优先取得原文及作者代码，核对bib和正式版本。历史题录错误要单独修正，不修改原报告。输出 00_MAINLINE_AND_SCOPE_CN.md、01_HISTORY_EVIDENCE_MATRIX.csv、02_ROUTE_PORTFOLIO_CN.md、03_PRIORITY_AND_GATE_CN.md、04_SOURCE_MANIFEST.bib 及待补原文清单。先报告路线排序和依据，再只进入最高优先路线A的第一道门禁；不一次性启动所有路线。
+
+路线A：先精读复制稳健分配、团队/多任务激励、数据组装Luo、ADS原文，检验五家机构例(vX,phiA_X)=(1,3/10)与(vY,phiA_Y)=(2,1/5)；固定真实玩家和价值单位，单个机构选择供给事实，不增加身份。解释替代既有事实与补齐必要事实、同类和跨类来源、原有价值和新增价值。核对实体与角色约束是否业务可实现；报送量相同不等于成本相同，重复有备用价值。先解析推导成立/不成立条件，分别对比绝对奖励和固定R归一化，含R随产出增长及可用成本临界条件，不能假定不同产品价值同收入即现实。先证明是否存在独立于归一化的同目标经济冲突；比较原文复制/团队激励和可行替代机制，不用弱基线自证。若成熟理论已经直接或归约覆盖，标 DIRECTLY_COVERED 或 REDUCTION_COVERED，并说明映射后停止；若业务行为无证据或缺文件，标 NEED_EVIDENCE/ENV_BLOCKED；若确有剩余未覆盖，标 CANDIDATE_OPEN，不宣称创新。优先理论和最小精确枚举（Fraction、排列/子集双核验，涉及SQL则SQLite/DuckDB核验）；必要时复用E5/R4B2及冻结房产来源矩阵验证，先写成功判据，禁止改变价值函数追求反例或以效应大小阈值筛结果。负例与失败日志都保留。
+
+路线B/C/D/E按 RESEARCH_MAP_CN.md 顺次审计，完成一个路线阶段报告后再决定下一阶段；不能在执行A时偷换到B或C。B必须把贡献转移、真实退出收益和联盟稳定性分开。C现有反转频率不等于eta增强，保留固定任务/估计政策，不发展统计方法或平台操纵。D不能预设平台无明细、忽略成熟图博弈/LP/直接优化；真实信息限制另论证。E先核查reliability games，不立即引入动态风险。全部路线均不要求产生正面发现。
+
+目录建议 research/IDEA_HORIZONTAL_PRODUCTION_20261203/NEXT_ROUTE_AUDIT_20261204/；每条路线子目录保留 PROTOCOL.md、SOURCE_MANIFEST.md、THEOREM_AUDIT_CN.md、BASELINE_REPRODUCTION_CN.md、run.py（若有实验）、results/、run.log、SHA256SUMS.txt、DECISION_CN.md。阶段报告明确已证明/已观察/推测/未验证、是否有现实或理论依据、与既有文献及历史证据的区别、下一项唯一任务。写出具体命题和证明思路，不只做摘要分类或全面但泛化的审计。每轮结束汇报实际执行、结果、未完成项和Git diff；使用独立新提交归档，不删除历史内容。先交付第一阶段路线总表和路线A门禁报告，等待用户决定是否进入下一路线；不要无限自行扩张研究。
