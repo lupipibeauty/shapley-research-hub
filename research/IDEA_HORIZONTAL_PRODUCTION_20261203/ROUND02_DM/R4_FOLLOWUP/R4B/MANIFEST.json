@@ -1,0 +1,86 @@
+{
+  "REPORT_CN.md": {
+    "bytes": 7973,
+    "sha256": "8e76ccb7788013b36136abec0e1f2de6d8dc7d722269a21c647bea3771cae87c"
+  },
+  "control_examples.json": {
+    "bytes": 69425,
+    "sha256": "7c3fd6edfde3c29fb1943ed3c4642a38640edf4e6f49ff35797e1da1cfae456f"
+  },
+  "controlled_interactions.csv": {
+    "bytes": 249,
+    "sha256": "d06d6e64deb489f2d9342402d84a37c12812d2bec24b3c44958548003fc435a3"
+  },
+  "controlled_sql_coalitions.csv": {
+    "bytes": 547,
+    "sha256": "43c460d974fadafd2bf2f7bd05c20b96b3d3807c19b307563d79abd3e3291c25"
+  },
+  "estate_projection.csv": {
+    "bytes": 10524,
+    "sha256": "a2a27ce9d6bf8f2a3bc13269601ba7a1b2ea1d7fcf77db58c66e4e94ef239282"
+  },
+  "markets.json": {
+    "bytes": 205497,
+    "sha256": "942e5f0d580367fa0f9262357297cc8b45e62ba56610223ebab278c1cf07acb3"
+  },
+  "owner_shares.csv": {
+    "bytes": 561709,
+    "sha256": "6befd0fe1475bf6af75e7f599ca6b3456062471726b2a204816af7033aaa391d"
+  },
+  "pair_context.csv": {
+    "bytes": 681236,
+    "sha256": "fd5f2cf70ce9ff827b0f55ce941ae4ce0602539c033ebb1345d84b6c339d2cda"
+  },
+  "paired_control_means.csv": {
+    "bytes": 2455,
+    "sha256": "d08da4da74dfd27a828ccdab557df160cd5c57a415229a6fa6ee9f24beb2912c"
+  },
+  "r4a_baseline_coverage.csv": {
+    "bytes": 2563,
+    "sha256": "40f48fdc182e1ff6fa36d11aedfb48f09009b5f27bde1f56bcf297126d208d1e"
+  },
+  "reversal_certificates.csv": {
+    "bytes": 234447,
+    "sha256": "f97ff48533c5e59a787b42d8a4384de0f549df85513608a60bb7e73bec8c96ba"
+  },
+  "run.log": {
+    "bytes": 209,
+    "sha256": "1397388a3808629cefe3111c703c138c07cb6099fc1480928a7cdb8bb02cb410"
+  },
+  "run.py": {
+    "bytes": 9052,
+    "sha256": "a3953b6070b35cf7115f2c42d802a6ca1174a91747f9841bbafaada2498e1543"
+  },
+  "scale_summary.csv": {
+    "bytes": 596,
+    "sha256": "022a5e10fb9fb4a4018cb3fcc3959abee27a00038c4254a7244691da220c8dab"
+  },
+  "sql_cert_validation.csv": {
+    "bytes": 10526,
+    "sha256": "cf1c864f1065b5eb9b60121328d09d09d973471ce9070fb0d6cbea6392ff9b81"
+  },
+  "sql_verify.log": {
+    "bytes": 130,
+    "sha256": "664cc372be30f5b0dd6121647a4129bb810ece79dc9e572254e91b853832f658"
+  },
+  "sql_verify.py": {
+    "bytes": 3934,
+    "sha256": "be791f182a10a7c551b26b994c32923fd54dfea8a5ee2b866deaacd3b8a8112a"
+  },
+  "stratum_context.csv": {
+    "bytes": 119880,
+    "sha256": "bd4861d1abd15b34f52f3cdbe0b11c2f103dd6e6fcfacb3378481ce0ff1ace36"
+  },
+  "structure_comparison.csv": {
+    "bytes": 71199,
+    "sha256": "c30fc22392ac59ddff9b58f79919b2ab0aba4d36a060279c5b7bee64b3d8d8d7"
+  },
+  "summarize.py": {
+    "bytes": 751,
+    "sha256": "70a09a1046926fee434a64b3e0c747158114b1ee687989f77041f240fd5429fc"
+  },
+  "validation.csv": {
+    "bytes": 1091,
+    "sha256": "d836879a0dbd8bdd62410a750e0e4b727b467daa7250ed6aaf2e7a753a7617d8"
+  }
+}

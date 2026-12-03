@@ -1,0 +1,46 @@
+{
+  "REPORT_CN.md": {
+    "sha256": "483b241dfb078ff81078dcff40c18ae61fa6a167817c4d15573b26b9cb8fcbaf",
+    "bytes": 8494
+  },
+  "alternative_results.csv": {
+    "sha256": "444152dd1f4f3dafdb6a739c8ca02ad4b4c8b9c7d6639f9c5846bf5429a35a75",
+    "bytes": 9628
+  },
+  "frozen_market_pruning.csv": {
+    "sha256": "af13ec25351b68dcebac8bbd5eb62acd90a5888a433057436c3c26a52f6365a1",
+    "bytes": 91986
+  },
+  "fully_substitutable_hubs.csv": {
+    "sha256": "81be3022f984bbdcc161aae0213063a842d3e78ae8e249abcb9390ee21a45af2",
+    "bytes": 4868
+  },
+  "graph_results.csv": {
+    "sha256": "be1054c4eb5082027111ac00ceb8455db8ff605bfa3d7a9fe51961c98fbc30c1",
+    "bytes": 89240
+  },
+  "hall_certificates.json": {
+    "sha256": "18758278f3f41537ba5c8f5e8410feadd11197a28d596153f5d86e9b23c55b54",
+    "bytes": 22666
+  },
+  "owner_shares.csv": {
+    "sha256": "7d07da3c12856db12646cff149316d99c9b9d0ffc854ab9202621b288d0d4ca3",
+    "bytes": 473581
+  },
+  "run.log": {
+    "sha256": "c78522a1bcc9e402ee385c34d78b60fe643db50a1f9bada3dc357b0f639b1a71",
+    "bytes": 3372
+  },
+  "run.py": {
+    "sha256": "0a1748f7ebfba44812cdb454bf1d75db04897fc8727c9d10ca3739c567151943",
+    "bytes": 9970
+  },
+  "sql_checks.csv": {
+    "sha256": "c9e4a6d56f5baebe50441d9f01fef76a6a96da3a0d814ae382c446f26a0eefc8",
+    "bytes": 6639
+  },
+  "star_results.csv": {
+    "sha256": "4aba3cc61c85ce7cdb9e04ea3cfc487b97851f92e1745f8d47b889465f595f65",
+    "bytes": 1868
+  }
+}

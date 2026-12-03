@@ -1,0 +1,59 @@
+seed 0 fit 0.07465 anchored 0.08373 phi match True elapsed 2.2
+seed 1 fit 0.07924 anchored 0.09539 phi match True elapsed 3.9
+seed 2 fit 0.0776 anchored 0.09013 phi match True elapsed 5.9
+seed 3 fit 0.07213 anchored 0.0827 phi match True elapsed 7.8
+seed 4 fit 0.09354 anchored 0.11064 phi match True elapsed 9.8
+seed 5 fit 0.0865 anchored 0.10152 phi match True elapsed 11.6
+seed 6 fit 0.09345 anchored 0.11167 phi match True elapsed 13.4
+seed 7 fit 0.07768 anchored 0.09068 phi match True elapsed 15.2
+seed 8 fit 0.10536 anchored 0.11795 phi match True elapsed 17.0
+seed 9 fit 0.08145 anchored 0.09096 phi match True elapsed 18.9
+seed 10 fit 0.07947 anchored 0.0901 phi match True elapsed 20.7
+seed 11 fit 0.07028 anchored 0.07836 phi match True elapsed 22.9
+seed                           5.500000e+00
+producible_records             1.593333e+02
+rank                           1.485000e+02
+luo2022_error                  2.679338e-14
+threshold_error                5.362283e-18
+threshold_games                1.593333e+02
+record_minimal_syntheses       9.831667e+02
+threshold_minimal_syntheses    6.872250e+03
+max_threshold_syntheses        1.100000e+02
+threshold_source_refs          3.785725e+04
+record_source_refs             2.949500e+03
+fit_group_anchored             2.978722e-01
+fit_record                     8.261188e-02
+fit_record_anchored            9.531932e-02
+fit_signed                     5.909350e-02
+phi_exact_feasible             1.000000e+00
+phi_match_error                2.260923e-16
+                     seed  max_game_error  payout_L1_1000  max_owner_diff_1000  strict_rank_reversals  top_owner_match
+method                                                                                                                
+count                 5.5        0.405631    2.455199e+02         4.376559e+01              26.500000         0.083333
+fit_group_anchored    5.5        0.297872    8.282041e+01         1.618276e+01               3.083333         0.833333
+fit_record            5.5        0.082612    2.889858e+01         5.930913e+00               2.416667         0.833333
+fit_record_anchored   5.5        0.095319    4.590360e+01         1.005849e+01               4.583333         0.833333
+fit_signed            5.5        0.059094    3.326656e+01         6.090178e+00               3.166667         1.000000
+known_variance        5.5        0.180852    1.692239e+02         3.018468e+01              17.833333         0.500000
+linear                5.5        0.300035    8.792649e+01         1.730443e+01               3.416667         0.833333
+phi_matched           5.5        0.540345    1.099815e-12         3.128285e-13               0.000000         1.000000
+stat_oracle           5.5        0.000000    0.000000e+00         0.000000e+00               0.000000         1.000000
+                        ratio     worst    finite   holdout
+method                                                     
+count                0.814409  0.129712  0.003697  0.016238
+fit_group_anchored   0.983769  0.840982  0.003275  0.013958
+fit_record           0.966472  0.830746  0.003535  0.015240
+fit_record_anchored  0.970297  0.765732  0.003414  0.014964
+fit_signed           0.979269  0.845345  0.003768  0.015194
+known_variance       0.918568  0.458160  0.003357  0.014404
+linear               0.983753  0.840982  0.003196  0.013855
+phi_matched          0.893084  0.565306  0.003870  0.015111
+stat_oracle          1.000000  1.000000  0.003231  0.014223
+                ratio     worst     bound
+prior_scale                              
+0.5          0.962196  0.764843  0.197231
+1.0          0.983753  0.840982  0.338703
+2.0          0.995204  0.940691  0.503902
+4.0          0.999210  0.971612  0.668340
+8.0          0.999970  0.998925  0.800208
+done 22.94867181777954
