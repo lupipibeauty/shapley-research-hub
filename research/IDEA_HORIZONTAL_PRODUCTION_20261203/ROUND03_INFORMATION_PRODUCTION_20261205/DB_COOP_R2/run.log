@@ -1,0 +1,11 @@
+world 0 full output retained 3 of 15 loss histogram {0: 3, 1: 7, 5: 5}
+world 1 full output retained 5 of 15 loss histogram {0: 5, 1: 6, 5: 4}
+{'new': 0, 'overlap': 3, 'partition': 'A1+B2 | A2+B1', 'blocks': 2, 'mode': 'raw', 'full_value': 5, 'output_loss': 0, 'values': '0;4;4;5', 'shapley': '5/2;5/2', 'selected_eq_price': '1;1', 'seller_total': '2', 'buyer_surplus': '3', 'submodular': True}
+{'new': 0, 'overlap': 3, 'partition': 'A1+B2 | A2+B1', 'blocks': 2, 'mode': 'output', 'full_value': 5, 'output_loss': 0, 'values': '0;4;4;5', 'shapley': '5/2;5/2', 'selected_eq_price': '1;1', 'seller_total': '2', 'buyer_surplus': '3', 'submodular': True}
+{'new': 0, 'overlap': 3, 'partition': 'A1+B1 | A2+B2', 'blocks': 2, 'mode': 'raw', 'full_value': 5, 'output_loss': 1, 'values': '0;4;0;5', 'shapley': '9/2;1/2', 'selected_eq_price': '4;1', 'seller_total': '5', 'buyer_surplus': '0', 'submodular': False}
+{'new': 0, 'overlap': 3, 'partition': 'A1+B1 | A2+B2', 'blocks': 2, 'mode': 'output', 'full_value': 4, 'output_loss': 1, 'values': '0;4;0;4', 'shapley': '4;0', 'selected_eq_price': '4;0', 'seller_total': '4', 'buyer_surplus': '0', 'submodular': True}
+{'new': 1, 'overlap': 3, 'partition': 'A1+B2 | A2+B1', 'blocks': 2, 'mode': 'raw', 'full_value': 5, 'output_loss': 0, 'values': '0;5;4;5', 'shapley': '3;2', 'selected_eq_price': '1;0', 'seller_total': '1', 'buyer_surplus': '4', 'submodular': True}
+{'new': 1, 'overlap': 3, 'partition': 'A1+B2 | A2+B1', 'blocks': 2, 'mode': 'output', 'full_value': 5, 'output_loss': 0, 'values': '0;5;4;5', 'shapley': '3;2', 'selected_eq_price': '1;0', 'seller_total': '1', 'buyer_surplus': '4', 'submodular': True}
+{'new': 1, 'overlap': 3, 'partition': 'A1+B1 | A2+B2', 'blocks': 2, 'mode': 'raw', 'full_value': 5, 'output_loss': 1, 'values': '0;4;4;5', 'shapley': '5/2;5/2', 'selected_eq_price': '1;1', 'seller_total': '2', 'buyer_surplus': '3', 'submodular': True}
+{'new': 1, 'overlap': 3, 'partition': 'A1+B1 | A2+B2', 'blocks': 2, 'mode': 'output', 'full_value': 4, 'output_loss': 1, 'values': '0;4;4;4', 'shapley': '2;2', 'selected_eq_price': '0;0', 'seller_total': '0', 'buyer_surplus': '4', 'submodular': True}
+PASS 120 games; exact price best-response certificates and Shapley efficiency

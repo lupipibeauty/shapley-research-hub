@@ -20,3 +20,9 @@ Current status: E1-E5 are exploratory synthetic experiments. No final novelty cl
 
 - [最新研究入口、六轮归档、研究路线和Codex任务](ROUND02_DM/R4_R5_FOLLOWUP_20261204/START_HERE_20261204.md)
 - 当前停止扩展统计估计，先整理并逐条审计横向生产的经济候选问题。完整ZIP补传状态见最新清单。
+
+## 2026-12-05 信息生产与联合统计续研
+
+- [六轮精读、复现、实验结果与研究问题入口](ROUND03_INFORMATION_PRODUCTION_20261205/START_HERE_CN.md)
+- [复跑说明](ROUND03_INFORMATION_PRODUCTION_20261205/REPRODUCE_CN.md) · [原始 ZIP 哈希清单](ROUND03_INFORMATION_PRODUCTION_20261205/ARCHIVE_MANIFEST.csv)
+- 六轮完整原始 ZIP 位于本轮 archives/，较小原始结果和源码可直接阅读。本轮未确认新的论文创新；早期六轮的 ZIP 补传状态不受本次提交影响。

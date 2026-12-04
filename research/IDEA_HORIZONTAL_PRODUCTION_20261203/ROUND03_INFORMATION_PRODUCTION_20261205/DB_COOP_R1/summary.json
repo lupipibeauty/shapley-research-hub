@@ -1,0 +1,12 @@
+{
+  "grid_cases": 19404,
+  "best_response_certificates": 38808,
+  "prop2_agreement": 19404,
+  "prop3_derived_strict_preference_agreement": 19404,
+  "prop3_printed_strict_preference_agreement": 18960,
+  "prop3_printed_disagreement": 444,
+  "share_NE_exists": 11172,
+  "strict_preference": 10604,
+  "all_compete_NE": 19404,
+  "share_industry_profitable_but_veto": 1570
+}

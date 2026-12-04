@@ -1,0 +1,23 @@
+                       median        min        max
+method                                             
+DSC_delete            57.1290     52.597     76.753
+DSC_structural        21.9670     21.010     24.646
+role_exact_vector     16.6895     15.914     18.367
+shared_SHA         14484.4045  12475.275  19931.873
+paired exact/DSC deletion ratio count    48.000000
+mean      0.287941
+std       0.018606
+min       0.217777
+25%       0.281906
+50%       0.292887
+75%       0.300402
+max       0.305974
+paired exact/DSC structural ratio count    48.000000
+mean      0.756784
+std       0.019838
+min       0.674511
+25%       0.754792
+50%       0.760140
+75%       0.766775
+max       0.795659
+PASS

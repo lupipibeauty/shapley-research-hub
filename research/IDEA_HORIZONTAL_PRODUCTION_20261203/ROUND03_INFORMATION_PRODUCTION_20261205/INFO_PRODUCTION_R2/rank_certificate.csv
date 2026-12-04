@@ -1,0 +1,13 @@
+scenario,mask,A_coeff,raw_mse
+R1_mixed,1,4/17;4/17,2/17
+R1_mixed,3,12/53;20/159,14/159
+R1_mixed,5,4/21;20/77,26/231
+R1_mixed,7,4/27;4/27,2/27
+aligned_control,1,4/17;4/17,2/17
+aligned_control,3,4/25;4/25,2/25
+aligned_control,5,4/19;4/19,2/19
+aligned_control,7,4/27;4/27,2/27
+repeated_mixed,1,4/33;4/33;4/33;4/33,2/33
+repeated_mixed,3,52/435;52/435;12/145;12/145,22/435
+repeated_mixed,5,20/193;20/193;76/579;76/579,34/579
+repeated_mixed,7,4/43;4/43;4/43;4/43,2/43

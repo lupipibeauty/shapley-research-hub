@@ -1,0 +1,6 @@
+Example 4 replicated: target posterior variance 2/17; exact mean and variance agree for every y1,y2.
+All 8 coalitions x 2 methods independently verified via likelihood precision and joint Gaussian conditioning; 6 permutations vs subset Shapley PASS.
+Grand target posterior: (2/27, 4*y1/27 + 4*y2/27 + 4*y3/27 + 2*y4/27)
+AB loss 0.07203444896365419 AC loss 0.015633906738614867
+Grand value 1.6479184330021646
+allocations [{'owner': 'A', 'raw_phi': 0.996901550096426, 'summary_phi': 0.9822901574793811, 'raw_pay': 604.9459306552442, 'summary_pay': 596.0793555114574, 'delta': -8.866575143786697}, {'owner': 'B', 'raw_phi': 0.49352569004946567, 'summary_phi': 0.4867312508017282, 'raw_pay': 299.48429495406793, 'summary_pay': 295.36125153658554, 'delta': -4.123043417482398}, {'owner': 'C', 'raw_phi': 0.15749119285627294, 'summary_phi': 0.17889702472105518, 'raw_pay': 95.56977439068798, 'summary_pay': 108.55939295195698, 'delta': 12.989618561268994}]
