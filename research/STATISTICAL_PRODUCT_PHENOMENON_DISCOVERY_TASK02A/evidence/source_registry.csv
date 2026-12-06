@@ -1,0 +1,9 @@
+source_id,title,url,version_read,role,access_status
+SRC-GU22,Data brokers co-opetition,https://centaur.reading.ac.uk/108166/8/gpab042.pdf,Published 2022 PDF,Primary competing theory,PUBLISHED_MAIN_TEXT_VERIFIED
+SRC-CAR25,Economies of scope in data aggregation,https://publications.jrc.ec.europa.eu/repository/handle/JRC143458,Published 2025 metadata and abstract,Version authority,ABSTRACT_ONLY
+SRC-CAR23,Economies of scope in data aggregation,https://congresscreator.org/system/files/papers/Economies_of_scope_EARIE23.pdf,2023 EARIE draft,Full draft for concept and method,VERSION_LIMITED
+SRC-MOL25,Data ecosystems in IS research,https://publica-rest.fraunhofer.de/server/api/core/bitstreams/a82a4ee3-8565-4299-98c5-8db610ee9b1d/content,Published 2025 PDF,Field agenda,EDITORIAL_FULL_TEXT
+SRC-RIT24,Selling and monetizing data in B2B markets,https://zenodo.org/records/10518503,Zenodo author deposit,Product economics source,FULL_TEXT_LOCATED_ACCESS_BLOCKED
+SRC-DU26,The economics of data unions,https://doi.org/10.1093/rof/rfag036,Published 2026 abstract,Indirect incentive theory,ABSTRACT_ONLY
+SRC-LM24,Data and incentives,https://doi.org/10.3982/TE5289,Published 2024 visible text,Indirect behavior theory,IDENTITY_CONFIRMED
+
