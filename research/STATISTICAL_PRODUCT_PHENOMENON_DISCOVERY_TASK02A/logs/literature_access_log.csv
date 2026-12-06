@@ -9,9 +9,13 @@ batch,title,excel_sheet,excel_row,source_url,excel_verification_note,this_round_
 05,The Economics of Data Unions,3-收益分配方法,14,https://academic.oup.com/rof/advance-article/doi/10.1093/rof/rfag036/8990113,据出版社／会议／作者页面英文摘要译写（待逐句核校）,INDEX_ONLY
 05,Economies of Scope in Data Aggregation: Evidence from Health Data,6-前沿新增精读,5,https://doi.org/10.1016/j.infoecopol.2025.101146,正式题录与摘要已核对｜中文转述,INDEX_ONLY
 05,Data brokers co-opetition,3-收益分配方法,19,https://doi.org/10.1093/oep/gpab042,核对正式期刊摘要及公开论文资料；中文为摘要主旨译述,INDEX_ONLY
-05,"Data Brokers Competition, Synergic Datasets, and Endogenous Information Value",4-数据定价交易,13,https://www.sciencedirect.com/science/article/pii/S016771872500013X,公开英文摘要已对照，中文按原意译述；全文模型与局限需按需精读,INDEX_ONLY
-05,Data and Incentives,6-前沿新增精读,32,https://www.econtheory.org/ojs/index.php/te/article/viewArticle/20240407/0,完整摘要译文（CC BY-NC 4.0；用于非商业学术阅读）,INDEX_ONLY
+05,"Data Brokers Competition, Synergic Datasets, and Endogenous Information Value",4-数据定价交易,13,https://iris.polito.it/retrieve/19ddc6d6-e402-4d66-8dd8-409fde5e265f/1-s2.0-S016771872500013X-main.pdf,都灵理工正式论文PDF正文已核；线上附录A仍待核,PUBLISHED_MAIN_TEXT_READ
+05,Data and Incentives,6-前沿新增精读,32,https://doi.org/10.3982/TE5289,Liang与Madsen的2024正式题录及第3节已核；主题为新增测量和行为激励,IDENTITY_CONFIRMED_LOW_DIRECT_RELEVANCE
 06,The Data Product Canvas,6-前沿新增精读,6,https://doi.org/10.1111/isj.12603,完整摘要译文（CC BY；本轮依据正式摘要逐句翻译）,FORMAL_FULL_HTML_READ
 06,From Sharing to Profiting: Exploring the Interplay Between Value Creation and Strategic Appropriation in Data Ecosystems,6-前沿新增精读,8,https://doi.org/10.1007/s12525-025-00823-6,完整摘要译文（CC BY 4.0；前轮译文复用；局限本轮核对）,FORMAL_FULL_HTML_READ
-06,Selling and Monetizing Data in B2B Markets: Four Data-Driven Value Propositions,6-前沿新增精读,36,https://zenodo.org/records/10518503,完整摘要译文（CC BY 4.0；本轮核对正式全文）,INDEX_ONLY
-06,"Data Ecosystems in IS Research: The Road So Far, Where We Are Now, and the Road Ahead",6-前沿新增精读,44,https://link.springer.com/article/10.1007/s12525-025-00860-1,正文内容转述（专题导论）,INDEX_ONLY
+06,Selling and Monetizing Data in B2B Markets: Four Data-Driven Value Propositions,6-前沿新增精读,36,https://zenodo.org/records/10518503,Zenodo开放PDF已定位但阅读工具未打开；仅核正式摘要,SOURCE_LOCATED_FULL_TEXT_ACCESS_BLOCKED
+06,"Data Ecosystems in IS Research: The Road So Far, Where We Are Now, and the Road Ahead",6-前沿新增精读,44,https://publica-rest.fraunhofer.de/server/api/core/bitstreams/a82a4ee3-8565-4299-98c5-8db610ee9b1d/content,正式开放PDF为专刊序言与研究议程,PUBLISHED_TEXT_READ_EDITORIAL
+05,Economies of Scope in Data Aggregation: Evidence from Health Data,6-前沿新增精读,,https://doi.org/10.1016/j.infoecopol.2025.101146,2023 EARIE全稿与2025正式题录摘要分开核验,VERSION_LIMITED_FULL_DRAFT
+05,Data Brokers Co-opetition,4-数据定价交易,,https://centaur.reading.ac.uk/108166/8/gpab042.pdf,2022开放正式版正文已核且在线附录待核,PUBLISHED_MAIN_TEXT_VERIFIED
+05,The Economics of Data Unions,6-前沿新增精读,,https://doi.org/10.1093/rof/rfag036,2026正式题录摘要已核但正文证明未系统精读,PUBLISHED_METADATA_ABSTRACT
+
