@@ -1,0 +1,9 @@
+# REVIEW_LOG
+## 2026-12-06 R00 研究协议与首轮检索
+- 已冻结 BASE_MODEL_V0.1_CN.md；README.md 规定每轮精读、适用性审计、模型修订、GitHub提交；历史README_CN.md保留。所有文章对本场景适用性重置为 UNTESTED。
+- 首轮队列统计：{"total":71,"recent":55,"recentJournal":43,"recentConference":4,"recentWorking":8,"classic":16,"p0":31,"p1":32,"p2":8}。J=期刊（含online first和目录已核待补条目）；C=会议；W=工作论文/预印本/出版状态未核验。年份为当前记录中的卷期、online或修订年份，未确认处另注。非所有期刊均顶刊。队列内以标准化标题及链接去重；历史库可能存在重复条目，后续逐篇读取旧报告以避免重复精读；LEGACY_PARTIAL继承先前阶段阅读记录，未当作本轮完整复核。
+- 检索日期2026-12-06。检索组合：data evaluation / samples / data marketplace / pricing / bargaining / data acquisition / utility signaling / statistical reports / information selling / private signals / supplemental information / preview provision / competitive disclosure / trial plans / certification / buyer verification / endogenous quality / prior disagreement；2023–2026，按INFORMS、AEA、OUP、Wiley、Elsevier、PMLR、arXiv、作者主页等检索及精准标题复核。经典文献从历史档案与直接竞争文献扩展。
+- 特别新增优先项：SR006、SR007、SR008、SR009、SR010、SR016、SR017、SR018、SR019。检索只用于候选收集，尚未完整阅读其证明，也没有建立新模型或运行新实验。
+- 未完成：期刊逐卷目录全量筛查、Web of Science/Scopus/Google Scholar完整引文网络、中文核心期刊专题检索、所有历史库文献逐条去重、全部PDF下载与元数据核验。没有宣称2023–2026顶刊全覆盖。部分条目以原文入口/目录为证据，待补DOI、正式刊期。后续优先精读P0，同时沿引用网络持续补充，不能把检索清单当作创新审计结果。
+- 下一任务：SR002（MS 2023）和SR003（ISR 2020）优先取得完整正文及附录；如果阻塞，先读有公开全文的SR004/SR005或SR014、SR008；记录阻塞，不凭摘要判断。随后SR006、SR007、SR016、SR017及竞争组SR056/SR057/SR013。核对编号见队列，以实际表格为准。
+- 当前模型版本V0.1；尚未确认任何新的理论缺口。
