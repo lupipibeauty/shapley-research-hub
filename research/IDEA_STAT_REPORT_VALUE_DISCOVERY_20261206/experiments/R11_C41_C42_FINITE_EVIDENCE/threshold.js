@@ -11,10 +11,10 @@ function run(){
  let modes={fixed:[{m:0,w:0,m0:0},{m:0,w:0,m0:0}],any:[{m:0,w:0,m0:0},{m:0,w:0,m0:0}],both:[{m:0,w:0,m0:0},{m:0,w:0,m0:0}]};
  for(let x of a)for(let y of a){let m0=.5*x.m[0]*y.m[0],m1=.5*x.m[1]*y.m[1],m=m0+m1;if(m<1e-40)continue;let val=G(m0/m);
  for(const [k,p] of Object.entries({fixed:x.pass,any:x.pass||y.pass,both:x.pass&&y.pass})){let z=modes[k][p?1:0];z.m+=m;z.w+=m*val;z.m0+=m0;}}
- return Object.fromEntries(Object.entries(modes).map(([k,z])=>{const a=z.map(s=>({prob:s.m,w:s.w/s.m,q:s.m0/s.m}));let p=.65;return [k,{fail:a[0],pass:a[1],revenueAt065:a.reduce((s,x)=>s+(x.w>=p?p*x.prob:0),0),bestUniform:Math.max(...a.map(x=>x.w*a.reduce((s,y)=>s+(y.w>=x.w?y.prob:0),0)))}]}));
+ return Object.fromEntries(Object.entries(modes).map(([k,z])=>{const mass=z.reduce((s,x)=>s+x.m,0);const a=z.map(s=>({prob:s.m/mass,w:s.w/s.m,q:s.m0/s.m}));let p=.65;return [k,{mass,fail:a[0],pass:a[1],revenueAt065:a.reduce((s,x)=>s+(x.w>=p?p*x.prob:0),0),bestUniform:Math.max(...a.map(x=>x.w*a.reduce((s,y)=>s+(y.w>=x.w?y.prob:0),0)))}]}));
  }
  const meanv=(.25+4)/2,ev2=(.25**2+4**2)/2,variancev=ev2-meanv**2;
  const varTotal=n*n*(12*ev2+2*(1+2*meanv+ev2)+49*variancev);
- return {threshold:6,price:.65,coarse:calc(150,2500),fine:calc(300,5000),totalRSS:{covWithSquaredContrast:2*n,variance:varTotal,lowerBoundSquaredTaskValue:(2*n)**2/varTotal}};
+ return {threshold:6,price:.65,coarse:calc(300,5000),fine:calc(600,10000),totalRSS:{covWithSquaredContrast:2*n,variance:varTotal,lowerBoundSquaredTaskValue:(2*n)**2/varTotal}};
 }
 console.log(JSON.stringify(run(),null,2));
