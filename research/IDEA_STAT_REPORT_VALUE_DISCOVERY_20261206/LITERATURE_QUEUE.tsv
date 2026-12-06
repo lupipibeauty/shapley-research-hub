@@ -1,0 +1,72 @@
+ID	year	venue_or_version	type	priority	title	primary_url	comparison_tasks	review_question_CN	evidence_status	applicability_status
+SR001	2026	Management Science	J	P0	Data Evaluation: Mechanisms and Implications	https://doi.org/10.1287/mnsc.2025.01256	E2,E5,E6,E8	免费样本与下游竞争；核对正文及附录、退出收益	LEGACY_PARTIAL	UNTESTED
+SR002	2023	Management Science	J	P0	Providing Data Samples for Free	https://doi.org/10.1287/mnsc.2022.4534	E3,E5,E6,E9	样本价值、初始信念偏差；是否允许指标选择与任务替代；online 2022	ABSTRACT_CHECKED	UNTESTED
+SR003	2020	Information Systems Research	J	P0	Bargaining over Data: When Does Making the Buyer More Informed Help?	https://doi.org/10.1287/isre.2019.0872	E1,E2,E5,E6	双方不确定、演示与谈判；需全文确认演示输出的实际使用	ABSTRACT_CHECKED	UNTESTED
+SR004	2025	ICML	C	P0	An Instrumental Value for Data Production and its Application to Data Pricing	https://proceedings.mlr.press/v267/ai25c.html	E1,E3,E4,E7	已有信息、生成机制、有限定制与估值分布；已实现报表适用性	LEGACY_PARTIAL	UNTESTED
+SR005	2025	arXiv v1；SIGMOD 2026发表信息待独立核验	W	P0	Reliable and Private Utility Signaling for Data Markets	https://arxiv.org/html/2511.07975v1	E1,E2,E3,E4,E6	可信效用计算；重定义剩余值的归约、单调性、退出收益	LEGACY_PARTIAL	UNTESTED
+SR006	2025	Management Science	J	P0	Selling Data to Marketers	https://doi.org/10.1287/mnsc.2023.01350	E3,E4,E7	私人行动成本、数据服务菜单、二元行动；评价与交付	ABSTRACT_CHECKED	UNTESTED
+SR007	2026	Information Systems Research	J	P0	Bargaining over Data and Analytics: Sellers, Buyers and Consultants	https://doi.org/10.1287/isre.2023.0404	E5,E7,E8	独家/非独家、数据与分析服务组合、谈判	ABSTRACT_CHECKED	UNTESTED
+SR008	2026	Review of Economic Studies	J	P0	Informative Certification: Screening versus Acquisition	https://doi.org/10.1093/restud/rdag083	E2,E3,E5,E6	认证揭示已有信息与产生新信息的区别；对照可信评价	ABSTRACT_CHECKED	UNTESTED
+SR009	2026	Journal of Economic Theory	J	P0	Buyer Verification and Endogenous Quality	https://www.sciencedirect.com/science/article/pii/S0022053126001274	E2,E5,E6	买方验证精度与卖方内生质量、交易失灵	ABSTRACT_CHECKED	UNTESTED
+SR010	2026	Review of Economic Studies	J	P0	Limits of Disclosure in Search Markets	https://doi.org/10.1093/restud/rdag129	E5,E8	2026-11-23 online；竞争披露、异质搜索成本	ABSTRACT_CHECKED	UNTESTED
+SR011	2026	Decision Support Systems	J	P0	Optimal selling mode for real-time data marketplace: Subscription, subscription-based free sample or subscription-based one-off purchase	https://doi.org/10.1016/j.dss.2026.114636	E5,E9	实时数据、历史样本、订阅与一次性购买	ABSTRACT_CHECKED	UNTESTED
+SR012	2026	Journal of the American Statistical Association	J	P0	Learn Then Decide: A Learning Approach for Designing Data Marketplaces	https://doi.org/10.1080/01621459.2026.2655549	E2,E6,E7	未知估值分布；买方后验估值形成假设	LEGACY_PARTIAL	UNTESTED
+SR013	2026	arXiv；ICML workshop	W	P0	Signaling in Data Markets via Free Samples	https://arxiv.org/abs/2602.16919	E2,E5,E8	多卖方样本信号与采购拍卖；单一供应商、披露选择	LEGACY_PARTIAL	UNTESTED
+SR014	2025	arXiv；修订版本待核验	W	P0	Selling supplemental information	https://arxiv.org/abs/2511.14103	E1,E4,E7	买方私有信号、补充信息、未知先验；机制条件	LEGACY_PARTIAL	UNTESTED
+SR015	2026	SSRN working paper	W	P0	Information Selling under Prior Disagreement	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6945218	E3,E5,E6	先验分歧、有限承诺、序贯出售	LEGACY_PARTIAL	UNTESTED
+SR016	2023	RAND Journal of Economics	J	P0	Disclosure and pricing of attributes	https://doi.org/10.1111/1756-2171.12451	E3,E6,E7	多属性披露与价格、异质需求；指标选择	ABSTRACT_CHECKED	UNTESTED
+SR017	2025	Games and Economic Behavior	J	P0	Trial plans as a means of price discrimination	https://www.sciencedirect.com/science/article/pii/S0899825625001150	E5,E6,E7	试用实验、试用价格、正式价格；对照收费评价	ABSTRACT_CHECKED	UNTESTED
+SR018	2024	Journal of Economic Theory	J	P0	Selling information in competitive environments	https://doi.org/10.1016/j.jet.2023.105779	E4,E7,E8	多买方下游竞争、推荐行动、信息分配与付费	ABSTRACT_CHECKED	UNTESTED
+SR019	2023	Journal of Economic Theory	J	P0	Information design for selling search goods and the effect of competition	https://doi.org/10.1016/j.jet.2023.105722	E2,E5,E8	竞争下信息设计；搜索品与统计产品	ABSTRACT_CHECKED	UNTESTED
+SR020	2026	Marketing Science	J	P1	Data and Algorithms: Strategic Disclosure of Competitiveness on Platforms Through Marketplace Analytics	https://doi.org/10.1287/mksc.2024.0960	E3,E7,E8	平台分析与战略披露；2025 online	ABSTRACT_CHECKED	UNTESTED
+SR021	2025	Journal of Financial Economics	J	P1	Data sales and data dilution	https://doi.org/10.1016/j.jfineco.2025.104053	E7,E8,E9	数据重复销售、承诺与订阅；市场证据	ABSTRACT_CHECKED	UNTESTED
+SR022	2026	Management Science	J	P1	The Strategic Value of Data Sharing in Interdependent Markets	https://doi.org/10.1287/mnsc.2024.04938	E7,E8	跨市场共享与竞争；2025 online	ABSTRACT_CHECKED	UNTESTED
+SR023	2025	Management Science	J	P1	Machine Data: Market and Analytics	https://doi.org/10.1287/mnsc.2023.00674	E1,E7,E8	分散生产、聚合商及分析收益；汇总结构	LEGACY_PARTIAL	UNTESTED
+SR024	2025	RAND Journal of Economics	J	P1	Data and Competition: A Simple Framework	https://doi.org/10.1111/1756-2171.70020	E7,E8	数据使用对竞争的影响	ABSTRACT_CHECKED	UNTESTED
+SR025	2024	American Economic Review	J	P1	Data, Competition, and Digital Platforms	https://doi.org/10.1257/aer.20230478	E7,E8	数据中介与市场竞争的基础框架	ABSTRACT_CHECKED	UNTESTED
+SR026	2026	Review of Economic Studies	J	P1	Market Segmentation Through Information	https://doi.org/10.1093/restud/rdag067	E7,E8	中介信息分配与寡头竞争	ABSTRACT_CHECKED	UNTESTED
+SR027	2026	Econometrica	J	P1	Multidimensional Screening With Precise Seller Information	https://doi.org/10.3982/ECTA23622	E6,E7	卖方获取买方信息、多维筛选	ABSTRACT_CHECKED	UNTESTED
+SR028	2026	Journal of Economic Theory	J	P1	Coasian dynamics and endogenous learning	https://doi.org/10.1016/j.jet.2025.106136	E5,E6,E9	购买学习质量、动态定价	ABSTRACT_CHECKED	UNTESTED
+SR029	2026	Journal of Economic Behavior & Organization	J	P1	Competitive disclosure of information to a rationally inattentive agent	https://doi.org/10.1016/j.jebo.2025.107410	E2,E8	竞争披露与买方有限注意力	ABSTRACT_CHECKED	UNTESTED
+SR030	2025	Journal of Economic Theory	J	P1	Dynamic information design in an entry game	https://doi.org/10.1016/j.jet.2025.106018	E3,E8	多受众动态信息与进入决策	ABSTRACT_CHECKED	UNTESTED
+SR031	2025	International Journal of Industrial Organization	J	P1	Collecting and selling consumer information: Selling mechanisms matter	https://doi.org/10.1016/j.ijindorg.2025.103185	E5,E6,E8	信息收集、定价与拍卖比较	ABSTRACT_CHECKED	UNTESTED
+SR032	2025	Information Systems Research	J	P1	Algorithms to the Rescue: Market Mechanisms for Consensual Trading of Unbiased Individual Data	https://doi.org/10.1287/isre.2024.1115	E2,E5	代表性、偏差、样本成本和交易；上游邻近	ABSTRACT_CHECKED	UNTESTED
+SR033	2025	Information Systems Research	J	P1	Blessing or Curse? Implications of Data Brokers for Publisher Competition	https://doi.org/10.1287/isre.2022.0227	E7,E8	中介独家出售、分析洞察与竞争	ABSTRACT_CHECKED	UNTESTED
+SR034	2024	Review of Economic Studies	J	P1	The Value of Data Records	https://doi.org/10.1093/restud/rdad044	E1,E8	信息来源与数据记录经济价值	ABSTRACT_CHECKED	UNTESTED
+SR035	2024	Operations Research	J	P1	Optimizing Revenue in Two-Sided Online Markets through Strategic Quality Selection and Information Disclosure	https://pubsonline.informs.org/toc/opre/72/5	E2,E5,E8	质量选择与披露；期刊目录已核，待补DOI	DISCOVERED	UNTESTED
+SR036	2024	Marketing Science	J	P1	Can Merchants Benefit from Entry by (Amazon-Like) Platform if Multiagent Prices Signal Quality?	https://doi.org/10.1287/mksc.2021.0227	E6,E8	多主体价格信号及平台进入	ABSTRACT_CHECKED	UNTESTED
+SR037	2023	RAND Journal of Economics	J	P1	Search, learning, and tracking	https://doi.org/10.1111/1756-2171.12430	E2,E6,E8	序贯搜索及支付意愿学习	ABSTRACT_CHECKED	UNTESTED
+SR038	2026	Business & Information Systems Engineering；online 2025	J	P0	Selecting Data Assets in Data Marketplaces	https://doi.org/10.1007/s12599-025-00940-8	E1,E2,E3	数据选择与任务质量评价；复核实验和局限	LEGACY_PARTIAL	UNTESTED
+SR039	2026	The VLDB Journal	J	P1	Efficient distinctiveness maximization in datasets assemblage: from homogeneous to heterogeneous datasets	https://doi.org/10.1007/s00778-026-01005-2	E1,E2,E8	异构数据组装与重叠估计	ABSTRACT_CHECKED	UNTESTED
+SR040	2025	PVLDB	C	P1	OmniMatch: Joinability Discovery in Data Products	https://doi.org/10.14778/3749646.3749715	E1,E2	数据产品关联适用性技术基线	DISCOVERED	UNTESTED
+SR041	2026	ICML	C	P1	How to Price Data: A Market Equilibrium Based Approach	https://proceedings.mlr.press/v306/kulkarni26a.html	E1,E7,E8	学习数据市场均衡与价格；可组合性	ABSTRACT_CHECKED	UNTESTED
+SR042	2024	NeurIPS	C	P1	Data Acquisition via Experimental Design for Data Markets	https://proceedings.neurips.cc/paper_files/paper/2024/hash/d5e8326bbec25e1c608787d24488521b-Abstract-Conference.html	E1,E2,E5	实验设计与采购价值	ABSTRACT_CHECKED	UNTESTED
+SR043	2023	ACM Computing Surveys；online 2023	J	P2	Dataset Discovery and Exploration: A Survey	https://doi.org/10.1145/3626521	E1,E2	关联、可组合性及引文检索；卷期待核	DISCOVERED	UNTESTED
+SR044	2026	Review of Economic Studies	J	P2	A Model of the Data Economy	https://doi.org/10.1093/restud/rdag074	E7,E8	数据经济宏观基础；邻近	DISCOVERED	UNTESTED
+SR045	2026	Journal of Industrial Economics	J	P2	Data Sharing in Hybrid Marketplaces With Endogenous Fee Setting	https://doi.org/10.1111/joie.70049	E6,E8	混合平台共享及收费	ABSTRACT_CHECKED	UNTESTED
+SR046	2026	Management Science	J	P2	The Effects of Personal Data Management on Competition and Welfare	https://doi.org/10.1287/mnsc.2024.08024	E7,E8	数据管理与下游竞争	ABSTRACT_CHECKED	UNTESTED
+SR047	2026	Review of Finance	J	P1	Selling trading advantages in financial markets	https://doi.org/10.1093/rof/rfag025	E7,E8	数据供应商的市场势力及买方退出	ABSTRACT_CHECKED	UNTESTED
+SR048	2026	European Economic Review	J	P2	Information, prices and buyer entry	https://www.sciencedirect.com/science/article/pii/S0014292126001194	E6,E8	透明度、价格与买方进入	ABSTRACT_CHECKED	UNTESTED
+SR049	2025	Oxford Economic Papers	J	P2	Who should decide how much information to collect?	https://doi.org/10.1093/oep/gpae025	E2,E7	信息收集决策权	ABSTRACT_CHECKED	UNTESTED
+SR050	2026	Journal of Economic Theory	J	P2	Information design for social learning on a recommendation platform	https://www.sciencedirect.com/science/article/pii/S0022053126000141	E2,E9	动态推荐与社会学习	ABSTRACT_CHECKED	UNTESTED
+SR051	2024	Management Science	J	P2	Costly Information Acquisition in Decentralized Markets: Experimental Evidence	https://doi.org/10.1287/mnsc.2023.4976	E2,E5	有成本信息获取实验	ABSTRACT_CHECKED	UNTESTED
+SR052	2025	Working paper	W	P1	Sequential Information Selling: Perfect Price Discrimination and the Role of Encryption	https://ideas.repec.org/p/bie/wpaper/749.html	E5,E6,E7	分阶段披露、付费、加密	ABSTRACT_CHECKED	UNTESTED
+SR053	2026	Working paper；2024 EC extended abstract	W	P1	Competitive Markets for Personal Data	https://www.jperego.com/files/papers/GP_markets/draft.pdf	E7,E8	多方数据交易外部性；最新版本待全文核验	DISCOVERED	UNTESTED
+SR054	2026	Management Science accepted；SSRN 2026-08 revision	W	P1	The Role of Digital Platforms in Data Markets: How Platform-Shared Market Data Through Advanced Analytics Empower Firm Innovation	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4878048	E1,E4,E7	平台加工信息与原始数据、实际应用；刊期待核	DISCOVERED	UNTESTED
+SR055	2024	Games and Economic Behavior；online 2024、卷期待核	J	P1	Towards data auctions with externalities	https://www.sciencedirect.com/science/article/pii/S0899825624001441	E7,E8	数据拍卖、下游竞争外部性	ABSTRACT_CHECKED	UNTESTED
+SR056	1997	Marketing Science	J	P0	Marketing Information: A Competitive Analysis	https://business.columbia.edu/sites/default/files-efs/pubfiles/5715/marketing_information.pdf	E1,E2,E8	直接报告市场；可靠性/相关性共同知识、序贯评价局限	LEGACY_PARTIAL	UNTESTED
+SR057	2011	Marketing Science	J	P0	Preview Provision Under Competition	https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/Preview20Provision20under20Competition.pdf	E3,E5,E8	预览是否提供消费价值、多卖方竞争	LEGACY_PARTIAL	UNTESTED
+SR058	2018	American Economic Review	J	P0	The Design and Price of Information	https://doi.org/10.1257/aer.20161079	E1,E4,E7	私人先验、统计检验、信息产品菜单	LEGACY_PARTIAL	UNTESTED
+SR059	2012	ACM EC	C	P0	Optimal Mechanisms for Selling Information	https://arxiv.org/abs/1204.5519	E4,E5,E6	双方私有信息、分阶段支付、退出与价格泄露	LEGACY_PARTIAL	UNTESTED
+SR060	2020	SODA	C	P0	Selling Information Through Consulting	https://arxiv.org/abs/1907.04397	E4,E5,E6	行动建议、咨询收费与预算约束	ABSTRACT_CHECKED	UNTESTED
+SR061	2021	Information Systems Research	J	P0	How to Sell a Data Set? Pricing Policies for Data Monetization	https://doi.org/10.1287/isre.2021.1027	E1,E4,E5,E7	效用框架、数量价格菜单；结构化报告	ABSTRACT_CHECKED	UNTESTED
+SR062	2016	MIS Quarterly	J	P0	Competitive Bundling in Information Markets: A Seller-Side Analysis	https://doi.org/10.25300/misq/2016/40.1.05	E7,E8	信息产品打包与竞争	ABSTRACT_CHECKED	UNTESTED
+SR063	2016	FOCS；arXiv 2017	C	P0	Informational Substitutes	https://arxiv.org/abs/1703.08636	E1,E3,E4,E8	信息互补替代的决策价值定义	ABSTRACT_CHECKED	UNTESTED
+SR064	2013	SIGMOD	C	P0	Toward practical query pricing with QueryMarket	https://doi.org/10.1145/2463676.2465335	E1,E3,E8	查询历史及重叠信息；披露推导与套利	ABSTRACT_CHECKED	UNTESTED
+SR065	2012	PODS	C	P0	Query-Based Data Pricing	https://cloud-data-pricing.cs.washington.edu/	E1,E3,E8	查询确定性与无套利；待补正式DOI	DISCOVERED	UNTESTED
+SR066	2018	PVLDB（vol.12）	C	P1	Cost-efficient Data Acquisition on Online Data Marketplaces for Correlation Analysis	https://arxiv.org/abs/1808.09545	E1,E2	面向统计相关性任务的数据采购	ABSTRACT_CHECKED	UNTESTED
+SR067	2021	ITCS	C	P1	How to Sell Information Optimally: An Algorithmic Study	https://doi.org/10.4230/LIPIcs.ITCS.2021.81	E4,E5,E6	最优信息出售的计算问题	ABSTRACT_CHECKED	UNTESTED
+SR068	2023	arXiv revision；发表状态待核	W	P0	Selling Data to an Agent with Endogenous Information	https://arxiv.org/abs/2103.05788	E1,E2,E5	买方自己获取信息、内生信息和出售	ABSTRACT_CHECKED	UNTESTED
+SR069	2022	Management Science	J	P1	Skill Acquisition and Data Sales	https://ideas.repec.org/a/inm/ormnsc/v68y2022i8p6116-6144.html	E1,E7,E9	买方内生能力与销售；交叉引文待核正式页	DISCOVERED	UNTESTED
+SR070	2015	American Economic Journal: Microeconomics	J	P1	Selling Cookies	https://ideas.repec.org/a/aea/aejmic/v7y2015i3p259-94.html	E1,E7,E8	信息交易与数据中介经典	DISCOVERED	UNTESTED
+SR071	2021	Cowles discussion paper / survey	W	P1	Information Markets and Nonmarkets	https://cowles.yale.edu/research/cfp-1751-information-markets-and-nonmarkets	E1,E5,E7,E8	信息市场产业组织综述、引文追踪入口	ABSTRACT_CHECKED	UNTESTED
