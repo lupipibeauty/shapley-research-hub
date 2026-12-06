@@ -24,5 +24,5 @@
 
 ## 当前进度与限制
 
-Checkpoint 0–4 已形成可审查的阶段档案；Batch 03 两篇有版本受限的增量阅读，Batch 04 的三篇分别核了会议正文、官方短文和作者稿；Batch 05 的 Fan、Birkhead、Abrardi、Gu 及健康数据范围经济版本稿，Batch 06 的 Nienstedt–Trenz、Hasan 与 Möller 议程已按各自可得版本回到原文。其余队列仍是摘要、索引或待取全文，不能称全批精读完成，也不能宣布创新覆盖终审。DeepSeek 的六轮实际调用以 `logs/interaction_registry.csv` 为准；原始对话仅本地存档。公开仓库只同步可公开的原创研究报告与整理索引。
+Checkpoint 0–4 已形成可审查的阶段档案；Batch 03 两篇有版本受限的增量阅读，Batch 04 的三篇分别核了会议正文、官方短文和作者稿；Batch 05 的 Fan、Birkhead、Abrardi、Gu 及健康数据范围经济版本稿，Batch 06 的 Nienstedt–Trenz、Hasan、Ammann–Hess 与 Möller 议程已按各自可得版本回到原文。其余队列仍是摘要、索引或待取全文，不能称全批精读完成，也不能宣布创新覆盖终审。DeepSeek 的六轮实际调用以 `logs/interaction_registry.csv` 为准；原始对话仅本地存档。公开仓库只同步可公开的原创研究报告与整理索引。
 
