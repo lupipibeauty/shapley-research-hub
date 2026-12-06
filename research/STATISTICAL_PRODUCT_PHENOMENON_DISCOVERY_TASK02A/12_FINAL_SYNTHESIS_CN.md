@@ -12,4 +12,4 @@
 
 Batch 03 的 Machine Data 仅有 2023 工作稿，2025 正式版新增内容待核；COTRA 附录及原实验缺口继承旧档案。Batch 04 核了 Badewitz 会议正文、AAMAS 三页短文及 Falconer 作者稿；Batch 05 核了 Fan workshop 全文和 Birkhead 作者接受稿；Batch 06 核了 Nienstedt–Trenz 与 Hasan 正式开放全文。其余 Batch 05/06 仍为索引或待取全文。因此文献覆盖矩阵、作者局限清单及研究问题谱系均是阶段稿，不是最终创新审计。
 
-当前没有新 Shapley/SQL 实验、没有改历史代码/Excel，也没有向 GitHub 提交或推送。公开上传前须删去本机路径/原始模型交互，核对已有四篇档案与目标分支状态。本轮本地报告可以作为继续工作的入口，但不可在论文中把 `TASK02A-V2` 标为已全部完成。
+当前没有新 Shapley/SQL 实验，也没有改历史代码/Excel。31 份经公开性筛选的原创报告与索引已于 2026-12-06 同步到 GitHub `master`（首次同步提交 `c47714ec3e77de4ac81006705f7f0f92f928f384`）；原始 PDF、Excel、API 配置及六轮 DeepSeek 原始对话没有上传。本轮报告可以作为继续工作的入口，但不可在论文中把 `TASK02A-V2` 标为已全部完成。
