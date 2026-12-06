@@ -1,0 +1,17 @@
+batch,title,excel_sheet,excel_row,source_url,excel_verification_note,this_round_status
+03,COTRA: A Data Trading Framework for Multi-Source Data Cooperation,3-收益分配方法,39,https://ieeexplore.ieee.org/document/11104935/,已对照公开论文资料并深化中文译述；原文摘要完整逐句核验仍待进行,INCREMENTAL_FIRST_PASS
+03,Machine Data: Market and Analytics,6-前沿新增精读,3,https://doi.org/10.1287/mnsc.2023.00674,正式摘要已核对｜中文转述,VERSION_LIMITED_FIRST_PASS
+04,The Data Provision Game: Researching Revenue Sharing in Collaborative Data Networks,3-收益分配方法,5,https://doi.org/10.1109/CBI49978.2020.00028,原Zotero英文摘要译文（完整性待PDF复核）,LOCAL_ORIGINAL_TEXT_RECHECKED
+04,Fair Revenue Distribution in Data Markets,6-前沿新增精读,2,https://doi.org/10.65109/VHME3099,完整摘要直译（CC BY 4.0；PDF首页已核对）,SOURCE_READ_EXTENDED_ABSTRACT
+04,Toward Replication-Robust Analytics Markets,3-收益分配方法,10,https://pubsonline.informs.org/doi/10.1287/ijds.2025.0075,据出版社／会议／作者页面英文摘要译写（待逐句核校）,AUTHOR_PREPRINT_FIRST_PASS
+05,From Fairness to Truthfulness: Rethinking Data Valuation Design,3-收益分配方法,23,https://arxiv.org/abs/2504.05563,依据公开论文摘要与正文核对；中文为忠实译述而非逐句全文摘要,ORIGINAL_TEXT_CHECKED
+05,Algorithms to the Rescue: Market Mechanisms for Consensual Trading of Unbiased Individual Data,3-收益分配方法,26,https://doi.org/10.1287/isre.2024.1115,已核对公开英文摘要，中文按原文译述；局限性和我的思考是独立分析,AUTHOR_MANUSCRIPT_CHECKED
+05,The Economics of Data Unions,3-收益分配方法,14,https://academic.oup.com/rof/advance-article/doi/10.1093/rof/rfag036/8990113,据出版社／会议／作者页面英文摘要译写（待逐句核校）,INDEX_ONLY
+05,Economies of Scope in Data Aggregation: Evidence from Health Data,6-前沿新增精读,5,https://doi.org/10.1016/j.infoecopol.2025.101146,正式题录与摘要已核对｜中文转述,INDEX_ONLY
+05,Data brokers co-opetition,3-收益分配方法,19,https://doi.org/10.1093/oep/gpab042,核对正式期刊摘要及公开论文资料；中文为摘要主旨译述,INDEX_ONLY
+05,"Data Brokers Competition, Synergic Datasets, and Endogenous Information Value",4-数据定价交易,13,https://www.sciencedirect.com/science/article/pii/S016771872500013X,公开英文摘要已对照，中文按原意译述；全文模型与局限需按需精读,INDEX_ONLY
+05,Data and Incentives,6-前沿新增精读,32,https://www.econtheory.org/ojs/index.php/te/article/viewArticle/20240407/0,完整摘要译文（CC BY-NC 4.0；用于非商业学术阅读）,INDEX_ONLY
+06,The Data Product Canvas,6-前沿新增精读,6,https://doi.org/10.1111/isj.12603,完整摘要译文（CC BY；本轮依据正式摘要逐句翻译）,FORMAL_FULL_HTML_READ
+06,From Sharing to Profiting: Exploring the Interplay Between Value Creation and Strategic Appropriation in Data Ecosystems,6-前沿新增精读,8,https://doi.org/10.1007/s12525-025-00823-6,完整摘要译文（CC BY 4.0；前轮译文复用；局限本轮核对）,FORMAL_FULL_HTML_READ
+06,Selling and Monetizing Data in B2B Markets: Four Data-Driven Value Propositions,6-前沿新增精读,36,https://zenodo.org/records/10518503,完整摘要译文（CC BY 4.0；本轮核对正式全文）,INDEX_ONLY
+06,"Data Ecosystems in IS Research: The Road So Far, Where We Are Now, and the Road Ahead",6-前沿新增精读,44,https://link.springer.com/article/10.1007/s12525-025-00860-1,正文内容转述（专题导论）,INDEX_ONLY

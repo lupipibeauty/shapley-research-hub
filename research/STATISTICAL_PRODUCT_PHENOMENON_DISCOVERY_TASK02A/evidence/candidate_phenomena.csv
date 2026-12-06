@@ -1,0 +1,6 @@
+id,name,source,status,main_unverified_step,nearest_prior
+PH-001,细分可比群体的经济用途,APQC|ProSight|NALP,BUSINESS_SUPPORTED_TASK_PENDING,买方行动及损失,任务信息价值|统计分层
+PH-002,不同统计功能的发布门槛,ProSight|NALP,OFFICIAL_RULE_VERIFIED_ECONOMIC_EFFECT_PENDING,功能变化如何影响整库使用价值,门槛游戏|pooling externality
+PH-003,供数者获得非现金访问权益,ProSight|NALP,BUSINESS_SUPPORTED_CONTRACT_PENDING,访问权与报送之间的合约关系,Machine Data|数据俱乐部|Dawande
+PH-004,生产互补与任务价值关系,R4|R5|COTRA,HISTORICAL_EXTEND_NOT_NEW,统计结构是否对任务价值加新约束,Ai|Chen-Waggoner|COTRA
+PH-005,审核可能改变报送行为,DeepSeek Round01,HYPOTHESIS_ONLY,真实可操控行为及买方后果,信息不对称|质量激励
