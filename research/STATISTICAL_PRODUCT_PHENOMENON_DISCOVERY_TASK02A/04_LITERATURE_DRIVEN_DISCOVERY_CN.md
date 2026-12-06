@@ -18,5 +18,6 @@
 | Gu 等，*Data Brokers Co-opetition* 正式全文 | 两家数据经纪商共享可能提高总收益，但利益获取冲突仍可阻碍合作 | 路线 B 不能把“整体更好”直接当作参与者愿意供数；固定份额与 Shapley 份额也可能受否决 | 经纪商的竞争与分享制度不是已售单一统计产品的事后固定收入分配规则。 |
 | Abrardi 等，*Data Brokers Competition, Synergic Datasets, and Endogenous Information Value* 正式正文 | 数据组合的协同作用、内生信息价值与经纪商竞争交织 | 路线 A 的任务价值应比较数据组合如何改变可用信息，而非仅比较公布坐标数量 | 不能把一般协同价值公式直接当成对某版银行基准产品经济效果的实证。 |
 | Ammann–Hess，B2B 数据价值主张正式全文 | 真实 B2B 案例区分出售、交换、赠与及分析服务等价值获取方式 | ProSight 的免费访问、跨产品折扣和销售收入必须分开记录；供数者兼使用者不是未经研究的新角色 | 案例分类不自动决定固定收入 `R` 应如何分账。 |
+| Ritala 等，*Technovation* 2024 作者上传正式全文文本 | 20 份保密案例、14 家企业访谈和 20 个公开案例归纳数据产品、增强产品、服务、绩效结果四类价值主张 | §4.1 已把行业数据加工为可出售基准报告纳入“数据产品”；路线 A 应聚焦具体功能与买方任务，而非声称汇总产品化本身新颖 | §5.3 呼吁检验绩效和跨来源互补，但未给供数机构固定收入分账规则；PDF 图表尚未视觉核。 |
 
-完整单篇状态见 `literature/batch_03/` 至 `batch_06/`。Batch 05 的 Fan、Birkhead、Abrardi、Gu 已按可得版本读正文；健康数据范围经济仍须区分 2023 全稿与 2025 正式摘要，Cong–Mayer 2026 正式证明未核。Batch 06 的 Nienstedt–Trenz、Hasan、Ammann–Hess 及 Möller 序言已按可得正式文本核验；Ritala 正文仍不可读，不能补写作者局限。Excel 局限/“我的思考”不自动升级为作者自述。待补原文见 `logs/literature_access_log.csv`。此前四篇不重复生成。
+完整单篇状态见 `literature/batch_03/` 至 `batch_06/`。Batch 05 的 Fan、Birkhead、Abrardi、Gu 已按可得版本读正文；健康数据范围经济仍须区分 2023 全稿与 2025 正式摘要，Cong–Mayer 2026 正式证明未核。Batch 06 的 Nienstedt–Trenz、Hasan、Ammann–Hess 及 Möller 序言已按可得正式文本核验；Ritala 已核作者上传的正式全文文本和 §5.3 局限，PDF 图表仍待视觉核。Excel 局限/“我的思考”不自动升级为作者自述。待补原文见 `logs/literature_access_log.csv`。此前四篇不重复生成。
