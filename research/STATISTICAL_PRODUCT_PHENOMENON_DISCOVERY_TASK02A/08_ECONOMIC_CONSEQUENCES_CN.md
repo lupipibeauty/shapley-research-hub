@@ -13,3 +13,11 @@
 ## 与历史实验的关系
 
 R4/R5 已有“同一满产品、不同来源反事实”和“不同任务、不同排序”；本轮的新材料主要是**真实产品的不同指标有不同发布要求**及**贡献者可得到访问权**。这为历史抽象现象提供业务结构，不等于完成了因果或原创性论证。Machine Data、Dawande、Ai、COTRA、AAMAS 2026 都提供强竞争解释。
+
+## 单一产品案例：ProSight 的功能与使用不自动相等
+
+[ProSight 2025–2026 财务比率基准说明](https://www.prosightfa.org/wp-content/uploads/2025/11/2025_FRB-Defenition_of_Ratios.pdf)将行业展示门槛设为 30 份有效财报、某资产或销售规模组综合数据的展示门槛设为 10 份财报。门槛以**财报条数**而非供数机构数计。其[产品页面](https://www.prosightfa.org/decision-support-solutions/statement-studies/)显示销售渠道；[ProSight–Cync 案例](https://www.prosightfa.org/insights/benchmarks-and-automation-a-partnership-built-on-transparency-trust-and-engagement/)说明同业基准进入贷款人工作流。这构成生产、交易、使用的同一产品系列证据链，但不同交付版本的功能并不完全相同。
+
+可作一个严格但有限的条件判断：固定买方工作流及其原有信息，若新展示的规模层从未进入该工作流的观察、判断或行动，单由这个新展示层产生的**直接任务价值**为零。若它进入比较流程，正价值仍需证明它改变决策并改善预期结果；显示新统计项、提高统计可靠性与改善放贷结果是三件事。该判断是任务信息价值的一般条件，不是本项目的新定理。官方材料证实有比较用途，没有给出门槛跨越的因果效果。
+
+对固定收入 `R` 而言，真正待研究的是机构在不同产业、规模层提交的多份有效财报如何共同形成完整产品的可用统计，以及这套生产关系在明确的买方任务价值下如何影响机构级贡献。即使任务价值确定，也仍需单独说明为什么某一贡献规则是实际现金分配的规范依据；[机构免费访问说明](https://www.prosightfa.org/decision-support-solutions/statement-studies/statement-studies-submissions/)只证实一种非现金回报。
