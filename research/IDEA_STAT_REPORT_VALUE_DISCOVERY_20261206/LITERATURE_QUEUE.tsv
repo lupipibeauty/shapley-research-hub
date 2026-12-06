@@ -70,3 +70,6 @@ SR068	2023	arXiv revision；发表状态待核	W	P0	Selling Data to an Agent wit
 SR069	2022	Management Science	J	P1	Skill Acquisition and Data Sales	https://ideas.repec.org/a/inm/ormnsc/v68y2022i8p6116-6144.html	E1,E7,E9	买方内生能力与销售；交叉引文待核正式页	DISCOVERED	UNTESTED
 SR070	2015	American Economic Journal: Microeconomics	J	P1	Selling Cookies	https://ideas.repec.org/a/aea/aejmic/v7y2015i3p259-94.html	E1,E7,E8	信息交易与数据中介经典	DISCOVERED	UNTESTED
 SR071	2021	Cowles discussion paper / survey	W	P1	Information Markets and Nonmarkets	https://cowles.yale.edu/research/cfp-1751-information-markets-and-nonmarkets	E1,E5,E7,E8	信息市场产业组织综述、引文追踪入口	ABSTRACT_CHECKED	UNTESTED
+SR072	2024	arXiv working paper	W	P0	Selling Correlated Information Products	https://arxiv.org/abs/2405.11142	E1,E3,E7,E8	相关状态与不同客户的信息产品购买，检查报表指标相关性和筛选	ABSTRACT_CHECKED	UNTESTED
+SR073	2013	Quantitative Marketing and Economics 11(3), 321–351	J	P0	Buying and Selling Information under Competition	https://doi.org/10.1007/s11129-013-9135-1	E7,E8	两信息卖方和两竞争客户，质量、信息互补及下游竞争	ABSTRACT_CHECKED	UNTESTED
+SR074	2024	SSRN working paper；2025修订记录，刊载待核	W	P0	Data Brokers Competition, Synergic Datasets, and Endogenous Information Value	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4901441	E1,E7,E8	多个数据经纪商、数据协同、数量价格、组合采购	ABSTRACT_CHECKED	UNTESTED
