@@ -1,0 +1,1497 @@
+{
+  "parameters": {
+    "n": 4,
+    "vs": [
+      0.25,
+      4
+    ],
+    "prior": [
+      0.5,
+      0.5
+    ],
+    "priorCov": "I2",
+    "finalProduct": "Y and certified true v",
+    "priceGrid": [
+      0,
+      1.5,
+      0.001
+    ]
+  },
+  "checks": {
+    "maxMassError": 7.594830431223443e-9,
+    "maxIdentityError": 1.36707734021968e-9,
+    "maxValueGridDifference": 3.1158096935879342e-12
+  },
+  "example": {
+    "z": 2,
+    "highProbability": 0.37593158741542193,
+    "meanUnknown": 0.8511179048985063,
+    "meanHigh": 1.6,
+    "meanLow": 0.4,
+    "conditionalQualityValue": 0.33783412175818983
+  },
+  "fine": [
+    {
+      "name": "none",
+      "mass": 1,
+      "fullRisk": 0.5,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0,
+          "remaining": 0.5,
+          "identityError": 0,
+          "maxV": 0.5,
+          "bestFixedGrid": {
+            "p": 0.5,
+            "revenue": 0.5
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 1,
+              "revenue": 0.5
+            },
+            "0.3": {
+              "purchase": 1,
+              "revenue": 0.3
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0,
+          "remaining": 0.5,
+          "identityError": 0,
+          "maxV": 0.5,
+          "bestFixedGrid": {
+            "p": 0.5,
+            "revenue": 0.5
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 1,
+              "revenue": 0.5
+            },
+            "0.3": {
+              "purchase": 1,
+              "revenue": 0.3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "quality_exact",
+      "mass": 1,
+      "fullRisk": 0.5,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0,
+          "remaining": 0.5,
+          "identityError": 0,
+          "maxV": 0.8,
+          "bestFixedGrid": {
+            "p": 0.8,
+            "revenue": 0.4
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0.5,
+              "revenue": 0.4
+            },
+            "0.7": {
+              "purchase": 0.5,
+              "revenue": 0.35
+            },
+            "0.6": {
+              "purchase": 0.5,
+              "revenue": 0.3
+            },
+            "0.5": {
+              "purchase": 0.5,
+              "revenue": 0.25
+            },
+            "0.3": {
+              "purchase": 0.5,
+              "revenue": 0.15
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0,
+          "remaining": 0.5,
+          "identityError": 0,
+          "maxV": 0.8,
+          "bestFixedGrid": {
+            "p": 0.8,
+            "revenue": 0.4
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0.5,
+              "revenue": 0.4
+            },
+            "0.7": {
+              "purchase": 0.5,
+              "revenue": 0.35
+            },
+            "0.6": {
+              "purchase": 0.5,
+              "revenue": 0.3
+            },
+            "0.5": {
+              "purchase": 0.5,
+              "revenue": 0.25
+            },
+            "0.3": {
+              "purchase": 0.5,
+              "revenue": 0.15
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "quality_RSS",
+      "mass": 1.0000000000000004,
+      "fullRisk": 0.4999999999999998,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0,
+          "remaining": 0.49999999999999967,
+          "identityError": -3.3306690738754696e-16,
+          "maxV": 0.799853551378999,
+          "bestFixedGrid": {
+            "p": 0.763,
+            "revenue": 0.36276686953267956
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0.4931518248074151,
+              "revenue": 0.34520627736519055
+            },
+            "0.6": {
+              "purchase": 0.5009361403179586,
+              "revenue": 0.30056168419077517
+            },
+            "0.5": {
+              "purchase": 0.5067846059936258,
+              "revenue": 0.2533923029968129
+            },
+            "0.3": {
+              "purchase": 0.5141933399539971,
+              "revenue": 0.15425800198619913
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0,
+          "remaining": 0.49999999999999967,
+          "identityError": -3.3306690738754696e-16,
+          "maxV": 0.799853551378999,
+          "bestFixedGrid": {
+            "p": 0.763,
+            "revenue": 0.36276686953267956
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0.4931518248074151,
+              "revenue": 0.34520627736519055
+            },
+            "0.6": {
+              "purchase": 0.5009361403179586,
+              "revenue": 0.30056168419077517
+            },
+            "0.5": {
+              "purchase": 0.5067846059936258,
+              "revenue": 0.2533923029968129
+            },
+            "0.3": {
+              "purchase": 0.5141933399539971,
+              "revenue": 0.15425800198619913
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "national_preview",
+      "mass": 0.9999999999999997,
+      "fullRisk": 0.5000000000000002,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.3692073062656343,
+          "remaining": 0.13079269373436608,
+          "identityError": 4.440892098500626e-16,
+          "maxV": 0.40409319695096846,
+          "bestFixedGrid": {
+            "p": 0.228,
+            "revenue": 0.05880694312282462
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.3": {
+              "purchase": 0.1708295645001153,
+              "revenue": 0.05124886935003459
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0,
+          "remaining": 0.5000000000000008,
+          "identityError": 7.771561172376096e-16,
+          "maxV": 0.5999687487793922,
+          "bestFixedGrid": {
+            "p": 0.473,
+            "revenue": 0.3406946880025891
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0.6616822661851983,
+              "revenue": 0.33084113309259916
+            },
+            "0.3": {
+              "purchase": 0.8881510703510939,
+              "revenue": 0.26644532110532815
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "national_plus_RSS",
+      "mass": 0.9999999999998873,
+      "fullRisk": 0.5000000000000051,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.49214062539235015,
+          "remaining": 0.007859374607670755,
+          "identityError": 2.0872192862952943e-14,
+          "maxV": 2.734099308926762,
+          "bestFixedGrid": {
+            "p": 0.149,
+            "revenue": 0.0019142205974367783
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0.0009091651842621697,
+              "revenue": 0.0007273321474097358
+            },
+            "0.7": {
+              "purchase": 0.0012654690078573224,
+              "revenue": 0.0008858283055001256
+            },
+            "0.6": {
+              "purchase": 0.001820995893691722,
+              "revenue": 0.0010925975362150332
+            },
+            "0.5": {
+              "purchase": 0.002599955361485359,
+              "revenue": 0.0012999776807426796
+            },
+            "0.3": {
+              "purchase": 0.0057234718693533635,
+              "revenue": 0.001717041560806009
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0,
+          "remaining": 0.5000000000000099,
+          "identityError": 9.880984919163893e-15,
+          "maxV": 0.7999267495880368,
+          "bestFixedGrid": {
+            "p": 0.762,
+            "revenue": 0.362989341653089
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0.49301768302914606,
+              "revenue": 0.34511237812040224
+            },
+            "0.6": {
+              "purchase": 0.5011733870995324,
+              "revenue": 0.3007040322597194
+            },
+            "0.5": {
+              "purchase": 0.5050771567809669,
+              "revenue": 0.25253857839048344
+            },
+            "0.3": {
+              "purchase": 0.5122308926017465,
+              "revenue": 0.15366926778052395
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "national_plus_exact",
+      "mass": 0.9999999999999992,
+      "fullRisk": 0.5000000000000003,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.5000000000000008,
+          "remaining": 0,
+          "identityError": 7.771561172376096e-16,
+          "maxV": 0,
+          "bestFixedGrid": {
+            "p": 0,
+            "revenue": 0
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.3": {
+              "purchase": 0,
+              "revenue": 0
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0,
+          "remaining": 0.5000000000000008,
+          "identityError": 7.771561172376096e-16,
+          "maxV": 0.8,
+          "bestFixedGrid": {
+            "p": 0.8,
+            "revenue": 0.40000000000000047
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0.5000000000000006,
+              "revenue": 0.40000000000000047
+            },
+            "0.7": {
+              "purchase": 0.5000000000000006,
+              "revenue": 0.35000000000000037
+            },
+            "0.6": {
+              "purchase": 0.5000000000000006,
+              "revenue": 0.3000000000000003
+            },
+            "0.5": {
+              "purchase": 0.5000000000000006,
+              "revenue": 0.2500000000000003
+            },
+            "0.3": {
+              "purchase": 0.5000000000000006,
+              "revenue": 0.15000000000000016
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "region_preview",
+      "mass": 0.9999999999999997,
+      "fullRisk": 0.5000000000000002,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.18460365313281715,
+          "remaining": 0.3153963468671825,
+          "identityError": -3.3306690738754696e-16,
+          "maxV": 0.3848552959472472,
+          "bestFixedGrid": {
+            "p": 0.3,
+            "revenue": 0.2724100809983909
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.3": {
+              "purchase": 0.9080336033279698,
+              "revenue": 0.2724100809983909
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0.18460365313281715,
+          "remaining": 0.3153963468671825,
+          "identityError": -3.3306690738754696e-16,
+          "maxV": 0.3848552959472472,
+          "bestFixedGrid": {
+            "p": 0.3,
+            "revenue": 0.2724100809983909
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.3": {
+              "purchase": 0.9080336033279698,
+              "revenue": 0.2724100809983909
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "region_plus_RSS",
+      "mass": 0.9999999999998873,
+      "fullRisk": 0.5000000000000051,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.24607031269617508,
+          "remaining": 0.2539296873038248,
+          "identityError": -1.1102230246251565e-16,
+          "maxV": 1.6055534496962998,
+          "bestFixedGrid": {
+            "p": 0.387,
+            "revenue": 0.18968150743447496
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0.00033684878885313814,
+              "revenue": 0.0002694790310825105
+            },
+            "0.7": {
+              "purchase": 0.0007138800373361962,
+              "revenue": 0.0004997160261353373
+            },
+            "0.6": {
+              "purchase": 0.001586626480750994,
+              "revenue": 0.0009519758884505964
+            },
+            "0.5": {
+              "purchase": 0.0039887970588656846,
+              "revenue": 0.0019943985294328423
+            },
+            "0.3": {
+              "purchase": 0.5069774320309026,
+              "revenue": 0.15209322960927077
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0.24607031269617508,
+          "remaining": 0.2539296873038248,
+          "identityError": -1.1102230246251565e-16,
+          "maxV": 1.6055534496962998,
+          "bestFixedGrid": {
+            "p": 0.387,
+            "revenue": 0.18968150743447496
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0.00033684878885313814,
+              "revenue": 0.0002694790310825105
+            },
+            "0.7": {
+              "purchase": 0.0007138800373361962,
+              "revenue": 0.0004997160261353373
+            },
+            "0.6": {
+              "purchase": 0.001586626480750994,
+              "revenue": 0.0009519758884505964
+            },
+            "0.5": {
+              "purchase": 0.0039887970588656846,
+              "revenue": 0.0019943985294328423
+            },
+            "0.3": {
+              "purchase": 0.5069774320309026,
+              "revenue": 0.15209322960927077
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "region_plus_exact",
+      "mass": 0.9999999999999992,
+      "fullRisk": 0.5000000000000003,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.2500000000000004,
+          "remaining": 0.2500000000000004,
+          "identityError": 7.771561172376096e-16,
+          "maxV": 0.4,
+          "bestFixedGrid": {
+            "p": 0.4,
+            "revenue": 0.20000000000000023
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.3": {
+              "purchase": 0.5000000000000006,
+              "revenue": 0.15000000000000016
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0.2500000000000004,
+          "remaining": 0.2500000000000004,
+          "identityError": 7.771561172376096e-16,
+          "maxV": 0.4,
+          "bestFixedGrid": {
+            "p": 0.4,
+            "revenue": 0.20000000000000023
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.3": {
+              "purchase": 0.5000000000000006,
+              "revenue": 0.15000000000000016
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "two_raw_A",
+      "mass": 0.9999999924051696,
+      "fullRisk": 0.5000000013670426,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.1512462647836617,
+          "remaining": 0.34875373384926095,
+          "identityError": -1.36707734021968e-9,
+          "maxV": 0.632125218082787,
+          "bestFixedGrid": {
+            "p": 0.392,
+            "revenue": 0.22939956462662323
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0.011249593124501784,
+              "revenue": 0.006749755874701071
+            },
+            "0.5": {
+              "purchase": 0.07666730749336167,
+              "revenue": 0.03833365374668084
+            },
+            "0.3": {
+              "purchase": 0.6620252922344259,
+              "revenue": 0.19860758767032774
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0.1512462647836617,
+          "remaining": 0.34875373384926095,
+          "identityError": -1.36707734021968e-9,
+          "maxV": 0.632125218082787,
+          "bestFixedGrid": {
+            "p": 0.392,
+            "revenue": 0.22939956462662323
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0.011249593124501784,
+              "revenue": 0.006749755874701071
+            },
+            "0.5": {
+              "purchase": 0.07666730749336167,
+              "revenue": 0.03833365374668084
+            },
+            "0.3": {
+              "purchase": 0.6620252922344259,
+              "revenue": 0.19860758767032774
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "coarse": [
+    {
+      "name": "none",
+      "mass": 1,
+      "fullRisk": 0.5,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0,
+          "remaining": 0.5,
+          "identityError": 0,
+          "maxV": 0.5,
+          "bestFixedGrid": {
+            "p": 0.5,
+            "revenue": 0.5
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 1,
+              "revenue": 0.5
+            },
+            "0.3": {
+              "purchase": 1,
+              "revenue": 0.3
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0,
+          "remaining": 0.5,
+          "identityError": 0,
+          "maxV": 0.5,
+          "bestFixedGrid": {
+            "p": 0.5,
+            "revenue": 0.5
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 1,
+              "revenue": 0.5
+            },
+            "0.3": {
+              "purchase": 1,
+              "revenue": 0.3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "quality_exact",
+      "mass": 1,
+      "fullRisk": 0.5,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0,
+          "remaining": 0.5,
+          "identityError": 0,
+          "maxV": 0.8,
+          "bestFixedGrid": {
+            "p": 0.8,
+            "revenue": 0.4
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0.5,
+              "revenue": 0.4
+            },
+            "0.7": {
+              "purchase": 0.5,
+              "revenue": 0.35
+            },
+            "0.6": {
+              "purchase": 0.5,
+              "revenue": 0.3
+            },
+            "0.5": {
+              "purchase": 0.5,
+              "revenue": 0.25
+            },
+            "0.3": {
+              "purchase": 0.5,
+              "revenue": 0.15
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0,
+          "remaining": 0.5,
+          "identityError": 0,
+          "maxV": 0.8,
+          "bestFixedGrid": {
+            "p": 0.8,
+            "revenue": 0.4
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0.5,
+              "revenue": 0.4
+            },
+            "0.7": {
+              "purchase": 0.5,
+              "revenue": 0.35
+            },
+            "0.6": {
+              "purchase": 0.5,
+              "revenue": 0.3
+            },
+            "0.5": {
+              "purchase": 0.5,
+              "revenue": 0.25
+            },
+            "0.3": {
+              "purchase": 0.5,
+              "revenue": 0.15
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "quality_RSS",
+      "mass": 1,
+      "fullRisk": 0.5000000000000001,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0,
+          "remaining": 0.4999999999999999,
+          "identityError": -1.1102230246251565e-16,
+          "maxV": 0.7998535513790094,
+          "bestFixedGrid": {
+            "p": 0.757,
+            "revenue": 0.3652149784105971
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0.4932473502673582,
+              "revenue": 0.34527314518715074
+            },
+            "0.6": {
+              "purchase": 0.5009964186361707,
+              "revenue": 0.3005978511817024
+            },
+            "0.5": {
+              "purchase": 0.5068115351714345,
+              "revenue": 0.25340576758571726
+            },
+            "0.3": {
+              "purchase": 0.5117513188099247,
+              "revenue": 0.15352539564297743
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0,
+          "remaining": 0.4999999999999999,
+          "identityError": -1.1102230246251565e-16,
+          "maxV": 0.7998535513790094,
+          "bestFixedGrid": {
+            "p": 0.757,
+            "revenue": 0.3652149784105971
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0.4932473502673582,
+              "revenue": 0.34527314518715074
+            },
+            "0.6": {
+              "purchase": 0.5009964186361707,
+              "revenue": 0.3005978511817024
+            },
+            "0.5": {
+              "purchase": 0.5068115351714345,
+              "revenue": 0.25340576758571726
+            },
+            "0.3": {
+              "purchase": 0.5117513188099247,
+              "revenue": 0.15352539564297743
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "national_preview",
+      "mass": 0.9999999999999997,
+      "fullRisk": 0.4999999999999998,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.36920730626563414,
+          "remaining": 0.13079269373436628,
+          "identityError": 4.440892098500626e-16,
+          "maxV": 0.40411397020917694,
+          "bestFixedGrid": {
+            "p": 0.205,
+            "revenue": 0.060068503618986094
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.3": {
+              "purchase": 0.15885603734514872,
+              "revenue": 0.04765681120354461
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0,
+          "remaining": 0.5000000000000001,
+          "identityError": 1.1102230246251565e-16,
+          "maxV": 0.5998749804748559,
+          "bestFixedGrid": {
+            "p": 0.468,
+            "revenue": 0.34325151659371117
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0.677389828737299,
+              "revenue": 0.3386949143686495
+            },
+            "0.3": {
+              "purchase": 0.8881825872602266,
+              "revenue": 0.26645477617806795
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "national_plus_RSS",
+      "mass": 0.9999999999999803,
+      "fullRisk": 0.4999999999999997,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.49214062538921105,
+          "remaining": 0.007859374610786564,
+          "identityError": -2.3869795029440866e-15,
+          "maxV": 2.7349269053618555,
+          "bestFixedGrid": {
+            "p": 0.197,
+            "revenue": 0.0019480590463850467
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0.0008982927296651148,
+              "revenue": 0.0007186341837320918
+            },
+            "0.7": {
+              "purchase": 0.0012085441159823502,
+              "revenue": 0.0008459808811876451
+            },
+            "0.6": {
+              "purchase": 0.0018582968547937399,
+              "revenue": 0.001114978112876244
+            },
+            "0.5": {
+              "purchase": 0.0025176856353311154,
+              "revenue": 0.0012588428176655577
+            },
+            "0.3": {
+              "purchase": 0.005790632055375469,
+              "revenue": 0.0017371896166126408
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0,
+          "remaining": 0.4999999999999954,
+          "identityError": -4.6074255521944e-15,
+          "maxV": 0.7999266980720615,
+          "bestFixedGrid": {
+            "p": 0.769,
+            "revenue": 0.3628017244624135
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0.49372106292827006,
+              "revenue": 0.345604744049789
+            },
+            "0.6": {
+              "purchase": 0.5014058101559955,
+              "revenue": 0.3008434860935973
+            },
+            "0.5": {
+              "purchase": 0.5049258046098515,
+              "revenue": 0.25246290230492574
+            },
+            "0.3": {
+              "purchase": 0.5122823838754315,
+              "revenue": 0.15368471516262944
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "national_plus_exact",
+      "mass": 0.9999999999999996,
+      "fullRisk": 0.5000000000000001,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.5000000000000001,
+          "remaining": 0,
+          "identityError": 1.1102230246251565e-16,
+          "maxV": 0,
+          "bestFixedGrid": {
+            "p": 0,
+            "revenue": 0
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.3": {
+              "purchase": 0,
+              "revenue": 0
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0,
+          "remaining": 0.5000000000000001,
+          "identityError": 1.1102230246251565e-16,
+          "maxV": 0.8,
+          "bestFixedGrid": {
+            "p": 0.8,
+            "revenue": 0.40000000000000013
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0.5000000000000001,
+              "revenue": 0.40000000000000013
+            },
+            "0.7": {
+              "purchase": 0.5000000000000001,
+              "revenue": 0.35000000000000003
+            },
+            "0.6": {
+              "purchase": 0.5000000000000001,
+              "revenue": 0.30000000000000004
+            },
+            "0.5": {
+              "purchase": 0.5000000000000001,
+              "revenue": 0.25000000000000006
+            },
+            "0.3": {
+              "purchase": 0.5000000000000001,
+              "revenue": 0.15000000000000002
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "region_preview",
+      "mass": 0.9999999999999997,
+      "fullRisk": 0.4999999999999998,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.18460365313281707,
+          "remaining": 0.31539634686718293,
+          "identityError": 0,
+          "maxV": 0.38493873123483524,
+          "bestFixedGrid": {
+            "p": 0.3,
+            "revenue": 0.27241778984392223
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.3": {
+              "purchase": 0.9080592994797407,
+              "revenue": 0.27241778984392223
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0.18460365313281707,
+          "remaining": 0.31539634686718293,
+          "identityError": 0,
+          "maxV": 0.38493873123483524,
+          "bestFixedGrid": {
+            "p": 0.3,
+            "revenue": 0.27241778984392223
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.3": {
+              "purchase": 0.9080592994797407,
+              "revenue": 0.27241778984392223
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "region_plus_RSS",
+      "mass": 0.9999999999999803,
+      "fullRisk": 0.4999999999999997,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.2460703126946055,
+          "remaining": 0.25392968730538623,
+          "identityError": -8.271161533457416e-15,
+          "maxV": 1.6041839947567462,
+          "bestFixedGrid": {
+            "p": 0.388,
+            "revenue": 0.19002186723357598
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0.00033030223754908504,
+              "revenue": 0.000264241790039268
+            },
+            "0.7": {
+              "purchase": 0.0006994313397539374,
+              "revenue": 0.0004896019378277561
+            },
+            "0.6": {
+              "purchase": 0.0016433459719831993,
+              "revenue": 0.0009860075831899194
+            },
+            "0.5": {
+              "purchase": 0.0039488706933309215,
+              "revenue": 0.0019744353466654607
+            },
+            "0.3": {
+              "purchase": 0.5068080458033203,
+              "revenue": 0.15204241374099609
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0.2460703126946055,
+          "remaining": 0.25392968730538623,
+          "identityError": -8.271161533457416e-15,
+          "maxV": 1.6041839947567462,
+          "bestFixedGrid": {
+            "p": 0.388,
+            "revenue": 0.19002186723357598
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0.00033030223754908504,
+              "revenue": 0.000264241790039268
+            },
+            "0.7": {
+              "purchase": 0.0006994313397539374,
+              "revenue": 0.0004896019378277561
+            },
+            "0.6": {
+              "purchase": 0.0016433459719831993,
+              "revenue": 0.0009860075831899194
+            },
+            "0.5": {
+              "purchase": 0.0039488706933309215,
+              "revenue": 0.0019744353466654607
+            },
+            "0.3": {
+              "purchase": 0.5068080458033203,
+              "revenue": 0.15204241374099609
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "region_plus_exact",
+      "mass": 0.9999999999999996,
+      "fullRisk": 0.5000000000000001,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.25000000000000006,
+          "remaining": 0.25000000000000006,
+          "identityError": 1.1102230246251565e-16,
+          "maxV": 0.4,
+          "bestFixedGrid": {
+            "p": 0.4,
+            "revenue": 0.20000000000000007
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.3": {
+              "purchase": 0.5000000000000001,
+              "revenue": 0.15000000000000002
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0.25000000000000006,
+          "remaining": 0.25000000000000006,
+          "identityError": 1.1102230246251565e-16,
+          "maxV": 0.4,
+          "bestFixedGrid": {
+            "p": 0.4,
+            "revenue": 0.20000000000000007
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.5": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.3": {
+              "purchase": 0.5000000000000001,
+              "revenue": 0.15000000000000002
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "two_raw_A",
+      "mass": 0.99999999240607,
+      "fullRisk": 0.5000000013668984,
+      "tasks": [
+        {
+          "task": "plus",
+          "freeValue": 0.15124626478372427,
+          "remaining": 0.3487537338493545,
+          "identityError": -1.3669212428624178e-9,
+          "maxV": 0.6322781244309368,
+          "bestFixedGrid": {
+            "p": 0.391,
+            "revenue": 0.22971287112367492
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0.011441238034193358,
+              "revenue": 0.006864742820516015
+            },
+            "0.5": {
+              "purchase": 0.07825418467038571,
+              "revenue": 0.039127092335192855
+            },
+            "0.3": {
+              "purchase": 0.6606979250549703,
+              "revenue": 0.19820937751649106
+            }
+          }
+        },
+        {
+          "task": "minus",
+          "freeValue": 0.15124626478372427,
+          "remaining": 0.3487537338493545,
+          "identityError": -1.3669212428624178e-9,
+          "maxV": 0.6322781244309368,
+          "bestFixedGrid": {
+            "p": 0.391,
+            "revenue": 0.22971287112367492
+          },
+          "fixed": {
+            "0.8": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.7": {
+              "purchase": 0,
+              "revenue": 0
+            },
+            "0.6": {
+              "purchase": 0.011441238034193358,
+              "revenue": 0.006864742820516015
+            },
+            "0.5": {
+              "purchase": 0.07825418467038571,
+              "revenue": 0.039127092335192855
+            },
+            "0.3": {
+              "purchase": 0.6606979250549703,
+              "revenue": 0.19820937751649106
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
