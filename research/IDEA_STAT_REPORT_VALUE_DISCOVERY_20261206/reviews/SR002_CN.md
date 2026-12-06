@@ -1,0 +1,2 @@
+# SR002 全文获取记录 R01
+2026-12-06。Providing Data Samples for Free，Drakopoulos & Makhdoumi，Management Science 69(6), 3536–3560，2023（online 2022-11-04）。DOI https://doi.org/10.1287/mnsc.2022.4534 。正式摘要、https://scholars.duke.edu/publication/1649491 与 SSRN https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3611003 已核。出版商PDF https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.2022.4534 、推定在线附录路径、SSRN PDF下载均不可访问；作者主页未找到可读PDF，用户Library检索只找到书目及历史摘要。BLOCKED_FULLTEXT / UNTESTED。未核对公式、证明与作者局限，不依据摘要判覆盖。优先待用户上传全文，暂按README备用顺序阅读SR005。
