@@ -17,6 +17,7 @@
 - [现实产品证据](03_REAL_PRODUCT_EVIDENCE_CN.md)：只保存已核的公开产品生产事实。
 - [ProSight 单一产品证据链](13_PROSIGHT_SINGLE_PRODUCT_EVIDENCE_CHAIN_CN.md)：同版发布规则、机构报送、销售与真实工作流，并明确尚未核的经济效果。
 - [ProSight 参与权益核验](14_PROSIGHT_PARTICIPATION_REWARD_AUDIT_CN.md)：2026 报送页面明确免费访问、部分订阅者最高 5% 折扣和无处罚的数量目标；旧指南内部日期不一致，现金分账仍未核。
+- [ProSight 买方工作流与授权核验](15_PROSIGHT_BUYER_WORKFLOW_AND_LICENSE_AUDIT_CN.md)：核对授权交付字段、银行实际同行比较动作、供数兼使用个案及版本/渠道边界；经济效果和现金分账未核。
 
 ## 证据状态
 
