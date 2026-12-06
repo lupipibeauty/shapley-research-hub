@@ -1,6 +1,6 @@
 # 下一阶段的最小核验顺序
 
-1. **完成仍缺的原文与附录而非扩例。** Batch 04 Badewitz 正式会议文及 Batch 05/06 已取得的版本受限材料要对照正式附录；*Algorithms to the Rescue* 已核作者接受稿，*Economies of Scope in Data Aggregation* 已核 2023 旧稿及 2025 正式摘要，*Data Product Canvas*、Nienstedt–Trenz、Ammann–Hess 已核可得正式正文。继续获取 Machine Data 2025 正式版与附录、Cong–Mayer 2026 正式版证明，核新 Synergy 与多聚合商结果。每篇先查重版本和原文，再有条件使用 Flash；不上传私有 PDF。
+1. **完成仍缺的原文与附录而非扩例。** Batch 04 Badewitz 正式会议文及 Batch 05/06 已取得的版本受限材料要对照正式附录；*Algorithms to the Rescue* 已核作者接受稿，*Economies of Scope in Data Aggregation* 已核 2023 旧稿及 2025 正式摘要，*Data Product Canvas*、Nienstedt–Trenz、Ammann–Hess 已核可得正式正文。Machine Data 已补核 2025 作者接受稿、Synergy、多聚合商及附录重点，期刊排版页码和图表复现仍待核；Cong–Mayer 2026 正式证明仍待取得。每篇先查重版本和原文，再有条件使用 Flash；不上传私有 PDF。
 2. **补足业务链条。** ProSight 2025–2026 书已核到行业 30 份、规模组 10 份有效财报的展示规则；官方 Cync 案例核到信贷流程使用，但非门槛变化的因果证据。下一步在同一产品版本与交付形式中查具体比较动作和用户结果。NALP 5/7 家门槛来自另一产品，不与 ProSight 数字合成一个游戏。
 3. **选一项条件做最小理论探索。** 可研究“行业已展示但某规模组尚未展示；新增机构提交多份合格财报后规模组首次可见”对指定比较任务的条件影响。先区分**机构数、有效财报数、比率字段齐备数**，再分析既有门槛模型和任务价值理论，不急于 Shapley 计算；不预设最后跨门槛的机构获得全部经济价值。
 4. **再决定是否引入分配。** 若买方行动依据不足，把路线 A 保留为统计产品生产现象；若存在可测任务价值，再研究固定 `R` 的归因依据。路线 B 先核访问条款，避免凭官网“免费”推断收益合同。
