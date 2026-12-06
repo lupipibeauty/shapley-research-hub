@@ -18,6 +18,7 @@
 - [ProSight 单一产品证据链](13_PROSIGHT_SINGLE_PRODUCT_EVIDENCE_CHAIN_CN.md)：同版发布规则、机构报送、销售与真实工作流，并明确尚未核的经济效果。
 - [ProSight 参与权益核验](14_PROSIGHT_PARTICIPATION_REWARD_AUDIT_CN.md)：2026 报送页面明确免费访问、部分订阅者最高 5% 折扣和无处罚的数量目标；旧指南内部日期不一致，现金分账仍未核。
 - [ProSight 买方工作流与授权核验](15_PROSIGHT_BUYER_WORKFLOW_AND_LICENSE_AUDIT_CN.md)：核对授权交付字段、银行实际同行比较动作、供数兼使用个案及版本/渠道边界；经济效果和现金分账未核。
+- [Ritala 等 2024 文本首轮精读](literature/batch_06/RITALA2024_SELLING_MONETIZING_DATA/精读档案.md)：作者上传的正式文章核到四类 B2B 价值主张、案例方法与 §5.3 局限；原 PDF 图表视觉核验仍待补。
 
 ## 证据状态
 
