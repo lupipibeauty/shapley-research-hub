@@ -15,6 +15,7 @@
 - [Batch 03](literature/batch_03/README_CN.md)：COTRA 增量核对；Machine Data 读取本地 2023 工作稿及 2025 正式题录，明确版本差异。
 - [独立发散](05_INITIAL_PHENOMENON_CATALOG_CN.md)：先于 DeepSeek 响应保存 Codex 候选故事；模型输出须另行核验。
 - [现实产品证据](03_REAL_PRODUCT_EVIDENCE_CN.md)：只保存已核的公开产品生产事实。
+- [ProSight 单一产品证据链](13_PROSIGHT_SINGLE_PRODUCT_EVIDENCE_CHAIN_CN.md)：同版发布规则、机构报送、销售与真实工作流，并明确尚未核的经济效果。
 
 ## 证据状态
 
@@ -25,4 +26,3 @@
 ## 当前进度与限制
 
 Checkpoint 0–4 已形成可审查的阶段档案；Batch 03 两篇有版本受限的增量阅读，Batch 04 的三篇分别核了会议正文、官方短文和作者稿；Batch 05 的 Fan、Birkhead、Abrardi、Gu 及健康数据范围经济版本稿，Batch 06 的 Nienstedt–Trenz、Hasan、Ammann–Hess 与 Möller 议程已按各自可得版本回到原文。其余队列仍是摘要、索引或待取全文，不能称全批精读完成，也不能宣布创新覆盖终审。DeepSeek 的六轮实际调用以 `logs/interaction_registry.csv` 为准；原始对话仅本地存档。公开仓库只同步可公开的原创研究报告与整理索引。
-
