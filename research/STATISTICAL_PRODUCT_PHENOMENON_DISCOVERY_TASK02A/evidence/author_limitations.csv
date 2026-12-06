@@ -1,4 +1,5 @@
 paper,version,original_location,claim,classification,verification_status,impact_on_candidate
+CongMayer2023,NBER 2023 draft,printed pp16-17 and 27,Membership incentives and exact union institutional design remain open in this draft,AUTHOR_EXPLICIT_OLDER_DRAFT,NBER_FULL_TEXT_READ_FORMAL_2026_PENDING,PH-003 cannot claim this is a limitation of the 2026 formal article
 Joseph等AAMAS2026,官方3页扩展摘要,第3580页Section2,将次模准确率扩展至超可加及研究策略性报告与公平价格,AUTHOR_EXPLICIT,SOURCE_READ_EXTENDED_ABSTRACT,PH-001/002不可把超可加当未提问题
 Falconer等,2025-08-02作者稿,PDF第16页结论,Shapley在ML语境定义依赖严格条件且计算复杂并建议考虑其他机制,AUTHOR_EXPLICIT,AUTHOR_PREPRINT_FIRST_PASS,PH-004不能把一般抗复制当新问题
 COTRA,2026正式正文,正文脚注7及第六节,非线性及产品特定加工成本可能改变均衡并讨论竞争/动态扩展,AUTHOR_EXPLICIT,INCREMENTAL_FIRST_PASS,PH-003若引成本需正面对照
@@ -10,4 +11,3 @@ Nienstedt与Trenz2025,Electronic Markets正式开放全文,Limitations and furth
 Gu等OEP2022,开放正式发表版,第837页结论,买方估值完全可知和仅两家数据经纪商且缺少实证策略资料,AUTHOR_EXPLICIT,PUBLISHED_MAIN_TEXT_VERIFIED,PH-003合作阻碍已有强理论基线
 Carballa-Smichowski等IEP2025,2023工作稿及2025正式摘要,正式版全文未取得,正式版作者明确局限尚不能核验,ACCESS_LIMITATION,VERSION_LIMITED,PH-001多指标价值不能由旧稿结果直接外推
 Ammann与Hess2025,Electronic Markets正式开放PDF,第19-20页Limitations and outlook,两个B2B案例且模式分类简化并未系统分析中介等其他角色,AUTHOR_EXPLICIT,PUBLISHED_FULL_TEXT_READ,PH-003非现金回报及易货已有真实案例
-
