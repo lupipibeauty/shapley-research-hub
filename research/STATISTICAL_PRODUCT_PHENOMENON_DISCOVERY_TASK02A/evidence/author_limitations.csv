@@ -1,4 +1,5 @@
 paper,version,original_location,claim,classification,verification_status,impact_on_candidate
+CalzolariEtAl2025,Management Science author accepted manuscript,printed p31 and footnote36,Full-information and static assumptions plus scope under product differentiation are future directions,AUTHOR_EXPLICIT,ACCEPTED_MANUSCRIPT_MAIN_READ,PH-001/003 should not treat simple source diversity or producer self-use as new
 CongMayer2023,NBER 2023 draft,printed pp16-17 and 27,Membership incentives and exact union institutional design remain open in this draft,AUTHOR_EXPLICIT_OLDER_DRAFT,NBER_FULL_TEXT_READ_FORMAL_2026_PENDING,PH-003 cannot claim this is a limitation of the 2026 formal article
 Joseph等AAMAS2026,官方3页扩展摘要,第3580页Section2,将次模准确率扩展至超可加及研究策略性报告与公平价格,AUTHOR_EXPLICIT,SOURCE_READ_EXTENDED_ABSTRACT,PH-001/002不可把超可加当未提问题
 Falconer等,2025-08-02作者稿,PDF第16页结论,Shapley在ML语境定义依赖严格条件且计算复杂并建议考虑其他机制,AUTHOR_EXPLICIT,AUTHOR_PREPRINT_FIRST_PASS,PH-004不能把一般抗复制当新问题
