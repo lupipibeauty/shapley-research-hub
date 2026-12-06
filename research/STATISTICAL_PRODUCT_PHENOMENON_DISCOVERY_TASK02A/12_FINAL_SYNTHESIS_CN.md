@@ -12,6 +12,6 @@
 
 ## 尚未完成的范围
 
-Batch 03 的 Machine Data 仅有 2023 工作稿，2025 正式版新增内容待核；COTRA 附录及原实验缺口继承旧档案。Batch 04 核了 Badewitz 会议正文、AAMAS 三页短文及 Falconer 作者稿。Batch 05 已增补 Fan workshop 全文、Birkhead 作者接受稿、Abrardi 正式版正文和 Gu 正式版正文；健康数据 ESDA 仅核 2023 全稿及 2025 正式摘要。[Cong–Mayer](literature/batch_05/CONG_MAYER_DATA_UNIONS_VERSION_AUDIT_CN.md)已核 NBER 2023 正文及正式 2026 可见摘要/段落，正式证明未核。Batch 06 核了 Nienstedt–Trenz、Hasan、Ammann–Hess 正式开放全文和 Möller 等专刊序言。Ammann–Hess 的真实 B2B 案例进一步表明非现金数据交换和提供者兼使用者角色已有强前作；路线 B 仍须检验整份统计产品售出后的现金 `R` 与访问权益关系。其余 Batch 05/06 仍为摘要、索引或待取全文。因此文献覆盖矩阵、作者局限清单及研究问题谱系均是阶段稿，不是最终创新审计。
+Batch 03 的 Machine Data 已由[2025 作者接受稿及附录重点核验](literature/batch_03/MACHINE_DATA_2025_ACCEPTED_MANUSCRIPT_UPDATE_CN.md)补齐 Synergy 和多聚合商机制，但期刊排版页码、全附录逐式与图表复现仍待核；COTRA 附录及原实验缺口继承旧档案。Batch 04 核了 Badewitz 会议正文、AAMAS 三页短文及 Falconer 作者稿。Batch 05 已增补 Fan workshop 全文、Birkhead 作者接受稿、Abrardi 正式版正文和 Gu 正式版正文；健康数据 ESDA 仅核 2023 全稿及 2025 正式摘要。[Cong–Mayer](literature/batch_05/CONG_MAYER_DATA_UNIONS_VERSION_AUDIT_CN.md)已核 NBER 2023 正文及正式 2026 可见摘要/段落，正式证明未核。Batch 06 核了 Nienstedt–Trenz、Hasan、Ammann–Hess 正式开放全文和 Möller 等专刊序言。Ammann–Hess 的真实 B2B 案例进一步表明非现金数据交换和提供者兼使用者角色已有强前作；路线 B 仍须检验整份统计产品售出后的现金 `R` 与访问权益关系。其余 Batch 05/06 仍为摘要、索引或待取全文。因此文献覆盖矩阵、作者局限清单及研究问题谱系均是阶段稿，不是最终创新审计。
 
 当前没有新 Shapley/SQL 实验，也没有改历史代码/Excel。此前原创报告与索引已于 2026-12-06 同步到 GitHub `master`（首次同步提交 `c47714ec3e77de4ac81006705f7f0f92f928f384`）；本页不把提交数当作文献验收数。原始 PDF、Excel、API 配置及六轮 DeepSeek 原始对话没有上传。本轮报告可以作为继续工作的入口，但不可在论文中把 `TASK02A-V2` 标为已全部完成。
