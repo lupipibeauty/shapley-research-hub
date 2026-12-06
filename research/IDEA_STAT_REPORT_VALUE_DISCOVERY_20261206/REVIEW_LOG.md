@@ -16,3 +16,6 @@ SR002的41页SSRN稿已取得，完成核心模型与关键证明阅读（PROOF_
 
 ## 2026-12-06 R04
 重新读取SR002 pp7–10，核验MS出版信息；新增SR002_R04_MODEL_VALIDITY_AND_LITERATURE_LINEAGE_CN.md及V0.5。核对SR013 §1.1/§2/§6，直接引用SR002、评价样本不作最终估计、作者提出偏差/非iid/非Gaussian扩展。尚未完整审计SR013证明；状态PARTIAL_TEXT_CHECKED/UNTESTED。新增SR075–SR082，队列82篇；SR074纠正为IJIO 2025正式刊载，保留编号。引用索引不完整，新增全文待读，未运行实验。按用户最新希望优先SR013、SR015及SR001、SR075形成SR002文献谱系；SR005完整精读仍保留。
+
+## 2026-12-06 R05 / SR013
+核对公开HTML全文§1–6及核心证明路线，完成reviews/SR013_CN.md，PROOF_CHECKED/PARTIAL_COVERAGE（未独立复现全部证明；原文若干下界、条件化及符号待正式版核验）。作者主页与WINE官方日程确认收录，修正会议属性；SR076作者主页显示Quantitative Economics forthcoming。冻结V0.6，队列仍82篇。两个解析对照未运行数值实验，未确认理论缺口。下一篇建议SR075或SR001，随后SR074/SR005；按用户选择顺序。
