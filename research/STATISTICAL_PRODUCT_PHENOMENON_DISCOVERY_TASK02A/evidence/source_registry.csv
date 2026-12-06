@@ -1,4 +1,6 @@
 source_id,title,url,version_read,role,access_status
+SRC-PROSIGHT26-SUB,Statement Studies 2026 submission campaign,https://www.prosightfa.org/decision-support-solutions/statement-studies/statement-studies-submissions/,Current 2026 official webpage,Participant reward and voluntary target,OFFICIAL_PRIMARY_PAGE
+SRC-PROSIGHT-GUIDE,Statement Studies Participant Guide,https://www.prosightfa.org/wp-content/uploads/2025/10/ProSight-Annual-Statement-Studies-Submission-Campaign.pdf,Official guide linked from current page but internal dates inconsistent,Submission quality and user roles,OFFICIAL_GUIDE_YEAR_AMBIGUOUS
 SRC-MD25,Machine Data Market and Analytics,https://cris.unibo.it/retrieve/63348567-4462-4b49-aa67-0bd801297fc0/Cooperative_analytics__Giacomo_%20%285%29.pdf,2025 peer-reviewed accepted manuscript with online appendix,Strong competition for PH-001 and PH-003,ACCEPTED_MANUSCRIPT_TARGETED_READ
 SRC-GU22,Data brokers co-opetition,https://centaur.reading.ac.uk/108166/8/gpab042.pdf,Published 2022 PDF,Primary competing theory,PUBLISHED_MAIN_TEXT_VERIFIED
 SRC-CAR25,Economies of scope in data aggregation,https://publications.jrc.ec.europa.eu/repository/handle/JRC143458,Published 2025 metadata and abstract,Version authority,ABSTRACT_ONLY
