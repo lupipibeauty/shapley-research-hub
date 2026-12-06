@@ -36,3 +36,5 @@ ProSight *Annual Statement Studies: Financial Ratio Benchmarks, 2025–2026* 在
 路线 A 现在拥有一个不靠跨产品拼接的现实起点：同一产品可有多个统计展示层，买方确实把相应基准嵌入专业流程。最值得问的是**统计功能对特定买方任务的匹配关系**，而非单独的门槛数。下一步只需选一个公开说明的用户工作流和一个产品版本，检验哪些报表功能会进入该流程；无需构造假贷款结果，也无需先计算 Shapley。
 
 状态：`OFFICIAL_PRODUCT_RULES_VERIFIED / OFFICIAL_USE_CASE_REPORTED / CAUSAL_BUYER_OUTCOME_UNVERIFIED / CASH_ALLOCATION_UNVERIFIED`。官方 PDF 的门槛文字已核；本轮未对全部图表作视觉验收。
+
+后续已单列[报送参与及回报规则核验](14_PROSIGHT_PARTICIPATION_REWARD_AUDIT_CN.md)：2026 活动页面明确参与者访问权、部分订阅者最高 5% 折扣及无处罚的报送数量目标。该活动与本页 2025–2026 基准书不能静默合并为同一冻结联盟游戏。
