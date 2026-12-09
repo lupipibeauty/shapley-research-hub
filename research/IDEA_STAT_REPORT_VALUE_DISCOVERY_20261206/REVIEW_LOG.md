@@ -40,3 +40,6 @@ SR002的41页SSRN稿已取得，完成核心模型与关键证明阅读（PROOF_
 
 ## 2026-12-07 SIMT AAMAS 2025专项比较
 正式9页正文，结构代理估值与采购机制高度相关；跨子图连接事前已知，特征标签与内部连接私有。与已形成统计报表的主动披露、任务价值和价格不同。见reviews/SIMT_2025_PREPURCHASE_STRUCTURE_CN.md；补充材料未取得、未复现或独立验证完整证明；V0.6及R11不变。
+
+## 2026-12-10 / LLM交易仿真方法专项
+核验Fairshare NeurIPS2025、ADS实验角色、Sashihara直接数据市场LLM-MAS、Liang/Xu PBE基准及近期信息设计/议价研究；见reviews/LLM_TRADE_SIMULATION_METHODS_20261210_CN.md。区分真实LLM任务实验与自主交易代理。保留汇总统计主线，先深挖结构性经济现象；未执行LLM实验、未确认理论缺口，未修改基础模型与文献队列。
