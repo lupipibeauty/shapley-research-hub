@@ -43,3 +43,6 @@ SR002的41页SSRN稿已取得，完成核心模型与关键证明阅读（PROOF_
 
 ## 2026-12-10 / LLM交易仿真方法专项
 核验Fairshare NeurIPS2025、ADS实验角色、Sashihara直接数据市场LLM-MAS、Liang/Xu PBE基准及近期信息设计/议价研究；见reviews/LLM_TRADE_SIMULATION_METHODS_20261210_CN.md。区分真实LLM任务实验与自主交易代理。保留汇总统计主线，先深挖结构性经济现象；未执行LLM实验、未确认理论缺口，未修改基础模型与文献队列。
+
+## 2026-12-10 / G0–G3 理论优先的LLM交易实验设计
+用户要求归档并澄清直接LLM交易与理论基准实验的区别。保留G0数学基准、G1替换买方、G2替换卖方、G3双方LLM；明确共同信息权限、固定对手规则与重新优化的区别、条件期望决策损失、配对对照及人类替身与AI代理的外部有效性边界。见reviews/LLM_THEORY_FIRST_G0_G3_DESIGN_20261210_CN.md。仅候选实验方案，未运行LLM，未改V0.6/C4主线及文献队列。
