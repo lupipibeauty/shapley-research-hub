@@ -1,26 +1,43 @@
-# Shapley 数据库收益分配研究档案
+# 多源统计数据产品与数据库研究档案
 
-这是一个**本地研究管理与证据索引仓库**。它记录研究 Idea、实验历史、已确认判断、证据入口与后续决策；它不是原始实验代码、数据、模型或第三方源码的镜像。
+本仓库是研究过程、文献证据、模型版本和实验结果的档案库。当前研究重点已从固定收益分配扩展到**多源汇总统计产品的交易前价值评价、信息披露与买卖双方决策**。历史 Shapley 收益分配研究继续保留，作为独立的既有研究线，不再自动约束新方向。
 
 ## 新窗口入口
 
-1. 阅读 [RESEARCH_STATUS.md](RESEARCH_STATUS.md) 了解项目全貌和当前边界。
-2. 阅读 [research/IDEAS.md](research/IDEAS.md) 与 [research/DECISIONS.md](research/DECISIONS.md) 了解候选方向和已作判断。
-3. 查 [research/EXPERIMENT_INDEX_CURRENT.csv](research/EXPERIMENT_INDEX_CURRENT.csv)；历史快照为 [research/experiment_index_round1.csv](research/experiment_index_round1.csv)，不得就地修改。
-4. 遇到结论争议，优先查 [evidence/round2](evidence/round2) 的只读核验，再回到原工作区所列代码、配置、CSV、JSON 或日志。
+1. 阅读 [研究状态总览](RESEARCH_STATUS.md)，了解当前主线与历史研究边界。
+2. 阅读 [研究方向总图](RESEARCH_MAP.md)，了解各方向的目录和状态。
+3. 当前统计报表交易前价值评价主线：  
+   [统一基础模型与研究说明](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/README_CN.md)  
+   [四层研究执行方案 R15](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/reviews/R15_FOUR_LAYER_EXECUTION_PLAN_CN.md)  
+   [模型版本 V0.6](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/BASE_MODEL_V0.6_CN.md)
+4. 精读论文时使用 [文献精读模板](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/reviews/LITERATURE_REVIEW_TEMPLATE_CN.md)，并查看对应的原文精读、假设审计和场景对照。
+5. 研究实验与历史证据仍按原有索引管理。不要把候选现象、解析小例子或摘要核验写成已确认创新。
 
-## 已归档与未归档内容
+## 当前研究主线
 
-- 已归档：两轮审计报告、62 项历史索引、当前派生索引、Idea 台账、研究判断、核验事实、工作流模板与迁移说明。
-- 未归档：实验代码、SQL、Notebook、原始 JSONL 数据、DuckDB 数据库、模型权重、虚拟环境、缓存、外部作者源码及其 Git 历史。
-- 本仓库中的 `<SOURCE_WORKSPACE>`、`<SOURCE_PARENT>` 与 `<USER_HOME>` 是对原审计文本中本机绝对路径的令牌化；原始文件仍保留在旧工作区，未被修改。
+当前主线研究平台如何将多机构经营数据加工为行业基准统计报表，并在交易前通过目录、质量信息、样本、真实数值预览或任务评价向企业买方披露产品信息。重点分析统计报表内部结构、买方已有信息和任务需求如何改变披露效果、剩余购买价值及卖方策略。
 
-## 可恢复性与边界
+当前采用四层研究路线：
+1. 信息披露实际改变了买方掌握什么；
+2. 统计报表内部结构如何改变披露效果；
+3. 买方已有信息和任务如何改变披露价值；
+4. 卖方如何选择披露方式、报价和交易时序。
 
-每项历史实验应通过索引中的代码／配置、数据定义、结果／日志路径回到原工作区核验。项目主体没有可恢复的旧 Git 提交历史；BRBD 内的 Luo 嵌套 Git 检出仅是外部来源，不是本项目历史。
+机制设计和 LLM 交易仿真均放在理论现象与交易模型之后。当前没有确认最终创新点。
 
-本地 Git 基线仅表示 2026 年 11 月的档案迁移状态，不追溯或伪造过去实验的提交历史。未经单独批准，不创建 GitHub 远程、Issue、分支或迁移原始实验材料。
+## 历史研究线
 
-## 文献知识库（2026-12-02）
+此前的固定收益分配研究保留在 IDEA01_report_value、IDEA02_exact_shapley_methods、IDEA03_shared_lineage_cost、IDEA04_gnn_amortized_estimation、IDEA05_player_granularity 及相关研究档案中。历史代码、SQL、实验数据和日志按原索引定位，不因新主线而删除或覆盖。
 
-从 [文献总入口](research/LITERATURE_HUB_20261202/README.md)可查 Zotero 导出书目、精读主档案、原文局限证据和候选研究定位。书目收录、首轮精读与定理级核验分别标记；候选问题不等于已成立创新。此仓库只保存去标识化的小型文本与元数据，不含原始 PDF 和附件。
+## 归档纪律
+
+- 每篇论文保留原文版本、来源链接、页码、定义、定理和证明核验状态。
+- 分开记录作者声称的创新、原文实际贡献、作者明确局限和我们自己的批判。
+- 必须逐项比较原文假设与统计报表场景，不能凭摘要或场景名称判断已覆盖或有创新。
+- 每轮精读或实验完成后，同步更新对应报告、文献队列、模型变更记录和研究日志。
+- 模型版本只新增，不覆盖旧版本；未完成、环境阻塞和已完成工作分别标记。
+- 原始 PDF、第三方源码、原始大型数据和本地运行环境不因报告同步而自动上传。文献报告保留可访问的原文入口。
+
+## 研究状态
+
+当前统计报表方向仍处于文献精读、场景建模和现象识别阶段。下一步优先执行 R15 的 P0 与 P1：冻结一份行业基准报表和一个买方任务，并精读 SR001《Data Evaluation: Mechanisms and Implications》。
