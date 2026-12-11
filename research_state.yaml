@@ -10,7 +10,7 @@ current_primary_track: IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206
 current_primary_status: PHENOMENON_DISCOVERY_LITERATURE_FIRST_NO_CONFIRMED_NOVELTY
 current_next_gate:
   - freeze_one_industry_benchmark_report_and_one_buyer_task
-  - deep_read_SR001_Data_Evaluation_Mechanisms_and_Implications
+  - verify_SR001_remaining_appendix_proof_details_as_needed
   - compare_original_assumptions_and_proofs_before_model_extension
 legacy_tracks:
   IDEA01: candidate_ledger
@@ -20,12 +20,13 @@ legacy_tracks:
   IDEA05: candidate_ledger
 current_track:
   directory: research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206
-  base_model: BASE_MODEL_V0.6_CN.md
+  base_model: BASE_MODEL_V0.7_CN.md
   latest_roadmap: reviews/R15_FOUR_LAYER_EXECUTION_PLAN_CN.md
   literature_template: reviews/LITERATURE_REVIEW_TEMPLATE_CN.md
-  latest_paper_review: reviews/SR005_R13_FULL_REVIEW_AND_OUTPUT_VALUE_CN.md
-  latest_review_card: reviews/SR005_R13_REVIEW_CARD_CN.md
-  next_paper: SR001
+  latest_paper_review: reviews/SR001_CN.md
+  latest_review_card: reviews/SR001_CN.md
+  next_paper: SR003
+  next_paper_note: R15_queue_after_P0_and_SR001_proof_followup
   market_baseline: M1_one_seller_one_buyer
   llm_simulation: deferred_until_theory_and_rational_baseline
   mechanism_design: deferred_until_structural_economic_phenomenon_is_established
