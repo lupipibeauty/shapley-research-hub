@@ -9,8 +9,8 @@
 3. 当前统计报表交易前价值评价主线：  
    [统一基础模型与研究说明](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/README_CN.md)  
    [四层研究执行方案 R15](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/reviews/R15_FOUR_LAYER_EXECUTION_PLAN_CN.md)  
-   [模型版本 V0.6](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/BASE_MODEL_V0.6_CN.md)
-4. 精读论文时使用 [文献精读模板](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/reviews/LITERATURE_REVIEW_TEMPLATE_CN.md)，并查看对应的原文精读、假设审计和场景对照。
+   [模型版本 V0.7](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/BASE_MODEL_V0.7_CN.md)
+4. 精读论文时使用 [文献精读模板](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/reviews/LITERATURE_REVIEW_TEMPLATE_CN.md)，并查看对应的原文精读、假设审计和场景对照。每篇论文仅保留一份现行报告，见[当前精读入口](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/README.md)。
 5. 研究实验与历史证据仍按原有索引管理。不要把候选现象、解析小例子或摘要核验写成已确认创新。
 
 ## 当前研究主线
