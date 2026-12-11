@@ -1,11 +1,34 @@
-schema_version: 1
+schema_version: 2
 archive_role: research-index-and-evidence
-baseline_status: local_git_baseline_created_2026_11
+baseline_status: github_archive_with_ongoing_research_sync
 source_workspace: <SOURCE_WORKSPACE>
 history:
   root_git_repository: false
   external_nested_repositories: recorded_as_provenance_only
   old_project_commits_recoverable: false
+current_primary_track: IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206
+current_primary_status: PHENOMENON_DISCOVERY_LITERATURE_FIRST_NO_CONFIRMED_NOVELTY
+current_next_gate:
+  - freeze_one_industry_benchmark_report_and_one_buyer_task
+  - deep_read_SR001_Data_Evaluation_Mechanisms_and_Implications
+  - compare_original_assumptions_and_proofs_before_model_extension
+legacy_tracks:
+  IDEA01: candidate_ledger
+  IDEA02: evidence_backed_method_coverage
+  IDEA03: historical_shared_lineage_cost_research
+  IDEA04: course_experiment_with_known_graph_limitations
+  IDEA05: candidate_ledger
+current_track:
+  directory: research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206
+  base_model: BASE_MODEL_V0.6_CN.md
+  latest_roadmap: reviews/R15_FOUR_LAYER_EXECUTION_PLAN_CN.md
+  literature_template: reviews/LITERATURE_REVIEW_TEMPLATE_CN.md
+  latest_paper_review: reviews/SR005_R13_FULL_REVIEW_AND_OUTPUT_VALUE_CN.md
+  latest_review_card: reviews/SR005_R13_REVIEW_CARD_CN.md
+  next_paper: SR001
+  market_baseline: M1_one_seller_one_buyer
+  llm_simulation: deferred_until_theory_and_rational_baseline
+  mechanism_design: deferred_until_structural_economic_phenomenon_is_established
 experiment_index:
   immutable_snapshot: research/experiment_index_round1.csv
   current_view: research/EXPERIMENT_INDEX_CURRENT.csv
@@ -19,10 +42,3 @@ confirmed_archive_facts:
   LexaShap_91: 90_integer_digit_limit_and_1_empty_divisor_not_fully_fixed
   GNN_mapping: embedded_in_frozen_jsonl
   GNN_edges: forward_only_no_reverse_edges_found
-ideas:
-  IDEA01: candidate_ledger
-  IDEA02: evidence_backed_method_coverage
-  IDEA03: six_subdirections_updated_20261119_literature_and_representation_audit
-  IDEA04: course_experiment_with_known_graph_limitations
-  IDEA05: candidate_ledger
-next_gate: IDEA03_select_2C_2F_shared_computation_or_2B_2D_representation_gate_after_20261119_review
