@@ -19,13 +19,14 @@
 
 当前主线目录：research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/
 
-- 统一基础模型：[BASE_MODEL_V0.6_CN.md](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/BASE_MODEL_V0.6_CN.md)
+- 统一基础模型：[BASE_MODEL_V0.7_CN.md](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/BASE_MODEL_V0.7_CN.md)
 - 研究转向和场景说明：[README_CN.md](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/README_CN.md)
 - 四层执行计划：[R15_FOUR_LAYER_EXECUTION_PLAN_CN.md](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/reviews/R15_FOUR_LAYER_EXECUTION_PLAN_CN.md)
 - 文献精读模板：[LITERATURE_REVIEW_TEMPLATE_CN.md](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/reviews/LITERATURE_REVIEW_TEMPLATE_CN.md)
-- SR005 全文经济证明复核：[SR005_R13_FULL_REVIEW_AND_OUTPUT_VALUE_CN.md](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/reviews/SR005_R13_FULL_REVIEW_AND_OUTPUT_VALUE_CN.md)
+- SR001 正文精读与适用性审计：[SR001_CN.md](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/reviews/SR001_CN.md)
+- SR005 全文经济证明复核：[SR005_CN.md](research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/reviews/SR005_CN.md)
 
-下一步只执行 R15 的 P0 与 P1：冻结一份行业基准报表和一个买方任务；精读 SR001《Data Evaluation: Mechanisms and Implications》（Management Science 2026）。完成后再进入披露载荷和统计关系实验。当前不运行 LLM 自主交易仿真，不设计最终机制。
+下一步执行 R15 的 P0：冻结一份可复用行业基准报表和一个买方任务，明确SQL、统计口径和决策损失依据。SR001正文精读已完成并整合；附录完整证明待复核。沿用V0.7和R07–R14结果，完成P0后再进入披露载荷和统计关系分析。当前不运行LLM自主交易仿真，不设计最终机制。
 
 ## 历史研究档案事实
 
