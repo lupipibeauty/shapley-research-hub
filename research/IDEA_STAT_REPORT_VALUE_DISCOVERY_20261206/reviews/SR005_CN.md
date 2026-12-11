@@ -61,7 +61,7 @@ s+时总体任务v+=.2、差异任务v-=.8；s-相反；每个地区单独质量
 - 出版信息：Proceedings of the ACM on Management of Data, 3(6), SIGMOD 2025, Article 356, December 2025.
 - DOI：10.1145/3769821
 - 本轮精读版本：用户提供的 32 页 arXiv v1（2511.07975v1）；正文 §1–8，经济证明重点核对 §4.2、Appendix D.1–D.5、E、H。
-- 完整报告：[SR005_R13_FULL_REVIEW_AND_OUTPUT_VALUE_CN.md](SR005_R13_FULL_REVIEW_AND_OUTPUT_VALUE_CN.md)
+- 完整报告：[SR005_R13_FULL_REVIEW_AND_OUTPUT_VALUE_CN.md](https://github.com/lupipibeauty/shapley-research-hub/blob/4e81a00e512aa63742481dfceeca2f8b5665c160/research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/reviews/SR005_R13_FULL_REVIEW_AND_OUTPUT_VALUE_CN.md)
 - 状态：经济模型与相关证明已核对；密码学协议未独立证明，代码和论文实验未复现。
 
 #### 1. 研究对象与研究问题
@@ -194,5 +194,5 @@ R=Q(D_s)是付费报表，不必交付底层D_s；T映射D_b及明确任务T_b�
 SR005 PROOF_CHECKED（仅§4.2与D.1–D.5经济证明范围），PARTIAL_COVERAGE。可信计算为技术基线；固定信号/固定价的剩余价值交易子问题可归约；完整产品价值不能直接替代剩余价值做跨机制收益比较；评价函数内生设计、跨报告作用及竞争仍待其他论文审计。无已确认创新、未做新实证/实验。V0.2只修订价值及退出收益、可观测性、价格承诺及证据等级。下一篇优先SR003全文；若受阻选择有公开全文的SR004或SR014，继续比较评价与使用、已有信息及先验。不重复本轮原文经济模型，除非新问题/版本。
 
 #### 2026-12-10 R13补充
-已回读用户上传32页2511.07975v1.pdf，复核正文及经济证明，见[SR005_R13_FULL_REVIEW_AND_OUTPUT_VALUE_CN.md](SR005_R13_FULL_REVIEW_AND_OUTPUT_VALUE_CN.md)。本PDF正确编号Lemma1/Theorem2/Lemma3/Theorem4/Theorem5/Theorem6及技术Theorem7；上方历史记录采用的编号与本PDF不同，引用以R13定位为准。新增期望收入与单笔收入反例、固定价格全分布核验、相同效用分布而不同任务使用价值的解析匹配对照。未复现安全协议或原文实验。
+已回读用户上传32页2511.07975v1.pdf，复核正文及经济证明，见[SR005_R13_FULL_REVIEW_AND_OUTPUT_VALUE_CN.md](https://github.com/lupipibeauty/shapley-research-hub/blob/4e81a00e512aa63742481dfceeca2f8b5665c160/research/IDEA_STAT_REPORT_VALUE_DISCOVERY_20261206/reviews/SR005_R13_FULL_REVIEW_AND_OUTPUT_VALUE_CN.md)。本PDF正确编号Lemma1/Theorem2/Lemma3/Theorem4/Theorem5/Theorem6及技术Theorem7；上方历史记录采用的编号与本PDF不同，引用以R13定位为准。新增期望收入与单笔收入反例、固定价格全分布核验、相同效用分布而不同任务使用价值的解析匹配对照。未复现安全协议或原文实验。
 
