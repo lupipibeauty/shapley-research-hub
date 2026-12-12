@@ -554,3 +554,20 @@ W(t,x)=120[1/2−1/(2+t+x)]，x为另一家是否贡献。L时W=20/30，参与�
 - L9 E1/E5备选: Abrardi, Cambini, Pino, Data brokers competition, synergic datasets, and endogenous information value, IJIO 103 (2025), https://doi.org/10.1016/j.ijindorg.2025.103146 。跨数据源协同与价格、数据量联合决策，非当前共同生产核心，保留多卖方/统计价值扩展。
 - R38优先文献三篇仍需完整学习：Carballa-Smichowski et al. (2025), Data Sharing or Analytics Sharing? https://www.tse-fr.eu/publications/working-paper/data-sharing-analytics-sharing ; Bimpikis et al. (2024 MS), Information Disclosure in Service Platforms: Optimizing for Supply https://web.stanford.edu/~kostasb/research/info_disclosure/ ; Anugonda (2026 Games), https://doi.org/10.3390/g17060070 。分别学习开放访问/接入与支付、评价与供给激励、参与均衡。暂不因已有广义协调或披露现象而排除特殊角色组合。
 下一步优先L1、L2、R38 Carballa、R38 Bimpikis，再L3/L4、L5/L6；每篇统一精读文件，回到原文定义、收益、信息时序、定理与证明，明确可借鉴的假设及改进动作，再在同一个R38模型上测试，不把模型差异简单宣布创新。不增加新实验，不改V0.7，不完成创新审查。
+
+
+## 22. R40 / 精读 Alaei et al., Incentivizing Data Collaboration（第一轮：Introduction、Section 2、2.1）
+目标版本：SSRN 5297868，52页，2026-02-23修订；SSRN元数据确认修订日期。作者主页/简历显示该文接受EC 2026、2026-07在Operations Research大修。当前可直接逐行核对的是OpenReview NeurIPS 2025 Workshop短版（7页），其正文保留Introduction、Section 2、2.1、Section 3主定理、Section 4、Conclusion，但不含完整52页长文的附录证明。没有将短版冒充长版。精确PDF链接：https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5297868；可核对短版：https://openreview.net/pdf?id=EL4wXQVBHe 。
+### 22.1 Introduction / 研究问题与贡献
+多主体i各有数据集和自身估计任务；潜在参数之间相关，因此i数据不仅帮助i自身，也帮助其他主体估计。平台收集数据、协调估计，并通过提供各主体的估计结果收费。质量q_i是主体私有信息，可能策略性误报。两项目标：truthful reporting/估计准确性与平台收入。一般模型允许任务i准确度依赖真实质量q和报告质量qhat；再以高斯信号均值估计得到显式形式；最后加入质量改善努力，分析搭便车及超模努力博弈。
+### 22.2 Section 2 / Environment
+n agents。q_i真实质量，qhat_i报告质量；q_i独立来自公开已知连续分布F_i，支持集有界；主体知道自身q_i，平台掌握先验及过去交互信息。数据共享后平台用全部数据执行各任务。机制为{x_i(qhat),p_i(qhat)}：x_i是向主体i提供其任务估计结果的概率，p_i是其支付。关键澄清：x_i不是决定主体i的数据是否被纳入估计，而是决定主体i是否获得自己的估计结果。基准模型中数据共享给定，机制重点在结果分配与收费，不是先做二元贡献/不贡献选择。
+Accuracy A_i(q,qhat)是负的期望平方误差，实际数据生成过程按真实q评价，平台构造估计器时按报告qhat处理。v_i=1+A_i/σ_i²，是标准化估计改善，不是货币价格；在诚实报告下可写作1−MSE_i/σ_i²。没有有效信息时MSE为先验方差σ_i²，价值为0；误差降至0时价值为1。
+Assumption 1：(i)真实报告下A_i(q,q)随自身q_i非减；(ii)估计准确度在qhat=q时最大；(iii)C²光滑性。前两项有统计解释但限制估计规则需正确利用真实信号质量；C²是技术条件。后续不能把单标量q直接当成多源统计产品覆盖率或代表性。
+### 22.3 Section 2.1 / Gaussian signals
+θ=(θ_1,...,θ_n)~N(0,Σ)，主体i任务为估计θ_i。每家企业观察s_i=θ_i+z_i，z_i~N(0,η_i²)，跨主体观测噪声独立。q_i=σ_i²/η_i²，其中σ_i²=Var(θ_i)，是信噪比，不等于样本行数。Σ的非对角元素表示不同任务参数相关；数据质量q_i可相互独立，但任务参数θ_i相关。其他主体数据能否帮助i由相关结构决定。平台使用qhat构造后验π_i(s,qhat)及后验均值估计器，实际MSE在真实后验π_i(s,q)下计算。基于高斯共轭，估计器可进一步写成(Σ^{-1}+D(qhat)^{-1})^{-1}D(qhat)^{-1}s，其中D(q)=diag(η_i²)=diag(σ_i²/q_i)，仅为帮助理解的矩阵表达；真实后验协方差为(Σ^{-1}+D(q)^{-1})^{-1}。诚实报告时MSE为该矩阵第i个对角元，v_i=1−[(Σ^{-1}+D(q)^{-1})^{-1}]_{ii}/σ_i²。
+### 22.4 与我们的场景的准确关系
+借鉴点：同一主体既提供数据，又是自己估计结果的使用者；每个来源同时具有自身价值和对其他任务的外部价值；估计价值从统计MSE推导，再进入平台收费/分配机制；质量私人信息进入机制设计。
+重要差异：本文的“相关”是潜在任务参数θ之间的相关性，不是统计记录重叠、表连接、全国—省—市层次嵌套或来源交叉；每个主体只有一个参数/信号，质量q_i为单维信噪比。主体i的数据在基准模型中进入共同估计，而x_i控制i能否获得自己的估计结果，非数据贡献选择。本文的v_i是标准化统计估计价值，并非下游经营利润或现金价格。故原先平方误差价值基准与本文相近，经营利润函数可作为额外解释，不必替换主模型。
+### 22.5 后续阅读重点
+下一轮逐项讲Section 3.1虚拟价值与regularity、3.2 Algorithm 1及Theorem 1，特别解释为什么阈值取决于q_-i、为什么支付等于临界类型价值、truthful IC/IR怎样推导。之后读3.3 Gaussian下相关性如何影响价格；再读Section 4 effort game。需获取52页SSRN修订版核对长文与附录，不能用短版推断未展示的证明细节。
