@@ -124,3 +124,15 @@ A15：在特定一次性决策/经营诊断任务中，交易前用于评价的�
 ## 8. 后续归档纪律
 
 每次阅读保留文献原文链接、版本、页码/命题、实际假设、作者明确局限与自身推论的区别；每次实例实验保存数据来源、构造依据、基线、运行结果、失败原因、可复现脚本；按阶段输出中文报告、证据矩阵及原始结果。新路线允许改变研究问题，不要求回归固定收益分配。当前状态仍为探索，尚无确认创新定理、真实交易实证或新算法。
+
+
+## 2026-12-13 候选扩展：数据贡献价值与报告购买价值错位
+
+本轮精读 Alaei et al. (2026), *Incentivizing Data Collaboration: A Mechanism Design Approach*，并建立三家企业的数据采购模型。该工作作为上游采购激励候选扩展单独归档，不覆盖当前交易前价值评价主线，也不修改 BASE_MODEL_V0.7。
+
+- [候选扩展目录](candidate_extensions/20261213_provider_purchase_value_mismatch/README_CN.md)
+- [Alaei et al. 文献精读](candidate_extensions/20261213_provider_purchase_value_mismatch/PAPER_REVIEW_ALAEI_2026_CN.md)
+- [三家企业采购激励模型 V0.1](candidate_extensions/20261213_provider_purchase_value_mismatch/MODEL_3_AGENT_PROCUREMENT_V0.1_CN.md)
+- [研究综合、方法迁移与缺口审计](candidate_extensions/20261213_provider_purchase_value_mismatch/RESEARCH_SYNTHESIS_AND_GAPS_20261213_CN.md)
+
+当前状态：EXPLORATORY_CANDIDATE / NO_CONFIRMED_NOVELTY。模型采用完全信息基准，数值算例仅用于解释结构，不是现实证据。当前主线仍按 V0.7 与 R15 执行。
