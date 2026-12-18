@@ -57,3 +57,9 @@
 [四格研究入口](experiments/R48_USE_AND_PRICING/README.md)　[一般条件](experiments/R48_USE_AND_PRICING/THEORY_CN.md)　[评价与给价](experiments/R48_USE_AND_PRICING/POLICY_CN.md)　[文献归约](experiments/R48_USE_AND_PRICING/PRIOR_ART_CN.md)
 
 锁价时可能少交一张以恢复扣重，按提交改价时可能少交专属凭证以保留低价机会。原样本接近损失峰值，按运费总体积分后的方向取决于净报酬。已区分实际交付和购买前通知。现金可以恢复供给，平台是否愿意付出信息租金仍须比较。V0.8 与历史结果保留。
+
+## 2026-12-18 R49 初步探索：关联生产与私人重叠
+
+[入口与历史回溯](experiments/R49_JOIN_PRIVATE_OVERLAP/README.md)　[数值和连续政策条件](experiments/R49_JOIN_PRIVATE_OVERLAP/THEORY_CN.md)　[首轮系统文献对标](experiments/R49_JOIN_PRIVATE_OVERLAP/PRIOR_ART_CN.md)
+
+沿用 R42 不同供给组合的归档报表，用双重身份 C 对照记录重叠。固定低价排除购买门槛后，外部价值与自身贡献激励可以反向；原成本下最优名单不变，在明确成本区间内最优混合奖励的采购集合才反转。下一步先做未知重叠下的统一合同、菜单和完全信息对照，再考虑可验证的贡献前覆盖评价。未重跑 SQL，未确认创新，保留 V0.8。
