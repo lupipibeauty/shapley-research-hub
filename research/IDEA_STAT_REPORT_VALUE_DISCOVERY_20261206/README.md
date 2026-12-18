@@ -45,3 +45,9 @@
 ## 2026-12-18 R46 第一轮理论探索
 
 以 [V0.8 草案](BASE_MODEL_V0.8_DRAFT_CN.md) 为本轮基线。[R46 阅读入口](experiments/R46_C1_THEORY/README.md) 汇集模型审查、A/B/C、证明、竞争矩阵、可运行实验和否定记录。优先检验企业能否在购买前判断价值、在购买后准确扣回自有记录，以及统一说明如何影响参加。创新待核，早期版本保留。
+
+## 2026-12-18 R47 企业自主选择运单
+
+[研究入口](experiments/R47_STRATEGIC_SUBMISSION/README.md)　[均衡及跨区任务](experiments/R47_STRATEGIC_SUBMISSION/THEORY_CN.md)　[评价与联合给价](experiments/R47_STRATEGIC_SUBMISSION/EVALUATION_CN.md)　[竞争审查](experiments/R47_STRATEGIC_SUBMISSION/PRIOR_ART_CN.md)
+
+复用 R42 查询、R44 数据与 R45 提交子集。原 L、H 配对中，补键后企业可能少交，全国预算价值仍提高。有跨区预测外包选择时，另一买方的价值可下降。锁价可消除该改价动机。下一步只核普通汇总与有限承诺的关系。保留 V0.8 及原有各轮。

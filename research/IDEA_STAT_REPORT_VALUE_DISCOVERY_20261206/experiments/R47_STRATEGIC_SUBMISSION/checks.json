@@ -1,0 +1,30 @@
+{
+  "physical_subsets": 32,
+  "subset_type_state": 560,
+  "deviations": 448,
+  "early_deviations": 8216,
+  "three_deviations": 832,
+  "joint_tasks": 300,
+  "sensitivity": {
+    "H": {
+      "grid": 4158,
+      "fewer": 0,
+      "less_value": 0,
+      "less_sales": 3250
+    },
+    "H4": {
+      "grid": 4158,
+      "fewer": 1385,
+      "less_value": 1077,
+      "less_sales": 3250
+    },
+    "H5": {
+      "grid": 4158,
+      "fewer": 521,
+      "less_value": 0,
+      "less_sales": 3250
+    }
+  },
+  "joint_opt": 21,
+  "joint_deviations": 1120
+}
