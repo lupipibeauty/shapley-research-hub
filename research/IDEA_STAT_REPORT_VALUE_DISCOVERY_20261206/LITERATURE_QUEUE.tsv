@@ -113,3 +113,4 @@ SR111	2026	RAND Journal of Economics 57(1),78–102	J	P0	Purchase History and Pr
 SR112	2014	REStud 81,1438–1483	J	P1	Information Acquisition and Welfare	https://doi.org/10.1093/restud/rdu015	信息挤出	R47 命题1–2及式3。自己获取精度与提交给共同报告的收益不同。	PARTIAL_TEXT_CHECKED	PARTIAL_COVERAGE
 SR113	2022	RAND Journal of Economics	J	P0	The Economics of Social Data	https://doi.org/10.1111/1756-2171.12407	信息外部性	R47 2020 Cowles稿命题1–2。区分定价和共用统计的信息来源。	PARTIAL_TEXT_CHECKED	PARTIAL_COVERAGE
 SR114	2026	RAND Journal of Economics 57(3),705–723	J	P0	Price Discrimination With Manipulable Observables	https://doi.org/10.1111/1756-2171.70058	操纵定价依据	R47 全文入口转摘要，SSRN稿受阻。先核操纵成本与第三方收益，未判定覆盖。	ABSTRACT_ONLY	OPEN
+SR115	2017	American Economic Review 107(7),2072–2080	J	P0	Buyer-Optimal Learning and Monopoly Pricing	https://doi.org/10.1257/aer.20160145	购买前私有评价	R48 LSE作者稿§3式6和定理1。二点扣重资格下直接归约最优私有学习，把可保留收益代回提交约束。	PARTIAL_TEXT_CHECKED	REDUCTION_COVERED

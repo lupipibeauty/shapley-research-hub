@@ -51,3 +51,9 @@
 [研究入口](experiments/R47_STRATEGIC_SUBMISSION/README.md)　[均衡及跨区任务](experiments/R47_STRATEGIC_SUBMISSION/THEORY_CN.md)　[评价与联合给价](experiments/R47_STRATEGIC_SUBMISSION/EVALUATION_CN.md)　[竞争审查](experiments/R47_STRATEGIC_SUBMISSION/PRIOR_ART_CN.md)
 
 复用 R42 查询、R44 数据与 R45 提交子集。原 L、H 配对中，补键后企业可能少交，全国预算价值仍提高。有跨区预测外包选择时，另一买方的价值可下降。锁价可消除该改价动机。下一步只核普通汇总与有限承诺的关系。保留 V0.8 及原有各轮。
+
+## 2026-12-18 R48　少交哪几张运单
+
+[四格研究入口](experiments/R48_USE_AND_PRICING/README.md)　[一般条件](experiments/R48_USE_AND_PRICING/THEORY_CN.md)　[评价与给价](experiments/R48_USE_AND_PRICING/POLICY_CN.md)　[文献归约](experiments/R48_USE_AND_PRICING/PRIOR_ART_CN.md)
+
+锁价时可能少交一张以恢复扣重，按提交改价时可能少交专属凭证以保留低价机会。原样本接近损失峰值，按运费总体积分后的方向取决于净报酬。已区分实际交付和购买前通知。现金可以恢复供给，平台是否愿意付出信息租金仍须比较。V0.8 与历史结果保留。
