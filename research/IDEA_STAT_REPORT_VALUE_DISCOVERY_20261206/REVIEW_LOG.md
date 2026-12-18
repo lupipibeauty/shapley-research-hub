@@ -238,3 +238,7 @@ R42原始关系表，4种局部关联覆盖（同A行为、同样本数），SQL
 - [合同排除检验](experiments/R50_REPORT_VALUATION_AND_COVERAGE/MENU_CN.md)：双私人类型的二元及非嵌套输出，给出支付界和规则枚举；功能可由通用模型复制，抽签须承诺结算。
 - [SQLite 批次对照](experiments/R50_REPORT_VALUATION_AND_COVERAGE/coverage_sql/README.md)：固定基础报告，允许不交、交一包、交两包；早告知 A 增量净收益 +5/6、B 决策价值 −1/4，销售不变。部分告知的反事实仅解析复算，不是另一轮 SQL。
 - [设计审查](experiments/R50_REPORT_VALUATION_AND_COVERAGE/DESIGN_AUDIT_CN.md)和[研究备选](experiments/R50_REPORT_VALUATION_AND_COVERAGE/NEXT_CN.md)：先核真实时序与信号可得性，不再为非嵌套菜单扩大结构。尚无确认创新。
+
+## 2026-12-18 R51-A 起步：SR102 与记录级生产条件
+
+按新的理论优先方案，回读 SR102 正式题录、公开稿 §2 定义和命题 1、§3 引理 1 与命题 2–3 陈述。建立生产、决策价值和参与激励三层；已知可扣重基准中，将双单源重复与联合才入表分离并写出有效精度阈值。未全读原文附录、未新建库/运行实验，也未修改 V0.8。[原文报告](reviews/SR102_CN.md) · [结合框架](reviews/R51_THEORY_FRAMEWORK_20261218_CN.md)。

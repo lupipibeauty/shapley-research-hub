@@ -67,3 +67,7 @@
 ## 2026-12-18 R50：估值替换、合同对照与贡献前覆盖
 
 [归档入口](experiments/R50_REPORT_VALUATION_AND_COVERAGE/README.md) · [设计审查](experiments/R50_REPORT_VALUATION_AND_COVERAGE/DESIGN_AUDIT_CN.md) · [备选方向](experiments/R50_REPORT_VALUATION_AND_COVERAGE/NEXT_CN.md)。区分 Machine Data 理论、公共品/非嵌套合同算例、SQLite 可选提交核验。SQL 重跑得出的是条件性现象；部分告知可反转外部买方比较，关键可核验性尚未建立。不改 V0.8 或旧实验。
+
+## 2026-12-18 R51-A：先精读再搭理论
+
+[SR102 精读](reviews/SR102_CN.md) · [三种互补性的框架](reviews/R51_THEORY_FRAMEWORK_20261218_CN.md)。从公开原稿的跨任务定义与辅助信息实验出发，区分联合生产的报表与两份单独报表。先定义记录级 JOIN 与去重引理，再接买方价值和有条件的参与激励。下一轮先读 Machine Data 的 Scope 部分；未新做数值实验或确认创新。
