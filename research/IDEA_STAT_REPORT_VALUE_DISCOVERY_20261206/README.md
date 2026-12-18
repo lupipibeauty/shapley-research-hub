@@ -63,3 +63,7 @@
 [入口与历史回溯](experiments/R49_JOIN_PRIVATE_OVERLAP/README.md)　[数值和连续政策条件](experiments/R49_JOIN_PRIVATE_OVERLAP/THEORY_CN.md)　[首轮系统文献对标](experiments/R49_JOIN_PRIVATE_OVERLAP/PRIOR_ART_CN.md)
 
 沿用 R42 不同供给组合的归档报表，用双重身份 C 对照记录重叠。固定低价排除购买门槛后，外部价值与自身贡献激励可以反向；原成本下最优名单不变，在明确成本区间内最优混合奖励的采购集合才反转。下一步先做未知重叠下的统一合同、菜单和完全信息对照，再考虑可验证的贡献前覆盖评价。未重跑 SQL，未确认创新，保留 V0.8。
+
+## 2026-12-18 R50：估值替换、合同对照与贡献前覆盖
+
+[归档入口](experiments/R50_REPORT_VALUATION_AND_COVERAGE/README.md) · [设计审查](experiments/R50_REPORT_VALUATION_AND_COVERAGE/DESIGN_AUDIT_CN.md) · [备选方向](experiments/R50_REPORT_VALUATION_AND_COVERAGE/NEXT_CN.md)。区分 Machine Data 理论、公共品/非嵌套合同算例、SQLite 可选提交核验。SQL 重跑得出的是条件性现象；部分告知可反转外部买方比较，关键可核验性尚未建立。不改 V0.8 或旧实验。

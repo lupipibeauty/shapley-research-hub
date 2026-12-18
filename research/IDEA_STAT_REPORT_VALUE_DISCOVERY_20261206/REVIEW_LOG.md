@@ -231,3 +231,10 @@ R42原始关系表，4种局部关联覆盖（同A行为、同样本数），SQL
 - 连续标价与约定的现金/折扣工具基准：原成本下反转不改变最优招募。混合奖励下 A 成本严格介于 109/12 和 119/12 时，两情形分别选 C 和 AC。[推导、上界与实施](experiments/R49_JOIN_PRIVATE_OVERLAP/THEORY_CN.md)。
 - 以既有 115 条队列去重做四轴检索。新增 SR116–121，对照 Machine Data、Data-Sharing Markets、EC 协作机制和关系采购。更新 SR008、SR066、SR084、SR107 的已核范围。[文献矩阵](experiments/R49_JOIN_PRIVATE_OVERLAP/PRIOR_ART_CN.md)。
 - 未重跑 SQLite、未求解私人类型或一般菜单、未确认创新；下一步先算统一合同/菜单与已知类型上界，再加入真实可验证且在贡献前未知的覆盖消息。V0.8 不升版。
+
+## 2026-12-18 R50 后续复核和归档
+
+- [原文理论](experiments/R50_REPORT_VALUATION_AND_COVERAGE/THEORY_CN.md)：局部匿名菜单区间、连续反例和重叠阈值。有效配置可实施不等于可提取全部剩余。
+- [合同排除检验](experiments/R50_REPORT_VALUATION_AND_COVERAGE/MENU_CN.md)：双私人类型的二元及非嵌套输出，给出支付界和规则枚举；功能可由通用模型复制，抽签须承诺结算。
+- [SQLite 批次对照](experiments/R50_REPORT_VALUATION_AND_COVERAGE/coverage_sql/README.md)：固定基础报告，允许不交、交一包、交两包；早告知 A 增量净收益 +5/6、B 决策价值 −1/4，销售不变。部分告知的反事实仅解析复算，不是另一轮 SQL。
+- [设计审查](experiments/R50_REPORT_VALUATION_AND_COVERAGE/DESIGN_AUDIT_CN.md)和[研究备选](experiments/R50_REPORT_VALUATION_AND_COVERAGE/NEXT_CN.md)：先核真实时序与信号可得性，不再为非嵌套菜单扩大结构。尚无确认创新。
