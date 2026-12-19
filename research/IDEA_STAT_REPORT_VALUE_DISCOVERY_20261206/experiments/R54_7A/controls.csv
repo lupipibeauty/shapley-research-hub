@@ -1,0 +1,5 @@
+task,weight,no_reward_C,no_reward_all_value_opt0,mix_strictly_more_than_cash_withoutD,cash_gain_fixed_targets,quality_fails_fixed_targets,m_targets,common_gain,common_below_role,Cpure_gain,min_B_minus_C
+national,84480,870,798,84480,78622,0,675840,0,168320,0,5.0
+local1,84480,10118,8276,84480,97616,0,675840,0,134720,0,7.0
+local2,84480,0,0,84480,0,0,675840,0,168960,0,2.5000000000000018
+choose,84480,0,0,84480,0,0,675840,0,168960,0,1.5010965386911153

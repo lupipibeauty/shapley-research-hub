@@ -1,0 +1,5 @@
+SQL 4096; historical comparison True profiles 4043 weight 84480
+national Counter({'cashgain1': 7402, 'cashup': 7400, 'cashlist1': 5302, 'autonomous_C': 870, 'cashlist0': 74, 'cashgain0': 26, 'cashdown': 18})
+local1 Counter({'cashgain1': 25996, 'cashup': 18078, 'cashgain0': 13564, 'cashlist1': 12772, 'autonomous_C': 10118, 'cashlist0': 9813, 'cashdown': 5679})
+local2 Counter({'autonomous_C': 0})
+choose Counter({'autonomous_C': 0})
