@@ -1,0 +1,7 @@
+2A national {'n': 10560, 'W1': 3275, 'cashNeg': 0, 'discNeg': 0, 'N+': 6105, 'N+W-': 2689, 'z+W-': 1530, 'W-1': 6587, 'cycle': 3705, 'N+cycle': 1045, 'z+cycle': 201, 'W0': 698}
+2A local1 {'n': 10560, 'W1': 3275, 'cashNeg': 0, 'discNeg': 0, 'N+': 6105, 'N+W-': 2689, 'z+W-': 1530, 'W-1': 6587, 'cycle': 1089, 'N+cycle': 234, 'z+cycle': 0, 'W0': 698}
+2A local2 {'n': 10560, 'W0': 10560, 'cashNeg': 0, 'discNeg': 0, 'N+': 6105, 'N+W-': 0, 'z+W-': 0}
+2A choose {'n': 10560, 'W1': 2312, 'cashNeg': 0, 'discNeg': 0, 'N+': 6105, 'N+W-': 3655, 'z+W-': 2496, 'W-1': 7553, 'cycle': 6399, 'N+cycle': 2824, 'z+cycle': 1764, 'W0': 695}
+2B0 national {'n': 84480, 'W0': 13774, 'cashNeg': 0, 'discNeg': 0, 'N+': 27885, 'N+W-': 11401, 'z+W-': 5730, 'W-1': 55359, 'cycle': 35609, 'N+cycle': 4693, 'z+cycle': 585, 'W1': 15347}
+2B1 national {'n': 84480, 'W1': 26200, 'cashNeg': 0, 'discNeg': 0, 'N+': 48840, 'N+W-': 21512, 'z+W-': 12240, 'W-1': 52696, 'cycle': 29640, 'N+cycle': 8360, 'z+cycle': 1608, 'W0': 5584}
+raw sha256 37e21513c8bd7abf8fed7333a9bed615bdb245a11fa9364690ab965034e6d9d9
