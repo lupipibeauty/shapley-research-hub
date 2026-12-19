@@ -1,0 +1,37 @@
+Checked 58 open intervals; midpoint and two interior points per interval.
+k,l,qCount,qId,qAnyPublic,revCount,revId,revAnyPublic,optimistic
+1,2,170/39,9/2,9/2,1055/39,82/3,82/3,83/3
+2,2,2230/483,9/2,2230/483,13315/483,82/3,13315/483,83/3
+1,3,170/39,9/2,9/2,356/13,83/3,83/3,28
+2,3,2230/483,9/2,2230/483,4492/161,83/3,4492/161,28
+
+b M o h 4 3 4 3  f1-, f2+ (count,id) 13/15 31/33 161/165 29/33
+b M o h 5 4 8 4  f1-, f2+ (count,id) 467/476 473/476 475/476 67/68
+b M o h 9 8 6 6  f1-, f2+ (count,id) 4755/4807 4797/4807 4803/4807 435/437
+b M o h 20 14 12 10  f1-, f2+ (count,id) 16493175/16503443 16502015/16503443 1500245/1500313 1500075/1500313
+b M o h 7 5 5 2  f1-, f2+ (count,id) 10/17 27/34 115/136 25/34
+b M o h k 4 5 5 3 2 failed shortcut 145/182 j failing [0, 1] exact k count/id 165/182 86/91
+b M o h k 6 8 7 5 3 failed shortcut 2689/2907 j failing [0, 1] exact k count/id 321/323 321/323
+b M o h k 12 12 10 9 5 failed shortcut 584153/596037 j failing [0, 1] exact k count/id 595967/596037 10783/10788
+b M o h k 20 25 30 14 10 failed shortcut 45792333661/45805462205 j failing [0, 1] exact k count/id 91610924087/91610924410 6372932219/6372933872
+all corrected identities passed
+k,q 1 22/5
+count both 13/15 1 low A,C,AC,Cnet,Anet,n,B,extra 0 13/15 0 27449/29700 0 23/5 356/21 286/75
+fixed A absent Cnet 27449/29700 fixed A present Cnet 47954/16335
+id in 31/33 1 low A,C,AC,Cnet,Anet,n,B,extra 1 1 1 47954/16335 4/15 8 56/3 44/5
+fixed A absent Cnet 503/540 fixed A present Cnet 47954/16335
+k,q 1 23/5
+count both 119/165 1 low A,C,AC,Cnet,Anet,n,B,extra 0 119/165 0 22733/29700 0 229/55 544/33 2737/825
+fixed A absent Cnet 22733/29700 fixed A present Cnet 44687/16335
+id both 19/33 1 low A,C,AC,Cnet,Anet,n,B,extra 0 19/33 0 4633/5940 0 41/11 3700/231 437/165
+fixed A absent Cnet 4633/5940 fixed A present Cnet 44687/16335
+k,q 2 22/5
+count in 1 1 low A,C,AC,Cnet,Anet,n,B,extra 1 1 1 47954/16335 4/15 8 56/3 44/5
+fixed A absent Cnet 3283/1980 fixed A present Cnet 47954/16335
+id in 1 1 low A,C,AC,Cnet,Anet,n,B,extra 1 1 1 47954/16335 4/15 8 56/3 44/5
+fixed A absent Cnet 3283/1980 fixed A present Cnet 47954/16335
+k,q 2 23/5
+count in 161/165 1 low A,C,AC,Cnet,Anet,n,B,extra 1 1 1 44687/16335 1/15 8 56/3 46/5
+fixed A absent Cnet 14459/9900 fixed A present Cnet 44687/16335
+id both 29/33 1 low A,C,AC,Cnet,Anet,n,B,extra 0 29/33 0 2911/1980 0 182/33 2305/132 667/165
+fixed A absent Cnet 2911/1980 fixed A present Cnet 44687/16335
