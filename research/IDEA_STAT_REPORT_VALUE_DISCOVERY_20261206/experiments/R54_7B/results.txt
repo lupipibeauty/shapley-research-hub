@@ -1,0 +1,16 @@
+- national {'countBnet+': 4, 'countBnet-': 1, 'countBvalue+': 4, 'countBvalue-': 1, 'countCnet+': 4, 'countjoin+': 4, 'countjoin-': 1, 'countrecords+': 4, 'countrecords-': 1, 'countrevenue+': 4, 'countrevenue-': 1, 'idBnet+': 8, 'idBnet-': 3, 'idBvalue+': 8, 'idBvalue-': 3, 'idCnet+': 8, 'idjoin+': 8, 'idjoin-': 3, 'idrecords+': 8, 'idrecords-': 3, 'idrevenue+': 8, 'idrevenue-': 3}
+- local1 {'countBnet+': 4, 'countBnet-': 4, 'countBvalue+': 4, 'countBvalue-': 4, 'countCnet+': 4, 'countjoin+': 4, 'countjoin-': 4, 'countrecords+': 4, 'countrecords-': 4, 'countrevenue+': 4, 'countrevenue-': 4, 'idBnet+': 8, 'idBnet-': 8, 'idBvalue+': 8, 'idBvalue-': 8, 'idCnet+': 8, 'idjoin+': 8, 'idjoin-': 8, 'idrecords+': 8, 'idrecords-': 8, 'idrevenue+': 8, 'idrevenue-': 8}
+- local2 {}
+- choose {}
+A national {}
+A local1 {'idBnet+': 8, 'idBnet-': 8, 'idBvalue+': 8, 'idBvalue-': 8, 'idCnet+': 8, 'idjoin+': 8, 'idjoin-': 8, 'idrecords+': 8, 'idrecords-': 8, 'idrevenue+': 8, 'idrevenue-': 8}
+A local2 {}
+A choose {}
+D national {'idBnet+': 8, 'idBnet-': 4, 'idBvalue+': 8, 'idBvalue-': 4, 'idCnet+': 8, 'idjoin+': 8, 'idjoin-': 4, 'idrecords+': 8, 'idrecords-': 4, 'idrevenue+': 8, 'idrevenue-': 4}
+D local1 {'idBnet+': 8, 'idBnet-': 8, 'idBvalue+': 8, 'idBvalue-': 8, 'idCnet+': 8, 'idjoin+': 8, 'idjoin-': 8, 'idrecords+': 8, 'idrecords-': 8, 'idrevenue+': 8, 'idrevenue-': 8}
+D local2 {}
+D choose {}
+AD national {}
+AD local1 {}
+AD local2 {}
+AD choose {}
