@@ -90,3 +90,8 @@
 ## 2026-12-20　论文组织与模型修订
 
 [四篇文献比较与推导计划](reviews/LITERATURE_AND_MODEL_REVISION_20261220_CN.md) · [研究规则 V1.2](RESEARCH_GUARDRAILS_V1.2_CN.md) · [R54-7D 私人成本及参与反馈](experiments/R54_7D/README.md)。方向 C 继续。贡献前说明应具体到哪一步，先解释企业反应，再求平台最优公共说明。保留 V0.8。
+
+
+## 2026-12-20　R55-A
+
+[同样多的费用副本，什么时候值得说明来自哪里？](experiments/R55_A/README.md) 分开比较统计分组和共同来源，推导贡献前信息的作用边界，复算 R54-7C。
