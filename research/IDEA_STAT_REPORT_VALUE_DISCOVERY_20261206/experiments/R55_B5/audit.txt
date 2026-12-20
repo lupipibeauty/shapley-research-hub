@@ -1,0 +1,8 @@
+144 policies replayed; sales, cash, report value, participation, rows, profit, welfare and feasible-set order OK
+contingent.csv: OK
+cost.csv: OK
+fallback.csv: OK
+markets.csv: OK
+mechanism.csv: OK
+signals.csv: OK
+targets.csv: OK
