@@ -1,0 +1,6 @@
+feedback pairs 24
+smaller hist minus full gap 24
+sign change ('0', 'both', '0.2916666666666667', '0.2') 8.204116325880723e-06 -1.0735399879127638e-07
+legacy comparisons 0 6
+legacy comparisons 1 6
+passed
