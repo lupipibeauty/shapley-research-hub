@@ -1,0 +1,22 @@
+B3: 45 price pairs, 990 report pairs each; nested profile iff checked through M=8
+A (0, 62, 0) (0, 41, 21) (0, 41, 21) 0
+C (0, 40, 22) (0, 41, 21) (0, 40, 22) 0
+both (0, 40, 22) (0, 41, 21) (0, 40, 22) 0
+rows (0, 40, 22) (0, 41, 21) (0, 40, 22) 0
+same_net (32, 26, 4) (0, 41, 21) (28, 26, 8) 4
+same_pay (12, 30, 20) (0, 41, 21) (12, 30, 20) 0
+independent_net (0, 40, 22) (0, 41, 21) (0, 40, 22) 0
+independent_pay (0, 40, 22) (0, 41, 21) (0, 40, 22) 0
+receipts_same (12, 30, 20) (0, 41, 21) (12, 30, 20) 0
+receipts_independent (0, 40, 22) (0, 41, 21) (0, 40, 22) 0
+0 1 239/84 8.75
+0 2 89/28 8.552571438780133
+0 2 5279/1428 7.502314214752836
+1 2 857/252 8.251967508204526
+Counter({('OR', 'pfall'): 23, ('one', 'pfall'): 21, ('AND', 'pfall'): 15, ('OR', 'loss'): 10, ('one', 'loss'): 8, ('AND', 'loss'): 7, ('one', 'flip'): 4, ('AND', 'flip'): 4, ('OR', 'flip'): 2})
+crossing.csv: OK
+feedback.csv: OK
+nested.csv: OK
+paths.csv: OK
+price.csv: OK
+roles.csv: OK
