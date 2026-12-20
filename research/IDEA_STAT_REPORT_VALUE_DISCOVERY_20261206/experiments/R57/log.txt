@@ -1,0 +1,9 @@
+scale: [(2, 0.002314815, 0.078639, 0.082176), (3, 0.001440329, 0.075103, 0.078704), (5, 0.000792897, 0.072839, 0.076968), (10, 0.00037035, 0.071303, 0.076003), (20, 0.000179211, 0.07056, 0.075597), (50, 7.0323e-05, 0.070121, 0.075373), (100, 3.4941e-05, 0.069975, 0.075302)]
+single ('profit', 0.03420609) ('increment', 0.00295609) ('joint', 0.00724493)
+both ('profit', 0.125) ('increment', 0.0) ('joint', 0.0)
+either ('profit', 0.14780539) ('increment', 0.02280539) ('joint', 0.05591099)
+optimized cases 21
+direct policy checks 27
+joint relaxed objective checks 8181
+passed
+matched cells, policy versus dual 14 5.293725527377724e-15
