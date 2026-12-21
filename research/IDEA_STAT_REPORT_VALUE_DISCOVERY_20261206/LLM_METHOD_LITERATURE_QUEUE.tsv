@@ -1,0 +1,22 @@
+ID	previous_alias	title	venue_or_version	url	admission	verification
+LLM001	D06	Simulating Strategic Interactions with AI Agents	SMJ 2026	10.1002/smj.70112	已部分精读	沿用上一轮候选题录，待逐篇复核
+LLM002	A01	Data-Driven Mechanism Design: Jointly Eliciting Preferences and Information	EC 2025 extended abstract; full working paper	https://arxiv.org/abs/2412.16132	首读	EC及扩展正文已定位
+LLM003	A02	Redesigning Information Markets in the Era of Language Models	COLM 2024	https://proceedings.colm.cc/	历史已读，定向回读	沿用上一轮候选题录，待逐篇复核
+LLM004	A03	Price Delegation with Learning Agents	Management Science 2024	10.1287/mnsc.2023.4939	传统理论对照	沿用上一轮候选题录，待逐篇复核
+LLM005	A04	Mechanism Design for Large Language Models	WWW 2024	https://research.google/pubs/mechanism-design-for-large-language-models/	核心	沿用上一轮候选题录，待逐篇复核
+LLM006	B01	How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis	ICML 2024	https://proceedings.mlr.press/v235/bianchi24a.html	核心	沿用上一轮候选题录，待逐篇复核
+LLM007	B02	Talking Terms: Agent Information in LLM Supply Chain Bargaining	Decision Sciences	10.1111/deci.70010	未批准例外	沿用上一轮候选题录，待逐篇复核
+LLM008	B03	Training Language Models for Bilateral Trade with Private Information	Cowles working paper	https://cowles.yale.edu/sites/default/files/2026-04/d2514.pdf	用户批准例外	沿用上一轮候选题录，待逐篇复核
+LLM009	C01	When Better AI Negotiators Make Worse Markets	preprint	https://arxiv.org/abs/2612.11839	用户批准例外	沿用上一轮候选题录，待逐篇复核
+LLM010	C02	LLM-Agent Interactions on Markets with Information Asymmetries	preprint	https://arxiv.org/abs/2603.08853	待批准	沿用上一轮候选题录，待逐篇复核
+LLM011	C03	When LLM Agents Negotiate: Private Information and Dynamic Bargaining in Supply Chains	SSRN	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7199381	待批准	沿用上一轮候选题录，待逐篇复核
+LLM012	C04	InfoBid: A Simulation Framework for Studying Information Disclosure in Auctions with Large Language Model-based Agents	preprint	https://arxiv.org/abs/2503.22726	待批准	沿用上一轮候选题录，待逐篇复核
+LLM013	C05	TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate	preprint	https://arxiv.org/abs/2605.13909	用户批准例外	沿用上一轮候选题录，待逐篇复核
+LLM014	C06	Learning from Synthetic Labs: Language Models as Auction Participants	preprint	https://arxiv.org/abs/2507.09083	待批准	沿用上一轮候选题录，待逐篇复核
+LLM015	C07	Can Large Language Models Trade? Testing Financial Theories with LLM Agents in Market Simulations	preprint	https://arxiv.org/abs/2504.10789	待批准	沿用上一轮候选题录，待逐篇复核
+LLM016	D01	Generative Agents: Interactive Simulacra of Human Behavior	UIST 2023	10.1145/3586183.3606763	基础	沿用上一轮候选题录，待逐篇复核
+LLM017	D02	Large Language Models as Simulated Economic Agents: What Can We Learn from Homo Silicus?	NBER WP	https://www.nber.org/papers/w31122	辅助摘要	沿用上一轮候选题录，待逐篇复核
+LLM018	D03	Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies	ICML 2023	https://proceedings.mlr.press/v202/aher23a.html	基础	沿用上一轮候选题录，待逐篇复核
+LLM019	D04	The Emergence of Economic Rationality of GPT	PNAS 2023	10.1073/pnas.2316205120	基础	沿用上一轮候选题录，待逐篇复核
+LLM020	D05	STEER: Assessing the Economic Rationality of Large Language Models	ICML 2024	https://proceedings.mlr.press/v235/raman24b.html	基础	沿用上一轮候选题录，待逐篇复核
+LLM021	综述	Mechanism Design Meets Large Language Models: Foundations and Frontiers	Statistical Learning and Data Science	10.1016/j.slads.2026.100033	仅索引参考	沿用上一轮候选题录，待逐篇复核
