@@ -120,3 +120,7 @@
 ## 2026-12-20　R57
 
 [研究初稿 0.2 与复算](experiments/R57/README.md)　多地区共同来源、备用路径及按总数付费后的评价价值。加入不等规模配对界、成本分布与多企业采购对照。
+
+
+## 2026-12-23 双线精读
+[规则 V1.3](RESEARCH_GUARDRAILS_V1.3_CN.md) · [LLM 文献队列](LLM_METHOD_LITERATURE_QUEUE.tsv) · [LLM002 最终精读](reviews/LLM002_CN.md)。共同生产事前评价主线不变；本篇作为理论建模方法参考，未确认新机制。
