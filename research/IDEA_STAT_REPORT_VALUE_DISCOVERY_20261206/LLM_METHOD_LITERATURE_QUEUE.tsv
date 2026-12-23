@@ -1,6 +1,6 @@
 ID	previous_alias	title	venue_or_version	url	admission	verification
 LLM001	D06	Simulating Strategic Interactions with AI Agents	SMJ 2026	10.1002/smj.70112	已部分精读	沿用上一轮候选题录，待逐篇复核
-LLM002	A01	Data-Driven Mechanism Design: Jointly Eliciting Preferences and Information	EC 2025 extended abstract; full working paper	https://arxiv.org/abs/2412.16132	首读	EC及扩展正文已定位
+LLM002	A01	Data-Driven Mechanism Design: Jointly Eliciting Preferences and Information	EC 2025 extended abstract; full working paper	https://arxiv.org/abs/2412.16132	阶段精读结束；建模方法参考	PARTIAL_TEXT_CHECKED；reviews/LLM002_CN.md；附录未逐行复核
 LLM003	A02	Redesigning Information Markets in the Era of Language Models	COLM 2024	https://proceedings.colm.cc/	历史已读，定向回读	沿用上一轮候选题录，待逐篇复核
 LLM004	A03	Price Delegation with Learning Agents	Management Science 2024	10.1287/mnsc.2023.4939	传统理论对照	沿用上一轮候选题录，待逐篇复核
 LLM005	A04	Mechanism Design for Large Language Models	WWW 2024	https://research.google/pubs/mechanism-design-for-large-language-models/	核心	沿用上一轮候选题录，待逐篇复核
