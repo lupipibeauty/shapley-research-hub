@@ -319,3 +319,54 @@ R42原始关系表，4种局部关联覆盖（同A行为、同样本数），SQL
 
 ## 2026-12-24 LLM022
 [认知层级精读](reviews/LLM022_CN.md)。核查表3、10、13、15。先辨别收益门槛与认知变化，再考察信念。未改模型。
+
+## 2026-12-24 技术路线图
+方法队列23项、经济研究8项、补充入口16项。区分经济问题、仿真环境、决策规则、推理期改进、参数训练和证据评价。阅读可沿经济机制、市场仿真或算法改进自主选择。未改变模型或文献准入。以下为导航分支。
+
+### 经济问题
+
+- 交易前估值　SR001 LaMP
+- 信息披露　SR002 SR005 SR077 SR086
+- 共同生产　SR116 SR117 SR120
+- 机制设计　LLM002 LLM005 LLM021
+- 委托交易　LLM003 Mesa LLM004 LLM009
+
+### 市场怎么模拟
+
+- 解析与数值求解　LLM002 XD01
+- ABM 与 Mesa　Mesa ABM LLM001
+- 蒙特卡洛模拟　XD01 LLM022
+- 离散事件与系统动力学　Mesa
+- 人类实验与行为回放　LLM017 LLM018 LLM014 ABM
+
+### 企业如何决定
+
+- 固定规则与最佳回应　ABM
+- Level-k 与 CH　CH LLM022 CHBench
+- RL 与多智能体 RL　MARL PPO LLM004
+- 大模型自主决策　LLM012 LLM006 LLM007 LLM010 LLM011
+- 混合决策　XD01 LaMP
+
+### 不训练怎样改进
+
+- 提示与分层推理　KLevel LLM022
+- 检索增强 RAG　RAG Mesa
+- 记忆与反思　XD01 LLM016
+- 工具调用 ReAct　ReAct
+- 候选搜索 ToT　ToT XD01
+
+### 训练怎样改进
+
+- SFT 监督微调　SFT LLM008
+- LoRA 参数高效微调　LoRA
+- 偏好优化 DPO　DPO SFT
+- 奖励学习 PPO 与 GRPO　PPO GRPO XD01
+- 战略推理训练　Strat LLM008 LLM009
+
+### 结果怎么验证
+
+- 经济理性与均衡　LLM019 LLM020 XD01
+- 行为参数估计　LLM022 CHBench CH
+- 人类对照与泛化　LLM018 LLM017 LLM015
+- 消融与公平对照　XD01 LLM013
+- 制度效果与理论　SR077 SR086 LLM009 LLM014
