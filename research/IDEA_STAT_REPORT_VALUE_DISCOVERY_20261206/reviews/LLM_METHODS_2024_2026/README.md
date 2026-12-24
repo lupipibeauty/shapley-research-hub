@@ -218,3 +218,5 @@
 ## 方法入门笔记
 
 [01 训练与推理，Datamart-Agent 和双边交易对照](TRAINING_01_CN.md)
+
+[02 推理、搜索与对手建模](SEARCH_02_CN.md)
