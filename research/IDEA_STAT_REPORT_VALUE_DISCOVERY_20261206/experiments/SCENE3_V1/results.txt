@@ -1,0 +1,30 @@
+masks 8 ledgers 165 profiles per policy 1320
+k 0 region 1 counts [2, 3, 4, 8] C values 0 0 35/6 175/18
+  old dA0 dA1 dC0 dC1 -2 -1/3 -13/6 31/18 NE -
+  flat dA0 dA1 dC0 dC1 1 1 -13/6 31/18 NE AC
+  discount dA0 dA1 dC0 dC1 -2 2/3 -7/6 49/18 NE - AC
+  bound dA0 dA1 dC0 dC1 1/100 1/60 -3 14/225 NE AC
+k 1 region 1 counts [2, 4, 4, 8] C values 0 7/2 35/6 175/18
+  old dA0 dA1 dC0 dC1 -2 -1/3 -13/6 31/18 NE -
+  flat dA0 dA1 dC0 dC1 1 1 -13/6 31/18 NE AC
+  discount dA0 dA1 dC0 dC1 -2 2/3 -7/6 49/18 NE - AC
+  bound dA0 dA1 dC0 dC1 1/100 1/60 -3 14/225 NE AC
+k 2 region 1 counts [2, 5, 4, 8] C values 0 35/6 35/6 175/18
+  old dA0 dA1 dC0 dC1 -2 -1/3 -13/6 31/18 NE -
+  flat dA0 dA1 dC0 dC1 1 1 -13/6 8/9 NE AC
+  discount dA0 dA1 dC0 dC1 -2 2/3 -7/6 49/18 NE - AC
+  bound dA0 dA1 dC0 dC1 1/100 1/60 -3 14/225 NE AC
+k 3 region 1 counts [2, 6, 4, 8] C values 0 15/2 35/6 175/18
+  old dA0 dA1 dC0 dC1 -2 -1/3 -13/6 31/18 NE -
+  flat dA0 dA1 dC0 dC1 1 1 -13/6 -7/9 NE A
+  discount dA0 dA1 dC0 dC1 -2 2/3 -7/6 49/18 NE - AC
+  bound dA0 dA1 dC0 dC1 1/100 1/60 -3 14/225 NE AC
+old {'-': 1040, 'C': 280} {'same': 1980, 'strict switch': 0}
+flat {'AC': 329, 'A': 727, 'A,AC': 264} {'same': 543, 'strict switch': 303, 'drop': 1437}
+discount {'AC': 952, '-,AC': 368} {'same': 1980, 'strict switch': 0}
+bound {'AC': 1320} {'same': 1980, 'strict switch': 0}
+flat, k equally likely. pooled dC 8/9 gain from information 7/36
+A first old - - - -
+A first flat AC AC AC A
+A first discount AC AC AC AC
+A first bound AC AC AC AC
