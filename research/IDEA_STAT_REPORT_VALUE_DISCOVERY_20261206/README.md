@@ -127,3 +127,6 @@
 
 ## 2026-12-24 XD01
 [Datamart-Agent 第一轮精读](reviews/XD01_CN.md)。方法参考；理论标签与代码待核。主线与V1.3不变。
+
+## 2026-12-24 LLM022
+[策略推理与行为识别](reviews/LLM022_CN.md)。NeurIPS 2025，方法对照。
