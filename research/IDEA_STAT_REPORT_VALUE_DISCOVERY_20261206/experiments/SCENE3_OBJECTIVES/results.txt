@@ -1,0 +1,9 @@
+F=0; all 8 K masks give same classification within each ledger.
+Counts over 165 ledgers (profit choice, efficiency choice) [(('AC', 'AC'), 130), (('C', 'AC'), 13), (('C', 'C'), 22)]
+original region 1 n 2 3 4 8 C values 35/6 15/2 15/2 245/22
+best common price scheme AC profit sup 34/3 efficient AC surplus C, AC 67/6 845/66 loss 0
+individual prices, AC profit with epsilon=1/10000 1056217/82500
+a2 copy region 1 n 2 3 5 8 C values 35/6 15/2 35/4 245/22
+best common price scheme C profit sup 149/12 efficient AC surplus C, AC 149/12 845/66 loss 17/44
+individual prices, AC profit with epsilon=1/10000 1056217/82500
+All bounds, strict deviations, settlement and SQL controls passed.
