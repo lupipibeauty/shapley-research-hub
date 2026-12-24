@@ -215,3 +215,6 @@
 
 - LM606　2026　[Finding Common Ground: Using Large Language Models to Detect Agreement in Multi-Agent Decision Conferences](https://doi.org/10.1007/s10458-026-09772-6)　谈判、委托与交易
 
+## 方法入门笔记
+
+[01 训练与推理，Datamart-Agent 和双边交易对照](TRAINING_01_CN.md)
