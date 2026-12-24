@@ -373,3 +373,6 @@ R42原始关系表，4种局部关联覆盖（同A行为、同样本数），SQL
 
 ## 2026-12-24 技术入门一、二
 在同一运费报告中比较交表相对不交表的净收益。ABM 组织市场，CH 描述信念，RL 根据回报更新策略，LLM 读承诺和调工具。区分企业收到的现金、学习用总回报和模拟器计算的实际净收益。记忆检索通常不更新权重。用 Info Bazaar、LLM022、MADDPG、Generative Agents、ReAct、XD01 和 InfoBid 定位方法。算例用于教学，未跑实验或更改主模型。
+
+## 2026-12-24 行为博弈的分工
+Level-k 与 CH 比较策略信念，QRE 是随机回应相互一致的均衡，CH 加 Logit 仍可不满足 QRE。偏好与风险评价可进入收益，学习模型描述跨轮变化。LLM 对照线索：CHBench 2508.11944、QRE 2603.10029、What Do LLMs Want?、Playing repeated games with large language models、Rethinking Prospect Theory for LLMs。检索定位，非计量综述。区分披露改变回报、信念与反应噪声，未改模型。
