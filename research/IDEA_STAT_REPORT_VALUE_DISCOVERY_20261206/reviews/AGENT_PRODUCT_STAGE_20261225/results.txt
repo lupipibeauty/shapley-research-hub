@@ -1,0 +1,26 @@
+Source checks passed
+SpecificEvolvingCIDataMarketEnv 0 0 [('exist_platform_exit', 0), ('platform_entry', 1), ('noise_selection', 1), ('user_sharing', 1), ('platform_pricing', 0), ('buyer_selection', 0)] {'user': 0.0, 'buyer': 0.0, 'platforms': array([-0.1], dtype=object)}
+SpecificEvolvingCIDataMarketEnv 1 0 [('exist_platform_exit', 0), ('platform_entry', 1), ('noise_selection', 1), ('user_sharing', 1), ('platform_pricing', 1), ('buyer_selection', 1)] {'user': 0.5, 'buyer': 0.0, 'platforms': array([0.4], dtype=object)}
+SpecificEvolvingCIDataMarketEnv 1 1 [('exist_platform_exit', 0), ('platform_entry', 1), ('noise_selection', 1), ('user_sharing', 1), ('platform_pricing', 1), ('buyer_selection', 1)] {'user': 0.3, 'buyer': 0.3, 'platforms': array([0.6], dtype=object)}
+SpecificEvolvingINCDataMarketEnv 0 0 [('exist_platform_exit', 0), ('platform_entry', 1), ('noise_selection', 1), ('user_sharing', 1), ('platform_pricing', 0), ('buyer_selection', 0)] {'user': 0.0, 'buyer': 0.0, 'platforms': array([-0.1], dtype=object)}
+SpecificEvolvingINCDataMarketEnv 1 0 [('exist_platform_exit', 0), ('platform_entry', 1), ('noise_selection', 1), ('user_sharing', 1), ('platform_pricing', 1), ('buyer_selection', 1)] {'user': 0.5, 'buyer': 0.0, 'platforms': array([0.4], dtype=object)}
+SpecificEvolvingINCDataMarketEnv 1 1 [('exist_platform_exit', 0), ('platform_entry', 1), ('noise_selection', 1), ('user_sharing', 1), ('platform_pricing', 1), ('buyer_selection', 1)] {'user': 0.3, 'buyer': 0.3, 'platforms': array([0.6], dtype=object)}
+IB FUP-X ['rerank-stub', {'answer_block': 'Y full', 'price': 50}]
+IB FUP-NOINSPECT-X [{'answer_block': 'Y metadata', 'price': 50}]
+IB BM25 config only, selector select_quotes_with_bm25_heuristic
+MCTS (0.2, 0.6) 3 [(0, 1, 0.2), (1, 1, 0.6)] choice 1
+MCTS (0.2, 0.6) 5 [(0, 2, 0.2), (1, 2, 0.6)] choice 1
+MCTS (0.2, 0.6) 10 [(0, 3, 0.2), (1, 6, 0.6)] choice 1
+MCTS (0.6, 0.2) 3 [(0, 1, 0.6), (1, 1, 0.2)] choice 0
+MCTS (0.6, 0.2) 5 [(0, 2, 0.6), (1, 2, 0.2)] choice 0
+MCTS (0.6, 0.2) 10 [(0, 6, 0.6), (1, 3, 0.2)] choice 0
+SpecificEvolvingCIDataMarketEnv [0, 0] buyer 0.0 user 0.0
+SpecificEvolvingCIDataMarketEnv [1, 0] buyer 0.3 user 0.3
+SpecificEvolvingCIDataMarketEnv [0, 1] buyer -0.2 user 0.5
+SpecificEvolvingCIDataMarketEnv [1, 1] buyer 0.1 user 0.8
+SpecificEvolvingINCDataMarketEnv [0, 0] buyer 0.0 user 0.0
+SpecificEvolvingINCDataMarketEnv [1, 0] buyer 0.3 user 0.3
+SpecificEvolvingINCDataMarketEnv [0, 1] buyer -0.2 user 0.5
+SpecificEvolvingINCDataMarketEnv [1, 1] buyer 0.1 user 0.8
+Two-platform validation passed
+All component checks passed
