@@ -1,0 +1,13 @@
+alternate fee a2 region 1 counts [2, 3, 5, 8] C-only value 15/2 AC value 21/2 increment 3
+alternate fee a3 region 1 counts [2, 3, 5, 8] C-only value 35/4 AC value 21/2 increment 7/4
+cost {'AC': 143, 'C': 22} profit 32/3 (10.666667) welfare 393821/32670 (12.054515) C rent 45341/32670 (1.387848)
+private {'AC': 143, 'C': 22} profit 514/45 (11.422222) welfare 393821/32670 (12.054515) C rent 20657/32670 (0.632293)
+partial {'C': 46, 'AC': 119} profit 194188/16335 (11.887848) welfare 78553/6534 (12.022192) C rent 133/990 (0.134343)
+joint_value {'AC': 143, 'C': 22} profit 393821/32670 (12.054515) welfare 393821/32670 (12.054515) C rent 0 (0.000000)
+full {'AC': 143, 'C': 22} profit 393821/32670 (12.054515) welfare 393821/32670 (12.054515) C rent 0 (0.000000)
+private -> partial: lost welfare 16/495 (0.032323)
+t 7/2 d counts [('175/18', 4)]
+t 35/6 d counts [('175/18', 24), ('21/2', 18)]
+t 15/2 d counts [('175/18', 24), ('21/2', 48), ('245/22', 12)]
+t 35/4 d counts [('175/18', 4), ('21/2', 18), ('245/22', 12), ('35/3', 1)]
+All 8 K masks passed, 80 exact dual bounds. IR, IC and strict menu perturbations checked.
