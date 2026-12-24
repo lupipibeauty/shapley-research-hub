@@ -385,3 +385,7 @@ R57基准中给定披露承诺与库存分布，C 主要推断报告价值。R54
 
 ## 2026-12-25 专题速读 01
 [贡献前披露与大模型方法的25项对照](reviews/SCAN01_DISCLOSURE_AND_AGENTS_CN.md)。区分使用价值、交表净增益和销售增量。预印本仅作对照，主模型与准入不变。
+
+## 2026-12-25 大模型方法独立专题
+
+[系统速读与期刊目录](reviews/LLM_METHODS_2024_2026/README.md) · [逐篇索引](reviews/LLM_METHODS_2024_2026/INDEX.tsv) · [全部 221 条](reviews/LLM_METHODS_2024_2026/LLM_Methods_2024_2026.bib) · [期刊子集 85 条](reviews/LLM_METHODS_2024_2026/LLM_Journals_2024_2026.bib)。保留原队列和精读准入。对照平均处理效应、私人偏好与群体轨迹，未更改主模型。
