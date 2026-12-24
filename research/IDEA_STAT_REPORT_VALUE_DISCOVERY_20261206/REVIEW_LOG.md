@@ -389,3 +389,7 @@ R57基准中给定披露承诺与库存分布，C 主要推断报告价值。R54
 ## 2026-12-25 大模型方法独立专题
 
 [系统速读与期刊目录](reviews/LLM_METHODS_2024_2026/README.md) · [逐篇索引](reviews/LLM_METHODS_2024_2026/INDEX.tsv) · [全部 221 条](reviews/LLM_METHODS_2024_2026/LLM_Methods_2024_2026.bib) · [期刊子集 85 条](reviews/LLM_METHODS_2024_2026/LLM_Journals_2024_2026.bib)。保留原队列和精读准入。对照平均处理效应、私人偏好与群体轨迹，未更改主模型。
+
+## 2026-12-25 大模型方法速读 01
+
+[训练目标与参数更新](reviews/LLM_METHODS_2024_2026/TRAINING_01_CN.md)。核对 LM607 附录 A.4、LM121 四月版表 8/12/13 与十一月版摘要。保留原模型和精读准入。
