@@ -137,3 +137,7 @@
 ## 2026-12-25 大模型方法独立专题
 
 [系统速读与期刊目录](reviews/LLM_METHODS_2024_2026/README.md) · [逐篇索引](reviews/LLM_METHODS_2024_2026/INDEX.tsv) · [全部 221 条](reviews/LLM_METHODS_2024_2026/LLM_Methods_2024_2026.bib) · [期刊子集 85 条](reviews/LLM_METHODS_2024_2026/LLM_Journals_2024_2026.bib)。保留原队列和精读准入。对照平均处理效应、私人偏好与群体轨迹，未更改主模型。
+
+## 2026-12-25　统计产品在征集时已经具备什么
+
+[三篇代理论文的时序对照与局部代码复现](reviews/AGENT_PRODUCT_STAGE_20261225/README.md)。区分当期报告独立可交付性、其他企业是否已授权和原始数据是否存在。运行 Info Bazaar 报价前处理、LM220 搜索递归和 Datamart-Agent 市场环境。未复现三篇论文主实验，未改动 R57。
