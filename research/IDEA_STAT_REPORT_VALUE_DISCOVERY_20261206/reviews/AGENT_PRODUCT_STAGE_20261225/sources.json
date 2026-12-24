@@ -1,0 +1,19 @@
+{
+  "repos": {
+    "dm": "Pangjing-Wu/Datamart-Agent",
+    "ib": "tn-learn/info-bazaar",
+    "mt": "AI-Application-and-Integration-Lab/MCTS-guided-LLM-Negotiation"
+  },
+  "files": {
+    "dm/env/inc.py": "64c6c9b97f1609175125191cee2ae52b3b5719a7",
+    "dm/env/base.py": "b0e0c042f6a3874dfddc2e21cb4694bfcc308d0e",
+    "dm/env/ci.py": "1669fdd93f052c4939feceedeba092c753a74831",
+    "ib/bazaar/simulator.py": "d442e71a4bcdce2cf0f32e46861bfa226dfdaa73",
+    "ib/bazaar/lem_utils.py": "7fe41fe07a2149958b36a7a4718d6810fb07035d",
+    "ib/templates/FUP-NOINSPECT-X/Configurations/train_config.yml": "b25dde61bcf9e579e9ebdf2fe6836b93419aff26",
+    "ib/templates/BM25-HEURISTIC-X/Configurations/train_config.yml": "4df192d19c7acb296cf2c11da0049f2e513f9e93",
+    "ib/templates/FUP-X/Configurations/train_config.yml": "c842e3121a82e7e77251ee5eed8f76b1ebadda1f",
+    "mt/negotiation_llm/mcts/node.py": "c75089e1de3cbfc0d95bbde9a1405427f70af075",
+    "mt/negotiation_llm/mcts/negotiator.py": "9c1fda74369b1f272d3fec0711e1880f18157a0c"
+  }
+}
