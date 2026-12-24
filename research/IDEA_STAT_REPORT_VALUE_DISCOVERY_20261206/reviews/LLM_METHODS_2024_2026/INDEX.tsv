@@ -1,0 +1,222 @@
+专题号	主题	类型	年份	出处	标题	历史匹配	备注	DOI	网址
+LM101	训练与偏好对齐	期刊	2026	Management Science	Regurgitative Training: The Value of Real Data in Training Large Language Models			10.1287/mnsc.2024.07005	https://doi.org/10.1287/mnsc.2024.07005
+LM102	训练与偏好对齐	期刊	2026	TPAMI	LLM Post-Training: A Deep Dive Into Reasoning Large Language Models			10.1109/tpami.2026.3720414	https://doi.org/10.1109/tpami.2026.3720414
+LM103	训练与偏好对齐	期刊	2026	TPAMI	Low-Precision Training of Large Language Models: Methods, Challenges, and Opportunities			10.1109/tpami.2026.3718968	https://doi.org/10.1109/tpami.2026.3718968
+LM104	训练与偏好对齐	期刊	2026	TPAMI	ResLoRA: Residual Low-Rank Adaptation With Gradient Decoupling for Efficient Large Language Model Fine-Tuning			10.1109/tpami.2026.3757301	https://doi.org/10.1109/tpami.2026.3757301
+LM105	训练与偏好对齐	期刊	2026	TPAMI	Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment			10.1109/tpami.2026.3657354	https://doi.org/10.1109/tpami.2026.3657354
+LM106	训练与偏好对齐	期刊	2026	Information Systems Research	Align Generative Artificial Intelligence with Human Preferences: A Novel Large Language Model Fine-Tuning Method for Online Review Management			10.1287/isre.2024.1518	https://doi.org/10.1287/isre.2024.1518
+LM107	训练与偏好对齐	期刊	2026	JAIR	Language Model Self-improvement by Reinforcement Learning Contemplation without External Supervision			10.1613/jair.1.20097	https://doi.org/10.1613/jair.1.20097
+LM108	训练与偏好对齐	会议	2024	ICLR	LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models				https://iclr.cc/virtual/2024/poster/19390
+LM109	训练与偏好对齐	会议	2026	ICLR	AgentGym-RL: An Open-Source Framework to Train LLM Agents for Long-Horizon Decision Making via Multi-Turn RL				https://iclr.cc/virtual/2026/poster/10008785
+LM110	训练与偏好对齐	会议	2026	ICLR	Learning to Reason without External Rewards				https://iclr.cc/virtual/2026/poster/10009776
+LM111	训练与偏好对齐	会议	2024	NeurIPS	SimPO: Simple Preference Optimization with a Reference-Free Reward				https://neurips.cc/virtual/2024/poster/96741
+LM112	训练与偏好对齐	会议	2025	NeurIPS	Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?				https://neurips.cc/virtual/2025/oral/130319
+LM113	训练与偏好对齐	会议	2025	NeurIPS	Multi-agent KTO: Enhancing Strategic Interactions of Large Language Model in Language Game				https://neurips.cc/virtual/2025/poster/117599
+LM114	训练与偏好对齐	会议	2026	NeurIPS	Instructing LLMs to Negotiate using Reinforcement Learning with Verifiable Rewards	XS04			https://neurips.cc/virtual/2026/poster/154379
+LM115	训练与偏好对齐	会议	2024	ICML	LoRA+: Efficient Low Rank Adaptation of Large Models				https://proceedings.mlr.press/v235/hayou24a.html
+LM116	训练与偏好对齐	会议	2024	ICML	DoRA: Weight-Decomposed Low-Rank Adaptation				https://proceedings.mlr.press/v235/liu24bn.html
+LM117	训练与偏好对齐	会议	2024	ICML	Self-Rewarding Language Models				https://proceedings.mlr.press/v235/yuan24d.html
+LM118	训练与偏好对齐	会议	2026	ICML	Strat-Reasoner: Reinforcing Strategic Reasoning of LLMs in Multi-Agent Games				https://proceedings.mlr.press/v306/he26u.html
+LM119	训练与偏好对齐	会议	2025	ACL	EPO: Explicit Policy Optimization for Strategic Reasoning in LLMs via Reinforcement Learning			10.18653/v1/2025.acl-long.747	https://aclanthology.org/2025.acl-long.747/
+LM120	训练与偏好对齐	会议	2025	EMNLP	Finetuning LLMs for Human Behavior Prediction in Social Science Experiments			10.18653/v1/2025.emnlp-main.1530	https://aclanthology.org/2025.emnlp-main.1530/
+LM121	训练与偏好对齐	工作论文或预印本	2026	CFDP 2579	Training Language Models for Bilateral Trade with Private Information	LLM008,B03	11月版本，旧版 CFDP 2514		https://cowles.yale.edu/research/cfdp-2579-training-language-models-bilateral-trade-private-information
+LM122	训练与偏好对齐	期刊	2026	Nature	Training large language models on narrow tasks can lead to broad misalignment			10.1038/s41586-025-09937-5	https://doi.org/10.1038/s41586-025-09937-5
+LM123	训练与偏好对齐	期刊	2026	Nature	Language models transmit behavioural traits through hidden signals in data			10.1038/s41586-026-10319-8	https://doi.org/10.1038/s41586-026-10319-8
+LM124	训练与偏好对齐	期刊	2026	Nature	Training language models to be warm can reduce accuracy and increase sycophancy			10.1038/s41586-026-10410-0	https://doi.org/10.1038/s41586-026-10410-0
+LM125	训练与偏好对齐	期刊	2025	Nature	Optimizing generative AI by backpropagating language model feedback			10.1038/s41586-025-08661-4	https://doi.org/10.1038/s41586-025-08661-4
+LM126	训练与偏好对齐	期刊	2026	TKDE	Reliable Reasoning Path: Distilling Effective Guidance for LLM Reasoning With Knowledge Graphs			10.1109/tkde.2026.3656900	https://doi.org/10.1109/tkde.2026.3656900
+LM127	训练与偏好对齐	期刊	2025	Nature	DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning			10.1038/s41586-025-09422-z	https://doi.org/10.1038/s41586-025-09422-z
+LM201	推理、规划与搜索	期刊	2026	TPAMI	From System 1 to System 2: A Survey of Reasoning Large Language Models			10.1109/tpami.2025.3637037	https://doi.org/10.1109/tpami.2025.3637037
+LM202	推理、规划与搜索	期刊	2026	TPAMI	Reasoning Language Models: A Blueprint			10.1109/tpami.2026.3763604	https://doi.org/10.1109/tpami.2026.3763604
+LM203	推理、规划与搜索	期刊	2026	JAIR	Active Constraint Acquisition Using Large Language Models			10.1613/jair.1.19277	https://doi.org/10.1613/jair.1.19277
+LM204	推理、规划与搜索	期刊	2025	JAIR	Generating Streamlining Constraints with Large Language Models			10.1613/jair.1.18965	https://doi.org/10.1613/jair.1.18965
+LM205	推理、规划与搜索	期刊	2026	JAIR	Doing More with Less: A Survey on Routing Strategies for Resource Optimisation in Large Language Model-Based Systems			10.1613/jair.1.19801	https://doi.org/10.1613/jair.1.19801
+LM206	推理、规划与搜索	期刊	2026	Nature Communications	Bayesian teaching enables probabilistic reasoning in large language models			10.1038/s41467-025-67998-6	https://doi.org/10.1038/s41467-025-67998-6
+LM207	推理、规划与搜索	期刊	2026	Nature Communications	Human analogical guidance amplifies LLM performance through cross-domain knowledge activation			10.1038/s41467-026-70873-7	https://doi.org/10.1038/s41467-026-70873-7
+LM208	推理、规划与搜索	期刊	2026	Nature Machine Intelligence	Characterizing the role of reasoning tokens in large language models as state over tokens			10.1038/s42256-026-01303-y	https://doi.org/10.1038/s42256-026-01303-y
+LM209	推理、规划与搜索	期刊	2025	Patterns	Toward large reasoning models: A survey of reinforced reasoning with large language models			10.1016/j.patter.2025.101370	https://doi.org/10.1016/j.patter.2025.101370
+LM210	推理、规划与搜索	会议	2024	ICLR	Large Language Models Cannot Self-Correct Reasoning Yet				https://iclr.cc/virtual/2024/poster/18956
+LM211	推理、规划与搜索	会议	2024	ICLR	Let's Verify Step by Step				https://iclr.cc/virtual/2024/poster/17549
+LM212	推理、规划与搜索	会议	2024	ICLR	DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines				https://iclr.cc/virtual/2024/poster/17642
+LM213	推理、规划与搜索	会议	2025	ICLR	Scaling LLM Test-Time Compute Optimally Can be More Effective than Scaling Parameters for Reasoning				https://iclr.cc/virtual/2025/oral/31924
+LM214	推理、规划与搜索	会议	2024	NeurIPS	SELF-DISCOVER: Large Language Models Self-Compose Reasoning Structures				https://neurips.cc/virtual/2024/poster/96192
+LM215	推理、规划与搜索	会议	2025	NeurIPS	ReSearch: Learning to Reason with Search for LLMs via Reinforcement Learning				https://neurips.cc/virtual/2025/poster/118259
+LM216	推理、规划与搜索	会议	2024	ICML	Language Agent Tree Search Unifies Reasoning, Acting, and Planning in Language Models				https://proceedings.mlr.press/v235/zhou24r.html
+LM217	推理、规划与搜索	会议	2026	ICML	The Shadow Price of Reasoning: Economic Perspective on Optimal Budget Allocation for LLMs				https://proceedings.mlr.press/v306/wan26p.html
+LM218	推理、规划与搜索	会议	2024	NAACL	ReTA: Recursively Thinking Ahead to Improve the Strategic Reasoning of Large Language Models			10.18653/v1/2024.naacl-long.123	https://aclanthology.org/2024.naacl-long.123/
+LM219	推理、规划与搜索	Findings	2026	FINDINGS-ACL	Is Chain-of-Thought Reasoning of LLMs a Mirage? A Data Distribution Lens			10.18653/v1/2026.findings-acl.749	https://aclanthology.org/2026.findings-acl.749/
+LM220	推理、规划与搜索	Findings	2026	FINDINGS-EMNLP	Online Strategic Reasoning for LLM-Based Negotiation via Opponent-Aware Monte Carlo Tree Search			10.18653/2026.findings-emnlp.2277	https://aclanthology.org/2026.findings-emnlp.2277/
+LM221	推理、规划与搜索	期刊	2026	TKDE	Enhancing Large Language Models Reasoning via Multi-Path Optimization on Knowledge Graph			10.1109/tkde.2026.3682046	https://doi.org/10.1109/tkde.2026.3682046
+LM222	推理、规划与搜索	期刊	2025	TKDE	Are Large Language Models Really Good Logical Reasoners? A Comprehensive Evaluation and Beyond			10.1109/tkde.2025.3536008	https://doi.org/10.1109/tkde.2025.3536008
+LM223	推理、规划与搜索	会议	2026	ACL	Foresight Optimization for Strategic Reasoning in Large Language Models				https://aclanthology.org/2026.acl-long.1772/
+LM224	推理、规划与搜索	期刊	2024	Nature Human Behaviour	How to write effective prompts for large language models			10.1038/s41562-024-01847-2	https://doi.org/10.1038/s41562-024-01847-2
+LM301	检索、工具与记忆	期刊	2024	TMLR	LitLLMs, LLMs for Literature Review: Are we there yet?	XF10			https://arxiv.org/abs/2412.15249
+LM302	检索、工具与记忆	期刊	2026	TKDE	Data Agents: Agentic Data Systems	XJ07		10.1109/tkde.2026.3736532	https://doi.org/10.1109/tkde.2026.3736532
+LM303	检索、工具与记忆	期刊	2026	TPAMI	Lifelong Learning of Large Language Model Based Agents: A Roadmap			10.1109/tpami.2025.3650546	https://doi.org/10.1109/tpami.2025.3650546
+LM304	检索、工具与记忆	期刊	2025	TPAMI	JARVIS -1: Open-World Multi-Task Agents With Memory-Augmented Multimodal Language Models			10.1109/tpami.2024.3511593	https://doi.org/10.1109/tpami.2024.3511593
+LM305	检索、工具与记忆	会议	2024	ICLR	Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection				https://iclr.cc/virtual/2024/poster/18095
+LM306	检索、工具与记忆	会议	2024	ICLR	ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs				https://iclr.cc/virtual/2024/poster/18267
+LM307	检索、工具与记忆	会议	2024	ICLR	RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval				https://iclr.cc/virtual/2024/poster/19034
+LM308	检索、工具与记忆	会议	2025	ICLR	ToolACE: Winning the Points of LLM Function Calling				https://iclr.cc/virtual/2025/poster/30779
+LM309	检索、工具与记忆	会议	2025	ICLR	OpenHands: An Open Platform for AI Software Developers as Generalist Agents				https://iclr.cc/virtual/2025/poster/29831
+LM310	检索、工具与记忆	会议	2024	NeurIPS	Gorilla: Large Language Model Connected with Massive APIs				https://neurips.cc/virtual/2024/poster/93353
+LM311	检索、工具与记忆	会议	2024	NeurIPS	SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering				https://neurips.cc/virtual/2024/poster/93753
+LM312	检索、工具与记忆	会议	2025	NeurIPS	A-Mem: Agentic Memory for LLM Agents				https://neurips.cc/virtual/2025/poster/119020
+LM313	检索、工具与记忆	会议	2025	ICML	Agent Workflow Memory				https://proceedings.mlr.press/v267/wang25bx.html
+LM314	检索、工具与记忆	期刊	2026	Nature	Synthesizing scientific literature with retrieval-augmented language models			10.1038/s41586-025-10072-4	https://doi.org/10.1038/s41586-025-10072-4
+LM315	检索、工具与记忆	期刊	2026	TKDE	TimeAgent: A Training-Free LLM Agent for Time Series Foundation Models			10.1109/tkde.2026.3736409	https://doi.org/10.1109/tkde.2026.3736409
+LM316	检索、工具与记忆	期刊	2026	TKDE	Efficient LLM-Based Subgraph Retrieval for Multi-Hop Knowledge Base Question Answering			10.1109/tkde.2026.3679080	https://doi.org/10.1109/tkde.2026.3679080
+LM317	检索、工具与记忆	期刊	2025	TKDE	Next-Generation Database Interfaces: A Survey of LLM-Based Text-to-SQL			10.1109/tkde.2025.3609486	https://doi.org/10.1109/tkde.2025.3609486
+LM318	检索、工具与记忆	期刊	2026	TKDE	Optimizing KBQA by Correcting LLM-Generated Non-Executable Logical Form Through Knowledge-Assisted Path Reconstruction			10.1109/tkde.2026.3656646	https://doi.org/10.1109/tkde.2026.3656646
+LM319	检索、工具与记忆	会议	2026	ACL	OctoTools: A Multi-Agent Framework with Extensible Tools for Complex Reasoning				https://aclanthology.org/2026.acl-long.1/
+LM401	多智能体协作与仿真	期刊	2025	TMLR	Infrastructure for AI Agents	XF03			https://openreview.net/forum?id=Ckh17xN2R2
+LM402	多智能体协作与仿真	工作论文或预印本	2026	arXiv	From Economic Agents to Agentic Economies: A Systems Blueprint for Economic World Models	XF06			https://arxiv.org/abs/2608.06020
+LM403	多智能体协作与仿真	会议	2026	COLM	Talk is Cheap, Communication is Hard: Dynamic Grounding Failures and Repair in Multi-Agent Negotiation	XC02		10.52202/087202-0520	https://proceedings.colm.cc/paper_files/paper/2026/hash/99786eed5e16920f908572fb00e151c3-Abstract-Conference.html
+LM404	多智能体协作与仿真	会议	2026	COLM	Communication and Verification in LLM Agents towards Collaboration under Information Asymmetry	XC03		10.52202/087202-0678	https://proceedings.colm.cc/paper_files/paper/2026/hash/ca0aa7883e7dff43b6d1e44bb8c75127-Abstract-Conference.html
+LM405	多智能体协作与仿真	会议	2025	COLM	Corrupted by Reasoning: Reasoning Language Models Become Free-Riders in Public Goods Games	XC05		10.52202/087201-0012	https://proceedings.colm.cc/paper_files/paper/2025/hash/043f0503c4f652c737add3690aa5d12c-Abstract-Conference.html
+LM406	多智能体协作与仿真	会议	2026	COLM	Commitment To Cooperation With Self-Negotiated Contracts	XC06		10.52202/087202-0246	https://proceedings.colm.cc/paper_files/paper/2026/hash/4b4d25dc0c52d3cf43d5b203cdfdf241-Abstract-Conference.html
+LM407	多智能体协作与仿真	期刊	2025	JAIR	Agentic Large Language Models, a Survey	XJ05		10.1613/jair.1.18675	https://doi.org/10.1613/jair.1.18675
+LM408	多智能体协作与仿真	Findings	2026	FINDINGS-ACL	Do LLM Agents Really Mimic Humans? Diagnosing and Aligning Microeconomic Behaviors in Macro-ABMs	XS01		10.18653/v1/2026.findings-acl.1799	https://aclanthology.org/2026.findings-acl.1799/
+LM409	多智能体协作与仿真	期刊	2026	PNAS	Group size effects and collective misalignment in LLM multi-agent systems			10.1073/pnas.2531697123	https://doi.org/10.1073/pnas.2531697123
+LM410	多智能体协作与仿真	期刊	2026	Nature Communications	Disentangling interaction and bias effects in opinion dynamics of large language models			10.1038/s41467-026-77340-3	https://doi.org/10.1038/s41467-026-77340-3
+LM411	多智能体协作与仿真	期刊	2025	Science Advances	Emergent social conventions and collective bias in LLM populations			10.1126/sciadv.adu9368	https://doi.org/10.1126/sciadv.adu9368
+LM412	多智能体协作与仿真	期刊	2026	Science Advances	AI agents can coordinate via majority-following beyond human scale			10.1126/sciadv.aea6091	https://doi.org/10.1126/sciadv.aea6091
+LM413	多智能体协作与仿真	期刊	2026	Nature Computational Science	Cognitive grounding improves LLM simulation of collective human behavior			10.1038/s43588-026-01080-z	https://doi.org/10.1038/s43588-026-01080-z
+LM414	多智能体协作与仿真	会议	2024	ICLR	MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework				https://iclr.cc/virtual/2024/poster/18491
+LM415	多智能体协作与仿真	会议	2025	ICLR	Mixture-of-Agents Enhances Large Language Model Capabilities				https://iclr.cc/virtual/2025/poster/28787
+LM416	多智能体协作与仿真	会议	2024	NeurIPS	Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents				https://neurips.cc/virtual/2024/poster/96895
+LM417	多智能体协作与仿真	会议	2026	NeurIPS	COOP$^2$: Defining, Observing, and Repairing Cooperation in LLM Multi-Agent Systems		Evaluations and Datasets Track		https://neurips.cc/virtual/2026/poster/139333
+LM418	多智能体协作与仿真	会议	2026	NeurIPS	Population-Aligned Persona Generation for LLM-based Social Simulation				https://neurips.cc/virtual/2026/poster/149049
+LM419	多智能体协作与仿真	会议	2025	ICML	Position: LLM Social Simulations Are a Promising Research Method		Position		https://proceedings.mlr.press/v267/anthis25a.html
+LM420	多智能体协作与仿真	会议	2026	ICML	MarketSim: Simulating Stock Markets with Large-Scale Generative Agents				https://proceedings.mlr.press/v306/piao26b.html
+LM421	多智能体协作与仿真	会议	2026	ICML	CoopEval: Benchmarking Cooperation-Sustaining Mechanisms and LLM Agents in Social Dilemmas				https://proceedings.mlr.press/v306/tewolde26a.html
+LM422	多智能体协作与仿真	会议	2026	ICML	Position: Time to Close The Validation Gap in LLM Social Simulations		Position		https://proceedings.mlr.press/v306/puelma-touzel26a.html
+LM423	多智能体协作与仿真	会议	2026	ICML	Position: LLM-Based Social Simulations Require a Boundary		Position		https://proceedings.mlr.press/v306/wu26co.html
+LM424	多智能体协作与仿真	会议	2024	ACL	EconAgent: Large Language Model-Empowered Agents for Simulating Macroeconomic Activities			10.18653/v1/2024.acl-long.829	https://aclanthology.org/2024.acl-long.829/
+LM425	多智能体协作与仿真	会议	2024	ACL	ChatDev: Communicative Agents for Software Development			10.18653/v1/2024.acl-long.810	https://aclanthology.org/2024.acl-long.810/
+LM426	多智能体协作与仿真	Findings	2025	FINDINGS-ACL	Dynamic Personality in LLM Agents: A Framework for Evolutionary Modeling and Behavioral Analysis in the Prisoner's Dilemma			10.18653/v1/2025.findings-acl.1185	https://aclanthology.org/2025.findings-acl.1185/
+LM427	多智能体协作与仿真	Findings	2026	FINDINGS-ACL	From Heard to Lived Opinions: Simulating Opinion Dynamics with Grounded LLM Agents in Economic Environments			10.18653/v1/2026.findings-acl.580	https://aclanthology.org/2026.findings-acl.580/
+LM428	多智能体协作与仿真	Findings	2026	FINDINGS-ACL	From Script to Stage: Automating Experimental Design for Social Simulations with LLMs			10.18653/v1/2026.findings-acl.780	https://aclanthology.org/2026.findings-acl.780/
+LM429	多智能体协作与仿真	Findings	2026	FINDINGS-EMNLP	Agora: Enhancing LLM Agent Reasoning Via Auction-Based Task Allocation			10.18653/2026.findings-emnlp.1237	https://aclanthology.org/2026.findings-emnlp.1237/
+LM430	多智能体协作与仿真	期刊	2026	Strategic Management Journal	Simulating strategic interactions with AI agents	LLM001,D06		10.1002/smj.70112	https://doi.org/10.1002/smj.70112
+LM431	多智能体协作与仿真	会议	2026	ACL	GRAPHIA: Harnessing Social Graph Data to Enhance LLM-Based Social Simulation				https://aclanthology.org/2026.acl-long.322/
+LM432	多智能体协作与仿真	会议	2026	ACL	GASim: A Graph-Accelerated Hybrid Framework for Social Simulation				https://aclanthology.org/2026.acl-long.569/
+LM433	多智能体协作与仿真	期刊	2024	Nature Human Behaviour	How large language models can reshape collective intelligence			10.1038/s41562-024-01959-9	https://doi.org/10.1038/s41562-024-01959-9
+LM434	多智能体协作与仿真	期刊	2024	Science Advances	Wisdom of the silicon crowd: LLM ensemble prediction capabilities rival human crowd accuracy			10.1126/sciadv.adp1528	https://doi.org/10.1126/sciadv.adp1528
+LM501	行为识别与人类验证	会议	2026	COLM	Escaping the Nash Trap: Structural Estimation and Alignment of Strategic Reasoning in Large Language Models	XC08		10.52202/087202-0475	https://proceedings.colm.cc/paper_files/paper/2026/hash/8d7d87f9d74c85d4debe6991e71a6dfc-Abstract-Conference.html
+LM502	行为识别与人类验证	会议	2024	COLM	LLM economicus? Mapping the Behavioral Biases of LLMs via Utility Theory	XC09		10.52202/087200-0272	https://proceedings.colm.cc/paper_files/paper/2024/hash/e967909e07965c258f8b368c4b7318a5-Abstract-Conference.html
+LM503	行为识别与人类验证	期刊	2025	TMLR	A Survey on Large Language Model-Based Social Agents in Game-Theoretic Scenarios	XJ01			https://openreview.net/forum?id=CsoSWpR5xC
+LM504	行为识别与人类验证	期刊	2025	TACL	Human Choice Prediction in Language-based Persuasion Games: Simulation-based Off-Policy Evaluation	XJ02		10.1162/tacl.a.16	https://aclanthology.org/2025.tacl-1.46/
+LM505	行为识别与人类验证	期刊	2026	Artificial Intelligence	Are language models rational? The case of coherence norms and belief revision	XJ04		10.1016/j.artint.2026.104639	https://doi.org/10.1016/j.artint.2026.104639
+LM506	行为识别与人类验证	期刊	2026	Journal of Marketing Research	EXPRESS: Causal Alignment: Augmenting Language Models with A/B Tests			10.1177/00222437261510017	https://doi.org/10.1177/00222437261510017
+LM507	行为识别与人类验证	期刊	2026	PNAS	Evaluating the statistical realism of LLM-generated social science data			10.1073/pnas.2538145123	https://doi.org/10.1073/pnas.2538145123
+LM508	行为识别与人类验证	期刊	2026	PNAS	AI agents are sensitive to nudges			10.1073/pnas.2537030123	https://doi.org/10.1073/pnas.2537030123
+LM509	行为识别与人类验证	期刊	2024	Marketing Science	Frontiers: Can Large Language Models Capture Human Preferences?			10.1287/mksc.2023.0306	https://doi.org/10.1287/mksc.2023.0306
+LM510	行为识别与人类验证	期刊	2026	Marketing Science	Large Language Models for Market Research: A Data-Augmentation Approach			10.1287/mksc.2025.0009	https://doi.org/10.1287/mksc.2025.0009
+LM511	行为识别与人类验证	期刊	2024	Marketing Science	Frontiers: Determining the Validity of Large Language Models for Automated Perceptual Analysis			10.1287/mksc.2023.0454	https://doi.org/10.1287/mksc.2023.0454
+LM512	行为识别与人类验证	期刊	2026	Information Systems Research	From Lexicons to Large Language Models: A Holistic Evaluation of Psychometric Text Analysis in Social Science Research			10.1287/isre.2024.1143	https://doi.org/10.1287/isre.2024.1143
+LM513	行为识别与人类验证	期刊	2026	JAIR	Can LLMs Replace Economic Choice Prediction Labs? The Case of Language-based Persuasion Games			10.1613/jair.1.21102	https://doi.org/10.1613/jair.1.21102
+LM514	行为识别与人类验证	期刊	2025	PNAS	AI–AI bias: Large language models favor communications generated by large language models			10.1073/pnas.2415697122	https://doi.org/10.1073/pnas.2415697122
+LM515	行为识别与人类验证	期刊	2024	PNAS	Evaluating large language models in theory of mind tasks			10.1073/pnas.2405460121	https://doi.org/10.1073/pnas.2405460121
+LM516	行为识别与人类验证	期刊	2026	PNAS	Large language models accurately identify decision reasons in verbal reports			10.1073/pnas.2526798123	https://doi.org/10.1073/pnas.2526798123
+LM517	行为识别与人类验证	期刊	2025	PNAS	Large language models show amplified cognitive biases in moral decision-making			10.1073/pnas.2412015122	https://doi.org/10.1073/pnas.2412015122
+LM518	行为识别与人类验证	期刊	2025	PNAS	Using large language models to categorize strategic situations and decipher motivations behind human behaviors			10.1073/pnas.2512075122	https://doi.org/10.1073/pnas.2512075122
+LM519	行为识别与人类验证	期刊	2025	PNAS	Simulating human well-being with large language models: Systematic validation and misestimation across 64,000 individuals from 64 countries			10.1073/pnas.2519394122	https://doi.org/10.1073/pnas.2519394122
+LM520	行为识别与人类验证	期刊	2026	Nature Communications	Recognising and mitigating LLM Pollution in online behavioural research			10.1038/s41467-026-74621-9	https://doi.org/10.1038/s41467-026-74621-9
+LM521	行为识别与人类验证	期刊	2025	Nature Machine Intelligence	A psychometric framework for evaluating and shaping personality traits in large language models			10.1038/s42256-025-01115-6	https://doi.org/10.1038/s42256-025-01115-6
+LM522	行为识别与人类验证	期刊	2025	Nature Machine Intelligence	Large language models that replace human participants can harmfully misportray and flatten identity groups		注意文章体裁	10.1038/s42256-025-00986-z	https://doi.org/10.1038/s42256-025-00986-z
+LM523	行为识别与人类验证	期刊	2024	PNAS	A Turing test of whether AI chatbots are behaviorally similar to humans			10.1073/pnas.2313925121	https://doi.org/10.1073/pnas.2313925121
+LM524	行为识别与人类验证	期刊	2025	Nature	A foundation model to predict and capture human cognition			10.1038/s41586-025-09215-4	https://doi.org/10.1038/s41586-025-09215-4
+LM525	行为识别与人类验证	会议	2024	ICLR	SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents				https://iclr.cc/virtual/2024/poster/17897
+LM526	行为识别与人类验证	会议	2026	ICLR	SimBench: Benchmarking the Ability of Large Language Models to Simulate Human Behaviors				https://iclr.cc/virtual/2026/poster/10009688
+LM527	行为识别与人类验证	会议	2026	ICLR	Shop-R1: Rewarding LLMs to Simulate Human Behavior in Online Shopping via Reinforcement Learning				https://iclr.cc/virtual/2026/poster/10008210
+LM528	行为识别与人类验证	会议	2024	NeurIPS	Can Large Language Model Agents Simulate Human Trust Behavior?				https://neurips.cc/virtual/2024/poster/96131
+LM529	行为识别与人类验证	会议	2024	NeurIPS	EAI: Emotional Decision-Making of LLMs in Strategic Games and Ethical Dilemmas				https://neurips.cc/virtual/2024/poster/96364
+LM530	行为识别与人类验证	会议	2024	NeurIPS	GTBench: Uncovering the Strategic Reasoning Capabilities of LLMs via Game-Theoretic Evaluations				https://neurips.cc/virtual/2024/poster/92988
+LM531	行为识别与人类验证	会议	2025	NeurIPS	LLM Strategic Reasoning: Agentic Study through Behavioral Game Theory	XS15,LLM022		10.52202/085713-1955	https://neurips.cc/virtual/2025/poster/117505
+LM532	行为识别与人类验证	会议	2025	NeurIPS	STEER-ME: Assessing the Microeconomic Reasoning of Large Language Models	XS14	Datasets and Benchmarks Track		https://neurips.cc/virtual/2025/poster/121497
+LM533	行为识别与人类验证	会议	2026	NeurIPS	Cheap Talk, Real Stakes: Commitment and Exploitation in Human-LLM Strategic Interaction	XS03			https://neurips.cc/virtual/2026/poster/148921
+LM534	行为识别与人类验证	会议	2026	NeurIPS	Towards Real-world Human Behavior Simulation: Benchmarking Large Language Models on Long-horizon, Cross-scenario, Heterogeneous Behavior Traces		Evaluations and Datasets Track		https://neurips.cc/virtual/2026/poster/138935
+LM535	行为识别与人类验证	会议	2024	ICML	STEER: Assessing the Economic Rationality of Large Language Models	LLM020,D05			https://proceedings.mlr.press/v235/raman24b.html
+LM536	行为识别与人类验证	会议	2026	ICML	A Computational Framework for Evaluating Human-likeness in LLMs’ Open-ended Human Behaviors				https://proceedings.mlr.press/v306/lei26c.html
+LM537	行为识别与人类验证	会议	2026	ICML	Discovering Differences in Strategic Behavior between Humans and LLMs				https://proceedings.mlr.press/v306/wang26cy.html
+LM538	行为识别与人类验证	会议	2025	EMNLP	Evaluating and Aligning Human Economic Risk Preferences in LLMs			10.18653/v1/2025.emnlp-main.917	https://aclanthology.org/2025.emnlp-main.917/
+LM539	行为识别与人类验证	会议	2025	EMNLP	SocioBench: Modeling Human Behavior in Sociological Surveys with Large Language Models			10.18653/v1/2025.emnlp-main.1335	https://aclanthology.org/2025.emnlp-main.1335/
+LM540	行为识别与人类验证	会议	2025	NAACL	K-Level Reasoning: Establishing Higher Order Beliefs in Large Language Models for Strategic Reasoning			10.18653/v1/2025.naacl-long.370	https://aclanthology.org/2025.naacl-long.370/
+LM541	行为识别与人类验证	会议	2026	EMNLP	Understanding Reliability in LLM-based Human Behavior Simulation			10.18653/2026.emnlp-main.1269	https://aclanthology.org/2026.emnlp-main.1269/
+LM542	行为识别与人类验证	Findings	2026	FINDINGS-ACL	Behavioral Consistency Validation for LLM Agents: An Analysis of Trading-Style Switching through Stock-Market Simulation			10.18653/v1/2026.findings-acl.2006	https://aclanthology.org/2026.findings-acl.2006/
+LM543	行为识别与人类验证	期刊	2026	Nature	Large language models can predict the results of social science experiments			10.1038/s41586-026-10742-x	https://doi.org/10.1038/s41586-026-10742-x
+LM544	行为识别与人类验证	期刊	2026	Nature Human Behaviour	Large language models for computational social science			10.1038/s41562-026-02539-9	https://doi.org/10.1038/s41562-026-02539-9
+LM545	行为识别与人类验证	期刊	2026	Nature Human Behaviour	Simulated responses from large language models are weak proxies for human economic preferences across 74 countries			10.1038/s41562-026-02611-4	https://doi.org/10.1038/s41562-026-02611-4
+LM546	行为识别与人类验证	期刊	2025	Nature Human Behaviour	Playing repeated games with large language models			10.1038/s41562-025-02172-y	https://doi.org/10.1038/s41562-025-02172-y
+LM547	行为识别与人类验证	会议	2026	ACL	Can LLM Agents Simulate Multi-Turn Human Behavior? Evidence from Real Online Customer Behavior Data				https://aclanthology.org/2026.acl-long.2034/
+LM548	行为识别与人类验证	期刊	2024	Management Science	Large Language Model in Creative Work: The Role of Collaboration Modality and User Expertise			10.1287/mnsc.2023.03014	https://doi.org/10.1287/mnsc.2023.03014
+LM549	行为识别与人类验证	期刊	2025	Nature Human Behaviour	Testing for completions that simulate altruism in early language models			10.1038/s41562-025-02258-7	https://doi.org/10.1038/s41562-025-02258-7
+LM550	行为识别与人类验证	期刊	2024	Nature Human Behaviour	Testing theory of mind in large language models and humans			10.1038/s41562-024-01882-z	https://doi.org/10.1038/s41562-024-01882-z
+LM601	谈判、委托与交易	会议	2025	ICML	Position: Build Agent Advocates, Not Platform Agents	XF04	Position		https://proceedings.mlr.press/v267/kapoor25a.html
+LM602	谈判、委托与交易	会议	2026	COLM	SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models	XC01		10.52202/087202-0837	https://proceedings.colm.cc/paper_files/paper/2026/hash/fbb10d319d44f8c3b4720873e4177c65-Abstract-Conference.html
+LM603	谈判、委托与交易	会议	2026	COLM	Agent Bazaar: Enabling Economic Alignment in Multi-Agent Marketplaces	XC04		10.52202/087202-0797	https://proceedings.colm.cc/paper_files/paper/2026/hash/f03cb785864596fa5901f1359d23fd81-Abstract-Conference.html
+LM604	谈判、委托与交易	会议	2026	COLM	What Makes a Sale? Simulating End-to-End Seller-Buyer Retail Dynamics with LLM Agents	XC07		10.52202/087202-0402	https://proceedings.colm.cc/paper_files/paper/2026/hash/7a9ee756fb71d401bcb5230db02c11db-Abstract-Conference.html
+LM605	谈判、委托与交易	会议	2024	COLM	LLM as a Mastermind: A Survey of Strategic Reasoning with Large Language Models	XC10		10.52202/087200-0024	https://proceedings.colm.cc/paper_files/paper/2024/hash/15fdc12fd60d10e4c9c7ec7b673a3403-Abstract-Conference.html
+LM606	谈判、委托与交易	期刊	2026	Autonomous Agents and Multi-Agent Systems	Finding Common Ground: Using Large Language Models to Detect Agreement in Multi-Agent Decision Conferences	XJ10		10.1007/s10458-026-09772-6	https://doi.org/10.1007/s10458-026-09772-6
+LM607	谈判、委托与交易	Findings	2026	FINDINGS-ACL	Datamart-Agent: LLM-Driven Game-Theoretic Agent for Data Marketplace Modeling	XD01		10.18653/v1/2026.findings-acl.1628	https://aclanthology.org/2026.findings-acl.1628/
+LM608	谈判、委托与交易	Findings	2025	FINDINGS-EMNLP	LaMP-Val: Large Language Models Empower Personalized Valuation in Auction	XD02		10.18653/v1/2025.findings-emnlp.31	https://aclanthology.org/2025.findings-emnlp.31/
+LM609	谈判、委托与交易	会议	2026	NeurIPS	Consumer Search and Social Learning in Agentic Markets	XD13			https://neurips.cc/virtual/2026/poster/154159
+LM610	谈判、委托与交易	工作论文或预印本	2025	arXiv	Magentic Marketplace: An Open-Source Environment for Studying Agentic Markets	XP02			https://arxiv.org/abs/2510.25779
+LM611	谈判、委托与交易	工作论文或预印本	2026	arXiv	Decentralized LLM Workflows via Sequential Auctions	XP03			https://arxiv.org/abs/2610.22201
+LM612	谈判、委托与交易	期刊	2026	Information Systems Research	When Influencers Delegate Replies: How Social AI Agents Shape User Engagement			10.1287/isre.2025.2270	https://doi.org/10.1287/isre.2025.2270
+LM613	谈判、委托与交易	会议	2024	ICLR	Evaluating Language Model Agency Through Negotiations				https://iclr.cc/virtual/2024/poster/19505
+LM614	谈判、委托与交易	会议	2024	NeurIPS	Cooperation, Competition, and Maliciousness: LLM-Stakeholders Interactive Negotiation		Datasets and Benchmarks Track		https://neurips.cc/virtual/2024/poster/97850
+LM615	谈判、委托与交易	会议	2026	NeurIPS	BoardGameArena: A Multi-Dimensional Benchmark for Strategic Reasoning of LLMs in Board Games		Evaluations and Datasets Track		https://neurips.cc/virtual/2026/poster/139541
+LM616	谈判、委托与交易	会议	2026	NeurIPS	From Chats to Markets: AgenticPay for LLM-Powered Negotiation in Multi-Agent Commerce	XS02			https://neurips.cc/virtual/2026/poster/154687
+LM617	谈判、委托与交易	会议	2026	NeurIPS	PieArena: Ranking and Profiling Language Agents in Realistic Negotiation Scenarios	XS05	Evaluations and Datasets Track		https://neurips.cc/virtual/2026/poster/138985
+LM618	谈判、委托与交易	会议	2024	ICML	How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis	LLM006,B01			https://proceedings.mlr.press/v235/bianchi24a.html
+LM619	谈判、委托与交易	会议	2026	ICML	When AI Agents Compete for Jobs: Strategic Capabilities and Economic Dynamics of AI Labour Markets				https://proceedings.mlr.press/v306/chiu26a.html
+LM620	谈判、委托与交易	会议	2024	EMNLP	ACE: A LLM-based Negotiation Coaching System			10.18653/v1/2024.emnlp-main.709	https://aclanthology.org/2024.emnlp-main.709/
+LM621	谈判、委托与交易	Findings	2024	FINDINGS-ACL	Measuring Bargaining Abilities of LLMs: A Benchmark and A Buyer-Enhancement Method			10.18653/v1/2024.findings-acl.213	https://aclanthology.org/2024.findings-acl.213/
+LM622	谈判、委托与交易	Findings	2024	FINDINGS-EMNLP	Are LLMs Effective Negotiators? Systematic Evaluation of the Multifaceted Capabilities of LLMs in Negotiation Dialogues			10.18653/v1/2024.findings-emnlp.310	https://aclanthology.org/2024.findings-emnlp.310/
+LM623	谈判、委托与交易	Findings	2024	FINDINGS-EMNLP	Assistive Large Language Model Agents for Socially-Aware Negotiation Dialogues			10.18653/v1/2024.findings-emnlp.473	https://aclanthology.org/2024.findings-emnlp.473/
+LM624	谈判、委托与交易	Findings	2024	FINDINGS-EMNLP	How Personality Traits Influence Negotiation Outcomes? A Simulation based on Large Language Models			10.18653/v1/2024.findings-emnlp.605	https://aclanthology.org/2024.findings-emnlp.605/
+LM625	谈判、委托与交易	Findings	2025	FINDINGS-ACL	Debt Collection Negotiations with Large Language Models: An Evaluation System and Optimizing Decision Making with Multi-Agent			10.18653/v1/2025.findings-acl.497	https://aclanthology.org/2025.findings-acl.497/
+LM626	谈判、委托与交易	会议	2024	COLM	Redesigning Information Markets in the Era of Language Models	LLM003,A02		10.52202/087200-0197	https://doi.org/10.52202/087200-0197
+LM627	谈判、委托与交易	工作论文或预印本	2026	arXiv	When Better AI Negotiators Make Worse Markets	LLM009,C01			https://arxiv.org/abs/2612.11839
+LM628	谈判、委托与交易	工作论文或预印本	2026	arXiv	TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate	LLM013,C05			https://arxiv.org/abs/2605.13909
+LM629	谈判、委托与交易	会议	2026	ACL	A Game-Theoretic Negotiation Framework for Cross-Cultural Consensus				https://aclanthology.org/2026.acl-long.49/
+LM630	谈判、委托与交易	会议	2026	ACL	Everyone is unique: Towards Behaviorally Heterogeneous Negotiation Dialogue Systems for Debt Collection				https://aclanthology.org/2026.acl-long.232/
+LM631	谈判、委托与交易	会议	2026	ACL	MERIT Feedback Elicits Better Bargaining in LLM Negotiators	XS08			https://aclanthology.org/2026.acl-long.1155/
+LM632	谈判、委托与交易	会议	2026	ACL	Market-Bench: Benchmarking Large Language Models on Economic and Trade Competition				https://aclanthology.org/2026.acl-long.1853/
+LM701	估值、拍卖与机制	会议	2026	NeurIPS	LLM eBay: A Simple and Truthful Marketplace for Fine-Tuned LLMs Trading	XD03			https://neurips.cc/virtual/2026/poster/151993
+LM702	估值、拍卖与机制	会议	2026	NeurIPS	Data Auctions for Retrieval Augmented Generation	XD04			https://neurips.cc/virtual/2026/poster/154287
+LM703	估值、拍卖与机制	会议	2025	NeurIPS	Fairshare Data Pricing via Data Valuation for Large Language Models	XD08			https://neurips.cc/virtual/2025/poster/115224
+LM704	估值、拍卖与机制	会议	2025	NeurIPS	What is Your Data Worth to GPT? LLM-Scale Data Valuation with Influence Functions	XD09			https://neurips.cc/virtual/2025/poster/115051
+LM705	估值、拍卖与机制	会议	2026	NeurIPS	Mechanism Design for AI Overviews: Creator Incentives and Long-Term Profit	XD10			https://neurips.cc/virtual/2026/poster/150806
+LM706	估值、拍卖与机制	会议	2026	NeurIPS	Specialists Hold, Generalists Discount: Asymmetric Equilibrium in LLM Routing Auctions	XD14			https://neurips.cc/virtual/2026/poster/154382
+LM707	估值、拍卖与机制	会议	2025	NeurIPS	Mechanism Design for LLM Fine-tuning with Multiple Reward Models	XD15			https://neurips.cc/virtual/2025/poster/120044
+LM708	估值、拍卖与机制	会议	2025	NeurIPS	Truthful Aggregation of LLMs with an Application to Online Advertising	XD16		10.52202/085713-4862	https://proceedings.neurips.cc/paper_files/paper/2025/hash/d60b6b7f0ba6bf07d975b3bbdacea702-Abstract-Conference.html
+LM709	估值、拍卖与机制	会议	2026	ICLR	Market Games for Generative Models: Equilibria, Welfare, and Strategic Entry	XD17			https://iclr.cc/virtual/2026/poster/10009348
+LM710	估值、拍卖与机制	会议	2026	NeurIPS	Position: AI-Agent Pricing Should Become More Outcome-Dependent: An Economic Perspective	XD18	Position		https://neurips.cc/virtual/2026/poster/140026
+LM711	估值、拍卖与机制	期刊	2026	Information Systems Research	Interpretable Recommendations and Parameter-Grounded LLM Explanations with Multigraph Attention			10.1287/isre.2023.0549	https://doi.org/10.1287/isre.2023.0549
+LM712	估值、拍卖与机制	会议	2026	ICLR	Content Promotion as a Strategic Game: How to Design Agentic Publishers for the Evolving Search Ecosystem in the GenAI Era?				https://iclr.cc/virtual/2026/poster/10012130
+LM713	估值、拍卖与机制	会议	2024	NeurIPS	Ad Auctions for LLMs via Retrieval Augmented Generation				https://neurips.cc/virtual/2024/poster/94948
+LM714	估值、拍卖与机制	会议	2025	NeurIPS	Matching Markets Meet LLMs: Algorithmic Reasoning with Ranked Preferences				https://neurips.cc/virtual/2025/poster/120182
+LM715	估值、拍卖与机制	会议	2026	NeurIPS	LLM-Auction: Generative Auction towards LLM-Native Advertising				https://neurips.cc/virtual/2026/poster/151398
+LM716	估值、拍卖与机制	会议	2026	ICML	Autobidding Auctions with LLM-Powered Creatives				https://proceedings.mlr.press/v306/wang26kx.html
+LM717	估值、拍卖与机制	会议	2026	EMNLP	Multi-Facility Location Mechanism Design with Large Language Models			10.18653/2026.emnlp-main.2408	https://aclanthology.org/2026.emnlp-main.2408/
+LM718	估值、拍卖与机制	期刊	2026	TKDE	LLM-Powered KG Utility Evaluation Framework			10.1109/tkde.2026.3718940	https://doi.org/10.1109/tkde.2026.3718940
+LM719	估值、拍卖与机制	期刊	2026	TKDE	What Do LLM Judges Evaluate in Recommendation Assessment? Disentangling Relevance, Local Diversity, and System-Level Diversity			10.1109/tkde.2026.3736381	https://doi.org/10.1109/tkde.2026.3736381
+LM801	评测与可靠性	期刊	2026	TACL	When Do Large Language Models Exhibit Unsolicited Deception?	XJ03		10.1162/tacl.a.786	https://aclanthology.org/2026.tacl-1.88/
+LM802	评测与可靠性	期刊	2026	Information Systems Research	Quality Control for Crowd Workers and for Language Models: A Framework for Free-Text Response Evaluation with No Ground Truth			10.1287/isre.2023.0426	https://doi.org/10.1287/isre.2023.0426
+LM803	评测与可靠性	期刊	2025	Patterns	The inadequacy of offline large language model evaluations: A need to account for personalization in model behavior		注意文章体裁	10.1016/j.patter.2025.101397	https://doi.org/10.1016/j.patter.2025.101397
+LM804	评测与可靠性	会议	2024	ICLR	AgentBench: Evaluating LLMs as Agents				https://iclr.cc/virtual/2024/poster/17388
+LM805	评测与可靠性	会议	2024	ICLR	WebArena: A Realistic Web Environment for Building Autonomous Agents				https://iclr.cc/virtual/2024/poster/17826
+LM806	评测与可靠性	会议	2026	ICLR	RewardBench 2: Advancing Reward Model Evaluation				https://iclr.cc/virtual/2026/poster/10008221
+LM807	评测与可靠性	会议	2024	NeurIPS	AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents		Datasets and Benchmarks Track		https://neurips.cc/virtual/2024/poster/97853
+LM808	评测与可靠性	会议	2025	NeurIPS	Mind2Web 2: Evaluating Agentic Search with Agent-as-a-Judge		Datasets and Benchmarks Track		https://neurips.cc/virtual/2025/poster/121798
+LM809	评测与可靠性	会议	2026	NeurIPS	WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents		Evaluations and Datasets Track		https://neurips.cc/virtual/2026/poster/139782
+LM810	评测与可靠性	Findings	2024	FINDINGS-ACL	Chain-of-Verification Reduces Hallucination in Large Language Models			10.18653/v1/2024.findings-acl.212	https://aclanthology.org/2024.findings-acl.212/
+LM811	评测与可靠性	会议	2025	ACL	AgentGym: Evaluating and Training Large Language Model-based Agents across Diverse Environments			10.18653/v1/2025.acl-long.1355	https://aclanthology.org/2025.acl-long.1355/
+LM812	评测与可靠性	Findings	2026	FINDINGS-EMNLP	EnterpriseBench: Benchmarking LLM Agents on Enterprise-Level Strategic Reasoning and Decision-Making			10.18653/2026.findings-emnlp.932	https://aclanthology.org/2026.findings-emnlp.932/
+LM813	评测与可靠性	期刊	2026	Nature	Evaluating large language models for accuracy incentivizes hallucinations			10.1038/s41586-026-10549-w	https://doi.org/10.1038/s41586-026-10549-w
+LM814	评测与可靠性	期刊	2024	Nature	Detecting hallucinations in large language models using semantic entropy			10.1038/s41586-024-07421-0	https://doi.org/10.1038/s41586-024-07421-0
+LM815	评测与可靠性	期刊	2024	Nature	Larger and more instructable language models become less reliable			10.1038/s41586-024-07930-y	https://doi.org/10.1038/s41586-024-07930-y
+LM816	评测与可靠性	期刊	2025	Science Advances	Source framing triggers systematic bias in large language models			10.1126/sciadv.adz2924	https://doi.org/10.1126/sciadv.adz2924
