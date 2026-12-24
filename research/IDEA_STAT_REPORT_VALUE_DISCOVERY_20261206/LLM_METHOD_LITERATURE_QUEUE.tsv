@@ -21,3 +21,4 @@ LLM019	D04	The Emergence of Economic Rationality of GPT	PNAS 2023	10.1073/pnas.2
 LLM020	D05	STEER: Assessing the Economic Rationality of Large Language Models	ICML 2024	https://proceedings.mlr.press/v235/raman24b.html	基础	沿用上一轮候选题录，待逐篇复核
 LLM021	综述	Mechanism Design Meets Large Language Models: Foundations and Frontiers	Statistical Learning and Data Science	10.1016/j.slads.2026.100033	仅索引参考	沿用上一轮候选题录，待逐篇复核
 XD01	XD01	Datamart-Agent: LLM-Driven Game-Theoretic Agent for Data Marketplace Modeling	ACL Findings 2026	https://aclanthology.org/2026.findings-acl.1628/	用户本轮选择例外	PARTIAL_TEXT_CHECKED；reviews/XD01_CN.md；均衡定义及代码待核
+LLM022		LLM Strategic Reasoning: Agentic Study through Behavioral Game Theory	NeurIPS 2025	https://proceedings.neurips.cc/paper_files/paper/2025/file/54b13427fc2c9180f85c3d76cdcf076e-Paper-Conference.pdf	主会	PARTIAL_TEXT_CHECKED reviews/LLM022_CN.md
