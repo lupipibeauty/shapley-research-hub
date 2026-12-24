@@ -376,3 +376,6 @@ R42原始关系表，4种局部关联覆盖（同A行为、同样本数），SQL
 
 ## 2026-12-24 行为博弈的分工
 Level-k 与 CH 比较策略信念，QRE 是随机回应相互一致的均衡，CH 加 Logit 仍可不满足 QRE。偏好与风险评价可进入收益，学习模型描述跨轮变化。LLM 对照线索：CHBench 2508.11944、QRE 2603.10029、What Do LLMs Want?、Playing repeated games with large language models、Rethinking Prospect Theory for LLMs。检索定位，非计量综述。区分披露改变回报、信念与反应噪声，未改模型。
+
+## 2026-12-24 速读范围判断
+主队列123条中63条摘要核验、32条部分原文、5条模型或证明核查。另有方法队列23条。先比较贡献前披露如何同时改变交表和购买，再判断LLM作为模拟参与者或受托评价方的作用。补检线索 Strategic information revelation in fundraising 及 arXiv 2611.11714，尚未做全文对标或跨库去重。无新增精读准入或模型变更。
