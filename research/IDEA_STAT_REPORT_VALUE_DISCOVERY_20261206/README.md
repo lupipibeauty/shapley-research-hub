@@ -124,3 +124,6 @@
 
 ## 2026-12-23 双线精读
 [规则 V1.3](RESEARCH_GUARDRAILS_V1.3_CN.md) · [LLM 文献队列](LLM_METHOD_LITERATURE_QUEUE.tsv) · [LLM002 最终精读](reviews/LLM002_CN.md)。共同生产事前评价主线不变；本篇作为理论建模方法参考，未确认新机制。
+
+## 2026-12-24 XD01
+[Datamart-Agent 第一轮精读](reviews/XD01_CN.md)。方法参考；理论标签与代码待核。主线与V1.3不变。
