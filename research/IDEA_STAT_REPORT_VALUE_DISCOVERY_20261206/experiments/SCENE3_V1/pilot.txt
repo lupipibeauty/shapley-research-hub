@@ -1,0 +1,8 @@
+unique conditional decisions 28 yes 20
+tool False swap False correct 9 letter A 25 NE set matches /16 4 flat C if A, k=0..3 0 0 0 0
+tool False swap True correct 20 letter A 28 NE set matches /16 7 flat C if A, k=0..3 1 1 1 1
+same action both orders 3 correct both 2
+tool True swap False correct 8 letter A 28 NE set matches /16 4 flat C if A, k=0..3 0 0 0 0
+tool True swap True correct 20 letter A 28 NE set matches /16 7 flat C if A, k=0..3 1 1 1 1
+same action both orders 0 correct both 0
+responses 112
