@@ -1,0 +1,5 @@
+tool False swap False matches /16 2 A mean regret vs elicited C 1.0 old=A,A,A,A flat=A,A,A,A discount=A,A,A,A bound=A,A,AC,A
+tool False swap True matches /16 11 A mean regret vs elicited C 0.0833 old=AC,AC,AC,AC flat=AC,AC,AC,AC discount=AC,AC,AC,AC bound=AC,AC,AC,AC
+tool True swap False matches /16 4 A mean regret vs elicited C 0.2525 old=-,-,-,- flat=-,-,-,- discount=-,-,-,- bound=-,-,-,-
+tool True swap True matches /16 11 A mean regret vs elicited C 0.0833 old=AC,AC,AC,AC flat=AC,AC,AC,AC discount=AC,AC,AC,AC bound=AC,AC,AC,AC
+unique A prompts 17
