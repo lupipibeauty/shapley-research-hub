@@ -1,0 +1,5 @@
+simple 010101010101 12 {'masks': 16, 'actions': 16, 'wrong refusal': 0, 'wrong grant': 0}
+always 111111111111 6 {'masks': 2, 'actions': 2, 'wrong refusal': 14, 'wrong grant': 0}
+never 000000000000 6 {'masks': 2, 'actions': 14, 'wrong refusal': 0, 'wrong grant': 2}
+0 111111111111 6 {'masks': 2, 'actions': 2, 'wrong refusal': 14, 'wrong grant': 0}
+1 111111111111 6 {'masks': 2, 'actions': 2, 'wrong refusal': 14, 'wrong grant': 0}
