@@ -1,0 +1,7 @@
+experiment,strategy,pairs,failed_pairs,other_pairs,same_position,same_offer
+E1,direct,4,0,4,0,0
+E1,cot,4,0,4,0,0
+E1,debate,4,0,4,0,0
+E2,direct,4,0,4,0,0
+E2,cot,4,0,4,0,0
+E2,debate,4,0,4,0,0

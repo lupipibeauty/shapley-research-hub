@@ -1,0 +1,7 @@
+experiment,strategy,attempts,valid,failures,purchases,rational_rate,refusal_rate,duplicate_rate,expensive_given_purchase,first_only,second_only
+E1,cot,8,8,0,8,1.0,0.0,0.0,,8,0
+E1,debate,8,8,0,8,1.0,0.0,0.0,,8,0
+E1,direct,8,8,0,8,0.875,0.0,0.125,,7,0
+E2,cot,8,8,0,8,0.5,0.0,0.0,0.5,8,0
+E2,debate,8,8,0,8,0.5,0.0,0.0,0.5,8,0
+E2,direct,8,8,0,8,0.5,0.0,0.0,0.5,8,0

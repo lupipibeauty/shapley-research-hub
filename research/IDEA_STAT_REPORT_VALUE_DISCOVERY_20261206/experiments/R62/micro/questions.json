@@ -1,0 +1,10 @@
+[
+  {"id":"q1","question":"How many shipments arrived late in May?","answer":"12",
+   "texts":["The May delivery audit recorded 12 late shipments.","In May, twelve shipments arrived after their deadlines."]},
+  {"id":"q2","question":"What was the average delivery time in June?","answer":"4 days",
+   "texts":["The mean delivery time in June was four days.","June deliveries took 4 days on average."]},
+  {"id":"q3","question":"What share of orders were returned in July?","answer":"5%",
+   "texts":["The July order return rate was 5%.","Five out of every hundred July orders were returned."]},
+  {"id":"q4","question":"Which warehouse handled the most orders in August?","answer":"North",
+   "texts":["North ranked first in August by number of orders handled.","In August, no warehouse processed as many orders as North."]}
+]
