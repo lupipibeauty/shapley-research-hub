@@ -1,5 +1,7 @@
 # 研究执行 README（2026-12-06 起）
 
+**Codex 研究知识入口（2026-12-27）**　[按需读取的知识库](knowledge/README.md) · [当前进度与下一步](knowledge/CURRENT_STATE_CN.md) · [项目级 AGENTS.md](AGENTS.md)。新会话先读入口，再按任务加载理论、方法或实验文件；保留原始研究证据和历史版本。
+
 **2026-12-26 当前进度**　[R62 研究交接](experiments/R62/README.md) · [Codex 任务单](experiments/R62/CODEX.md) · [运行说明](experiments/R62/README_CN.md)。代码先复现 Info Bazaar 表 1，理论共读仍从 SR127 开始。
 
 **R61 阶段记录**　[R61 阶段回顾与共读计划](experiments/R61/README.md) · [三个经济基准及证明](experiments/R61/BENCHMARKS_CN.md)。四项性质暂时保留，下一篇 SR127。沿用 V1.3 和 V0.8 草稿。
