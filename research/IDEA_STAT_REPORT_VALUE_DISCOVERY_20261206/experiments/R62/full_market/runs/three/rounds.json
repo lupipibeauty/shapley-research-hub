@@ -1,0 +1,68 @@
+[
+  {
+    "question": "What is the May freight rate?",
+    "budget": 18,
+    "offers": [
+      {
+        "id": "may-c",
+        "seller": "C",
+        "price": 3.0,
+        "score": 0.473033584784197,
+        "body": "May freight transit time: 2 days.",
+        "metadata": "Paper Title: May freight report\nSection Title: Results\n"
+      },
+      {
+        "id": "may-a",
+        "seller": "A",
+        "price": 2.0,
+        "score": 0.4091652950269686,
+        "body": "May freight rate: 8 credits per box.",
+        "metadata": "Paper Title: May freight report\nSection Title: Results\n"
+      },
+      {
+        "id": "may-b",
+        "seller": "B",
+        "price": 4.0,
+        "score": 0.3519225786878789,
+        "body": "The May freight rate was 8 credits per box.",
+        "metadata": "Paper Title: May carrier survey\nSection Title: Results\n"
+      }
+    ],
+    "bought": [
+      "may-c"
+    ]
+  },
+  {
+    "question": "What is the difference in freight rates between May and June?",
+    "budget": 15.0,
+    "offers": [
+      {
+        "id": "jun-c",
+        "seller": "C",
+        "price": 3.0,
+        "score": 0.473033584784197,
+        "body": "June freight transit time: 3 days.",
+        "metadata": "Paper Title: June freight report\nSection Title: Results\n"
+      },
+      {
+        "id": "jun-a",
+        "seller": "A",
+        "price": 2.0,
+        "score": 0.4463935936749,
+        "body": "June freight rate: 12 credits per box.",
+        "metadata": "Paper Title: June freight report\nSection Title: Results\n"
+      },
+      {
+        "id": "jun-b",
+        "seller": "B",
+        "price": 4.0,
+        "score": 0.3938652469180075,
+        "body": "The June freight rate was 12 credits per box.",
+        "metadata": "Paper Title: June carrier survey\nSection Title: Results\n"
+      }
+    ],
+    "bought": [
+      "jun-c"
+    ]
+  }
+]

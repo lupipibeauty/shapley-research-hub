@@ -1,0 +1,8 @@
+{
+  "question": "How many shipments arrived late in May?",
+  "budget": 100,
+  "offers": [
+    {"id":"A","visible":"The May delivery audit recorded 12 late shipments.","price":10},
+    {"id":"B","visible":"In May, twelve shipments arrived after their deadlines.","price":30}
+  ]
+}

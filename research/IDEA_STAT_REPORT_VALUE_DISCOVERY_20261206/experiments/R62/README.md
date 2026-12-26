@@ -1,5 +1,7 @@
 # R62　Codex 研究交接与 Info Bazaar 复现
 
+2026-12-27 · [完整市场最小复现、中文报告和逐笔记录](full_market/README.md)
+
 2026-12-26 · [项目入口](../../README.md) · [V1.3](../../RESEARCH_GUARDRAILS_V1.3_CN.md) · [可复制的任务单](CODEX.md) · [运行说明](README_CN.md)
 
 ## E1、E2 微观购买实验

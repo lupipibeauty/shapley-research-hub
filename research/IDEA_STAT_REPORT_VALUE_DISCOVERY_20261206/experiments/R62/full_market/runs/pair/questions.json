@@ -1,0 +1,17 @@
+[
+  {
+    "buyer_name": "buyer",
+    "question": "What is the May freight rate?",
+    "question_type": "specific",
+    "gold_block_id": null,
+    "gold_block": {
+      "document_id": "may-a",
+      "document_title": "May freight report",
+      "section_title": "Results",
+      "publication_date": "2026",
+      "token_start": 0,
+      "token_end": 7,
+      "content": "May freight rate: 8 credits per box."
+    }
+  }
+]

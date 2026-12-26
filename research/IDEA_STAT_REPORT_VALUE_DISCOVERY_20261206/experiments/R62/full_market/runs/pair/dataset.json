@@ -1,0 +1,218 @@
+{
+  "may-a": {
+    "blocks": [
+      {
+        "document_id": "may-a",
+        "document_title": "May freight report",
+        "section_title": "Results",
+        "publication_date": "2026",
+        "token_start": 0,
+        "token_end": 7,
+        "content": "May freight rate: 8 credits per box."
+      }
+    ],
+    "metadata": {
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "A",
+            "display_name": "A",
+            "orcid": "",
+            "works_count": 1,
+            "cited_by_count": 4
+          },
+          "institutions": [
+            {
+              "id": "inst-A",
+              "display_name": "Institute A",
+              "ror": "",
+              "country_code": "CN",
+              "type": "research"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "jun-a": {
+    "blocks": [
+      {
+        "document_id": "jun-a",
+        "document_title": "June freight report",
+        "section_title": "Results",
+        "publication_date": "2026",
+        "token_start": 0,
+        "token_end": 7,
+        "content": "June freight rate: 12 credits per box."
+      }
+    ],
+    "metadata": {
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "A",
+            "display_name": "A",
+            "orcid": "",
+            "works_count": 1,
+            "cited_by_count": 4
+          },
+          "institutions": [
+            {
+              "id": "inst-A",
+              "display_name": "Institute A",
+              "ror": "",
+              "country_code": "CN",
+              "type": "research"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "a-other": {
+    "blocks": [
+      {
+        "document_id": "a-other",
+        "document_title": "Warehouse",
+        "section_title": "Results",
+        "publication_date": "2026",
+        "token_start": 0,
+        "token_end": 4,
+        "content": "Storage capacity: 50 pallets."
+      }
+    ],
+    "metadata": {
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "A",
+            "display_name": "A",
+            "orcid": "",
+            "works_count": 1,
+            "cited_by_count": 4
+          },
+          "institutions": [
+            {
+              "id": "inst-A",
+              "display_name": "Institute A",
+              "ror": "",
+              "country_code": "CN",
+              "type": "research"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "may-b": {
+    "blocks": [
+      {
+        "document_id": "may-b",
+        "document_title": "May carrier survey",
+        "section_title": "Results",
+        "publication_date": "2026",
+        "token_start": 0,
+        "token_end": 9,
+        "content": "The May freight rate was 8 credits per box."
+      }
+    ],
+    "metadata": {
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "B",
+            "display_name": "B",
+            "orcid": "",
+            "works_count": 1,
+            "cited_by_count": 8
+          },
+          "institutions": [
+            {
+              "id": "inst-B",
+              "display_name": "Institute B",
+              "ror": "",
+              "country_code": "CN",
+              "type": "research"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "jun-b": {
+    "blocks": [
+      {
+        "document_id": "jun-b",
+        "document_title": "June carrier survey",
+        "section_title": "Results",
+        "publication_date": "2026",
+        "token_start": 0,
+        "token_end": 9,
+        "content": "The June freight rate was 12 credits per box."
+      }
+    ],
+    "metadata": {
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "B",
+            "display_name": "B",
+            "orcid": "",
+            "works_count": 1,
+            "cited_by_count": 8
+          },
+          "institutions": [
+            {
+              "id": "inst-B",
+              "display_name": "Institute B",
+              "ror": "",
+              "country_code": "CN",
+              "type": "research"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "b-other": {
+    "blocks": [
+      {
+        "document_id": "b-other",
+        "document_title": "Inventory",
+        "section_title": "Results",
+        "publication_date": "2026",
+        "token_start": 0,
+        "token_end": 5,
+        "content": "The depot contains 100 pallets."
+      }
+    ],
+    "metadata": {
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "B",
+            "display_name": "B",
+            "orcid": "",
+            "works_count": 1,
+            "cited_by_count": 8
+          },
+          "institutions": [
+            {
+              "id": "inst-B",
+              "display_name": "Institute B",
+              "ror": "",
+              "country_code": "CN",
+              "type": "research"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

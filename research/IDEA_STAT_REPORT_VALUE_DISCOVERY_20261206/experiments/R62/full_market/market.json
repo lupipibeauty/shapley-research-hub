@@ -1,0 +1,21 @@
+{
+  "source": "Synthetic freight bulletins, R62 full_market v1",
+  "vendors": [
+    {"id": "A", "price": 2, "blocks": [
+      ["may-a", "May freight report", "May freight rate: 8 credits per box.", "May"],
+      ["jun-a", "June freight report", "June freight rate: 12 credits per box.", "June"],
+      ["a-other", "Warehouse", "Storage capacity: 50 pallets.", null]
+    ]},
+    {"id": "B", "price": 4, "blocks": [
+      ["may-b", "May carrier survey", "The May freight rate was 8 credits per box.", "May"],
+      ["jun-b", "June carrier survey", "The June freight rate was 12 credits per box.", "June"],
+      ["b-other", "Inventory", "The depot contains 100 pallets.", null]
+    ]},
+    {"id": "C", "price": 3, "blocks": [
+      ["may-c", "May freight report", "May freight transit time: 2 days.", null],
+      ["jun-c", "June freight report", "June freight transit time: 3 days.", null],
+      ["c-other", "Personnel", "There are 5 drivers.", null]
+    ]}
+  ],
+  "facts": {"May": 8, "June": 12}
+}

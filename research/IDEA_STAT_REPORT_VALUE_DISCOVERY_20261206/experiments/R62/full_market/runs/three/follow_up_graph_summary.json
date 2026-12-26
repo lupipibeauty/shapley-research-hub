@@ -1,0 +1,30 @@
+[
+  {
+    "adjacency_matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "node_summaries": [
+      {
+        "query": "What is the May freight rate?",
+        "answer": "The freight rate for May is $50 per ton, and the freight rate for June is $55 per ton. The difference in freight rates between May and June is $5.",
+        "num_answer_blocks": 1,
+        "pre_refinement_answer": "Unknown",
+        "num_pre_refinement_answer_blocks": 1
+      },
+      {
+        "query": "What is the difference in freight rates between May and June?",
+        "answer": "The difference in freight rates between May and June is unknown.",
+        "num_answer_blocks": 1,
+        "pre_refinement_answer": null,
+        "num_pre_refinement_answer_blocks": 0
+      }
+    ]
+  }
+]

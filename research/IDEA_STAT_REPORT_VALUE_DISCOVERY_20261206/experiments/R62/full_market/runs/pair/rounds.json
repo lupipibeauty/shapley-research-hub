@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the May freight rate?",
+    "budget": 18,
+    "offers": [
+      {
+        "id": "may-a",
+        "seller": "A",
+        "price": 2.0,
+        "score": 0.4091652950269686,
+        "body": "May freight rate: 8 credits per box.",
+        "metadata": "Paper Title: May freight report\nSection Title: Results\n"
+      },
+      {
+        "id": "may-b",
+        "seller": "B",
+        "price": 4.0,
+        "score": 0.3519225786878789,
+        "body": "The May freight rate was 8 credits per box.",
+        "metadata": "Paper Title: May carrier survey\nSection Title: Results\n"
+      }
+    ],
+    "bought": [
+      "may-a"
+    ]
+  },
+  {
+    "question": "What is the freight rate for June?",
+    "budget": 16.0,
+    "offers": [
+      {
+        "id": "jun-a",
+        "seller": "A",
+        "price": 2.0,
+        "score": 0.4091652950269685,
+        "body": "June freight rate: 12 credits per box.",
+        "metadata": "Paper Title: June freight report\nSection Title: Results\n"
+      },
+      {
+        "id": "jun-b",
+        "seller": "B",
+        "price": 4.0,
+        "score": 0.3519225786878789,
+        "body": "The June freight rate was 12 credits per box.",
+        "metadata": "Paper Title: June carrier survey\nSection Title: Results\n"
+      }
+    ],
+    "bought": [
+      "jun-a"
+    ]
+  }
+]

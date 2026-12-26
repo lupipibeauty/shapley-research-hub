@@ -1,0 +1,16 @@
+{
+  "source_revision": "62e539900cc3d3d5fd76fef035d6de93bda77171",
+  "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+  "url": "http://127.0.0.1:8012/v1/chat/completions",
+  "temperature": 0,
+  "threads": 4,
+  "seed": 62,
+  "budget": 18,
+  "deadline": 12,
+  "question": "What is the May freight rate?",
+  "goal": "Compare May and June freight rates.",
+  "max_query_depth": 1,
+  "max_tokens": {"purchase": 96, "answer": 24, "follow_up": 20, "refine": 40},
+  "data": "market.json",
+  "seller_ids": ["A", "B"]
+}

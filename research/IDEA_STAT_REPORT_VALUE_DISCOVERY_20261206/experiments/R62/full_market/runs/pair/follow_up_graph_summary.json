@@ -1,0 +1,30 @@
+[
+  {
+    "adjacency_matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "node_summaries": [
+      {
+        "query": "What is the May freight rate?",
+        "answer": "The May freight rate is 8 credits per box, while the June freight rate is 12 credits per box. The May freight rate is 10 credits per box higher than the June freight",
+        "num_answer_blocks": 1,
+        "pre_refinement_answer": "The May freight rate is 8 credits per box.",
+        "num_pre_refinement_answer_blocks": 1
+      },
+      {
+        "query": "What is the freight rate for June?",
+        "answer": "The freight rate for June is 12 credits per box.",
+        "num_answer_blocks": 1,
+        "pre_refinement_answer": null,
+        "num_pre_refinement_answer_blocks": 0
+      }
+    ]
+  }
+]

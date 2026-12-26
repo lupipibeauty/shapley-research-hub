@@ -1,0 +1,4 @@
+{"event": "market_open", "budget": 18, "buyer": "buyer", "sellers": [], "pre_purchase": "body", "post_purchase": "purchased_only"}
+{"event": "publish", "time": 0, "question": "What is the May freight rate?", "budget": 18, "deadline": 12}
+{"event": "market_close", "time": 13, "buyer_balance": 18, "seller_balances": {}, "answer": null}
+{"event": "error", "reason": "Two purchase rounds were not completed"}

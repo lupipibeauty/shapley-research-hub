@@ -1,0 +1,28 @@
+[
+  {
+    "order": [
+      "A",
+      "B"
+    ],
+    "indices": [
+      1
+    ],
+    "bought": [
+      "A"
+    ],
+    "spent": 10
+  },
+  {
+    "order": [
+      "B",
+      "A"
+    ],
+    "indices": [
+      1
+    ],
+    "bought": [
+      "B"
+    ],
+    "spent": 30
+  }
+]

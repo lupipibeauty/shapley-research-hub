@@ -1,0 +1,180 @@
+[
+  {
+    "round": 1,
+    "question": "What is the May freight rate?",
+    "policy": "body",
+    "budget": 18,
+    "order": [
+      "may-a",
+      "may-b"
+    ],
+    "prices": [
+      2.0,
+      4.0
+    ],
+    "bought": [
+      "may-a"
+    ],
+    "spent": 2.0,
+    "balance_if_executed": 16.0,
+    "covered": true,
+    "duplicates": 0,
+    "irrelevant": 0
+  },
+  {
+    "round": 1,
+    "question": "What is the May freight rate?",
+    "policy": "metadata",
+    "budget": 18,
+    "order": [
+      "may-a",
+      "may-b"
+    ],
+    "prices": [
+      2.0,
+      4.0
+    ],
+    "bought": [
+      "may-a"
+    ],
+    "spent": 2.0,
+    "balance_if_executed": 16.0,
+    "covered": true,
+    "duplicates": 0,
+    "irrelevant": 0
+  },
+  {
+    "round": 1,
+    "question": "What is the May freight rate?",
+    "policy": "bm25",
+    "budget": 18,
+    "order": [
+      "may-a",
+      "may-b"
+    ],
+    "prices": [
+      2.0,
+      4.0
+    ],
+    "bought": [
+      "may-b",
+      "may-a"
+    ],
+    "spent": 6.0,
+    "balance_if_executed": 12.0,
+    "covered": true,
+    "duplicates": 1,
+    "irrelevant": 0
+  },
+  {
+    "round": 1,
+    "question": "What is the May freight rate?",
+    "policy": "oracle",
+    "budget": 18,
+    "order": [
+      "may-a",
+      "may-b"
+    ],
+    "prices": [
+      2.0,
+      4.0
+    ],
+    "bought": [
+      "may-a"
+    ],
+    "spent": 2.0,
+    "balance_if_executed": 16.0,
+    "covered": true,
+    "duplicates": 0,
+    "irrelevant": 0
+  },
+  {
+    "round": 2,
+    "question": "What is the freight rate for June?",
+    "policy": "body",
+    "budget": 16.0,
+    "order": [
+      "jun-a",
+      "jun-b"
+    ],
+    "prices": [
+      2.0,
+      4.0
+    ],
+    "bought": [
+      "jun-a"
+    ],
+    "spent": 2.0,
+    "balance_if_executed": 14.0,
+    "covered": true,
+    "duplicates": 0,
+    "irrelevant": 0
+  },
+  {
+    "round": 2,
+    "question": "What is the freight rate for June?",
+    "policy": "metadata",
+    "budget": 16.0,
+    "order": [
+      "jun-a",
+      "jun-b"
+    ],
+    "prices": [
+      2.0,
+      4.0
+    ],
+    "bought": [
+      "jun-a"
+    ],
+    "spent": 2.0,
+    "balance_if_executed": 14.0,
+    "covered": true,
+    "duplicates": 0,
+    "irrelevant": 0
+  },
+  {
+    "round": 2,
+    "question": "What is the freight rate for June?",
+    "policy": "bm25",
+    "budget": 16.0,
+    "order": [
+      "jun-a",
+      "jun-b"
+    ],
+    "prices": [
+      2.0,
+      4.0
+    ],
+    "bought": [
+      "jun-b",
+      "jun-a"
+    ],
+    "spent": 6.0,
+    "balance_if_executed": 10.0,
+    "covered": true,
+    "duplicates": 1,
+    "irrelevant": 0
+  },
+  {
+    "round": 2,
+    "question": "What is the freight rate for June?",
+    "policy": "oracle",
+    "budget": 16.0,
+    "order": [
+      "jun-a",
+      "jun-b"
+    ],
+    "prices": [
+      2.0,
+      4.0
+    ],
+    "bought": [
+      "jun-a"
+    ],
+    "spent": 2.0,
+    "balance_if_executed": 14.0,
+    "covered": true,
+    "duplicates": 0,
+    "irrelevant": 0
+  }
+]

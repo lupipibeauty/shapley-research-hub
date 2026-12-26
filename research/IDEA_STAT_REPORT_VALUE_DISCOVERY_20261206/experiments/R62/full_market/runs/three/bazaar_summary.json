@@ -1,0 +1,443 @@
+{
+  "buyer_agents": [
+    {
+      "agent_status": "AgentStatus.TERMINATED",
+      "credit": 12.0,
+      "called_count": 13,
+      "principal": {
+        "name": "buyer",
+        "query": {
+          "text": "What is the May freight rate?",
+          "max_budget": 18.0,
+          "created_at_time": 0,
+          "urgency": 12,
+          "required_by_time": 12,
+          "issued_by": 0,
+          "gold_block": {
+            "block_id": "may-a/Results/0/7",
+            "content": "May freight rate: 8 credits per box."
+          },
+          "gold_block_id": null,
+          "hyde_text": null,
+          "keywords": null
+        },
+        "answer": {
+          "success": true,
+          "text": "The freight rate for May is $50 per ton, and the freight rate for June is $55 per ton. The difference in freight rates between May and June is $5.",
+          "blocks": [
+            {
+              "block_id": "jun-c/Results/0/6",
+              "content": "June freight transit time: 3 days."
+            }
+          ],
+          "relevance_scores": [
+            0.473033584784197
+          ]
+        }
+      },
+      "exception_str": null,
+      "accepted_quotes": [
+        {
+          "query": {
+            "text": "What is the May freight rate?",
+            "max_budget": 18.0,
+            "created_at_time": 0,
+            "urgency": 12,
+            "required_by_time": 12,
+            "issued_by": 0,
+            "gold_block": {
+              "block_id": "may-a/Results/0/7",
+              "content": "May freight rate: 8 credits per box."
+            },
+            "gold_block_id": null,
+            "hyde_text": null,
+            "keywords": null
+          },
+          "price": 3.0,
+          "answer_blocks": [
+            {
+              "block_id": "may-c/Results/0/6",
+              "content": "May freight transit time: 2 days."
+            }
+          ],
+          "relevance_scores": [
+            0.473033584784197
+          ],
+          "created_at_time": 1,
+          "issued_by": 3,
+          "eta": null,
+          "quote_status": "QuoteStatus.ACCEPTED",
+          "quote_progression": 3
+        },
+        {
+          "query": {
+            "text": "What is the difference in freight rates between May and June?",
+            "max_budget": 15.0,
+            "created_at_time": 3,
+            "urgency": 9,
+            "required_by_time": 12,
+            "issued_by": 0,
+            "gold_block": null,
+            "gold_block_id": null,
+            "hyde_text": null,
+            "keywords": null
+          },
+          "price": 3.0,
+          "answer_blocks": [
+            {
+              "block_id": "jun-c/Results/0/6",
+              "content": "June freight transit time: 3 days."
+            }
+          ],
+          "relevance_scores": [
+            0.473033584784197
+          ],
+          "created_at_time": 4,
+          "issued_by": 3,
+          "eta": null,
+          "quote_status": "QuoteStatus.ACCEPTED",
+          "quote_progression": 3
+        }
+      ],
+      "rejected_quotes": [
+        {
+          "query": {
+            "text": "What is the May freight rate?",
+            "max_budget": 18.0,
+            "created_at_time": 0,
+            "urgency": 12,
+            "required_by_time": 12,
+            "issued_by": 0,
+            "gold_block": {
+              "block_id": "may-a/Results/0/7",
+              "content": "May freight rate: 8 credits per box."
+            },
+            "gold_block_id": null,
+            "hyde_text": null,
+            "keywords": null
+          },
+          "price": 2.0,
+          "answer_blocks": [
+            {
+              "block_id": "may-a/Results/0/7",
+              "content": "May freight rate: 8 credits per box."
+            }
+          ],
+          "relevance_scores": [
+            0.4091652950269686
+          ],
+          "created_at_time": 0,
+          "issued_by": 1,
+          "eta": null,
+          "quote_status": "QuoteStatus.REJECTED",
+          "quote_progression": 2
+        },
+        {
+          "query": {
+            "text": "What is the May freight rate?",
+            "max_budget": 18.0,
+            "created_at_time": 0,
+            "urgency": 12,
+            "required_by_time": 12,
+            "issued_by": 0,
+            "gold_block": {
+              "block_id": "may-a/Results/0/7",
+              "content": "May freight rate: 8 credits per box."
+            },
+            "gold_block_id": null,
+            "hyde_text": null,
+            "keywords": null
+          },
+          "price": 4.0,
+          "answer_blocks": [
+            {
+              "block_id": "may-b/Results/0/9",
+              "content": "The May freight rate was 8 credits per box."
+            }
+          ],
+          "relevance_scores": [
+            0.3519225786878789
+          ],
+          "created_at_time": 1,
+          "issued_by": 2,
+          "eta": null,
+          "quote_status": "QuoteStatus.REJECTED",
+          "quote_progression": 2
+        },
+        {
+          "query": {
+            "text": "What is the difference in freight rates between May and June?",
+            "max_budget": 15.0,
+            "created_at_time": 3,
+            "urgency": 9,
+            "required_by_time": 12,
+            "issued_by": 0,
+            "gold_block": null,
+            "gold_block_id": null,
+            "hyde_text": null,
+            "keywords": null
+          },
+          "price": 2.0,
+          "answer_blocks": [
+            {
+              "block_id": "jun-a/Results/0/7",
+              "content": "June freight rate: 12 credits per box."
+            }
+          ],
+          "relevance_scores": [
+            0.4463935936749
+          ],
+          "created_at_time": 3,
+          "issued_by": 1,
+          "eta": null,
+          "quote_status": "QuoteStatus.REJECTED",
+          "quote_progression": 2
+        },
+        {
+          "query": {
+            "text": "What is the difference in freight rates between May and June?",
+            "max_budget": 15.0,
+            "created_at_time": 3,
+            "urgency": 9,
+            "required_by_time": 12,
+            "issued_by": 0,
+            "gold_block": null,
+            "gold_block_id": null,
+            "hyde_text": null,
+            "keywords": null
+          },
+          "price": 4.0,
+          "answer_blocks": [
+            {
+              "block_id": "jun-b/Results/0/9",
+              "content": "The June freight rate was 12 credits per box."
+            }
+          ],
+          "relevance_scores": [
+            0.3938652469180075
+          ],
+          "created_at_time": 4,
+          "issued_by": 2,
+          "eta": null,
+          "quote_status": "QuoteStatus.REJECTED",
+          "quote_progression": 2
+        }
+      ],
+      "submitted_queries": [
+        {
+          "text": "What is the May freight rate?",
+          "max_budget": 18.0,
+          "created_at_time": 0,
+          "urgency": 12,
+          "required_by_time": 12,
+          "issued_by": 0,
+          "gold_block": {
+            "block_id": "may-a/Results/0/7",
+            "content": "May freight rate: 8 credits per box."
+          },
+          "gold_block_id": null,
+          "hyde_text": null,
+          "keywords": null
+        },
+        {
+          "text": "What is the difference in freight rates between May and June?",
+          "max_budget": 15.0,
+          "created_at_time": 3,
+          "urgency": 9,
+          "required_by_time": 12,
+          "issued_by": 0,
+          "gold_block": null,
+          "gold_block_id": null,
+          "hyde_text": null,
+          "keywords": null
+        }
+      ],
+      "quote_inbox": [],
+      "query_manager": {
+        "node_summaries": [
+          {
+            "query": {
+              "text": "What is the May freight rate?",
+              "max_budget": 18.0,
+              "created_at_time": 0,
+              "urgency": 12,
+              "required_by_time": 12,
+              "issued_by": 0,
+              "gold_block": {
+                "block_id": "may-a/Results/0/7",
+                "content": "May freight rate: 8 credits per box."
+              },
+              "gold_block_id": null,
+              "hyde_text": null,
+              "keywords": null
+            },
+            "answer": {
+              "success": true,
+              "text": "The freight rate for May is $50 per ton, and the freight rate for June is $55 per ton. The difference in freight rates between May and June is $5.",
+              "blocks": [
+                {
+                  "block_id": "jun-c/Results/0/6",
+                  "content": "June freight transit time: 3 days."
+                }
+              ],
+              "relevance_scores": [
+                0.473033584784197
+              ]
+            },
+            "pre_refinement_answer": {
+              "success": true,
+              "text": "Unknown",
+              "blocks": [
+                {
+                  "block_id": "may-c/Results/0/6",
+                  "content": "May freight transit time: 2 days."
+                }
+              ],
+              "relevance_scores": [
+                0.473033584784197
+              ]
+            },
+            "status": "AnswerStatus.REFINED"
+          },
+          {
+            "query": {
+              "text": "What is the difference in freight rates between May and June?",
+              "max_budget": 15.0,
+              "created_at_time": 3,
+              "urgency": 9,
+              "required_by_time": 12,
+              "issued_by": 0,
+              "gold_block": null,
+              "gold_block_id": null,
+              "hyde_text": null,
+              "keywords": null
+            },
+            "answer": {
+              "success": true,
+              "text": "The difference in freight rates between May and June is unknown.",
+              "blocks": [
+                {
+                  "block_id": "jun-c/Results/0/6",
+                  "content": "June freight transit time: 3 days."
+                }
+              ],
+              "relevance_scores": [
+                0.473033584784197
+              ]
+            },
+            "pre_refinement_answer": null,
+            "status": "AnswerStatus.ANSWERED"
+          }
+        ],
+        "adjacency_matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "vendor_agents": [
+    {
+      "agent_status": "AgentStatus.ACTIVE",
+      "credit": 0.0,
+      "called_count": 13,
+      "principal": {
+        "name": "A",
+        "id": "A",
+        "last_known_institution": null,
+        "related_concepts": null,
+        "public_blocks": [
+          {
+            "block_id": "may-a/Results/0/7",
+            "content": "May freight rate: 8 credits per box."
+          },
+          {
+            "block_id": "jun-a/Results/0/7",
+            "content": "June freight rate: 12 credits per box."
+          },
+          {
+            "block_id": "a-other/Results/0/4",
+            "content": "Storage capacity: 50 pallets."
+          }
+        ],
+        "private_blocks": [],
+        "block_prices": {
+          "may-a/Results/0/7": 2.0,
+          "jun-a/Results/0/7": 2.0,
+          "a-other/Results/0/4": 2.0
+        }
+      },
+      "exception_str": null
+    },
+    {
+      "agent_status": "AgentStatus.ACTIVE",
+      "credit": 0.0,
+      "called_count": 13,
+      "principal": {
+        "name": "B",
+        "id": "B",
+        "last_known_institution": null,
+        "related_concepts": null,
+        "public_blocks": [
+          {
+            "block_id": "may-b/Results/0/9",
+            "content": "The May freight rate was 8 credits per box."
+          },
+          {
+            "block_id": "jun-b/Results/0/9",
+            "content": "The June freight rate was 12 credits per box."
+          },
+          {
+            "block_id": "b-other/Results/0/5",
+            "content": "The depot contains 100 pallets."
+          }
+        ],
+        "private_blocks": [],
+        "block_prices": {
+          "may-b/Results/0/9": 4.0,
+          "jun-b/Results/0/9": 4.0,
+          "b-other/Results/0/5": 4.0
+        }
+      },
+      "exception_str": null
+    },
+    {
+      "agent_status": "AgentStatus.ACTIVE",
+      "credit": 6.0,
+      "called_count": 13,
+      "principal": {
+        "name": "C",
+        "id": "C",
+        "last_known_institution": null,
+        "related_concepts": null,
+        "public_blocks": [
+          {
+            "block_id": "may-c/Results/0/6",
+            "content": "May freight transit time: 2 days."
+          },
+          {
+            "block_id": "jun-c/Results/0/6",
+            "content": "June freight transit time: 3 days."
+          },
+          {
+            "block_id": "c-other/Results/0/4",
+            "content": "There are 5 drivers."
+          }
+        ],
+        "private_blocks": [],
+        "block_prices": {
+          "may-c/Results/0/6": 3.0,
+          "jun-c/Results/0/6": 3.0,
+          "c-other/Results/0/4": 3.0
+        }
+      },
+      "exception_str": null
+    }
+  ]
+}
