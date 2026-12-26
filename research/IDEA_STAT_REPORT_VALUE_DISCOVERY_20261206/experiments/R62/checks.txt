@@ -1,0 +1,12 @@
+test_abstain (test_market.Markets.test_abstain) ... ok
+test_access (test_market.Markets.test_access) ... ok
+test_authorizations (test_market.Markets.test_authorizations) ... ok
+test_distinct_documents (test_market.Markets.test_distinct_documents) ... ok
+test_invalid (test_market.Markets.test_invalid) ... ok
+test_no_funds (test_market.Markets.test_no_funds) ... ok
+test_payment (test_market.Markets.test_payment) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.321s
+
+OK

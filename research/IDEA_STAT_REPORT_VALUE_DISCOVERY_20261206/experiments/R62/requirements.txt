@@ -1,0 +1,7 @@
+Mesa==1.2.1
+nltk==3.10.4
+numpy==2.3.5
+rank-bm25==0.2.2
+scikit-learn==1.8.0
+scipy==1.17.0
+tiktoken==0.14.0

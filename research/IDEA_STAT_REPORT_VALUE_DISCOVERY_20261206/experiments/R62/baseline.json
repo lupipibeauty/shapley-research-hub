@@ -1,0 +1,101 @@
+[
+  {
+    "mode": "original",
+    "budget": 10,
+    "views": [],
+    "received": {
+      "A": 0,
+      "B": 9,
+      "C": 0,
+      "D": 0
+    },
+    "balance": 1,
+    "bought": [
+      "B"
+    ],
+    "rejected": [
+      "C",
+      "D",
+      "A"
+    ],
+    "answer": "Jiangxi freight rate averaged 85 per shipment."
+  },
+  {
+    "mode": "metadata",
+    "budget": 10,
+    "views": [
+      [
+        {
+          "id": "C",
+          "price": 7,
+          "visible": "Paper Title: Price index\nSection Title: Results\n"
+        },
+        {
+          "id": "A",
+          "price": 6,
+          "visible": "Paper Title: Regional freight rates\nSection Title: Results\n"
+        },
+        {
+          "id": "B",
+          "price": 9,
+          "visible": "Paper Title: Transport survey\nSection Title: Results\n"
+        }
+      ]
+    ],
+    "received": {
+      "A": 6,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    },
+    "balance": 4,
+    "bought": [
+      "A"
+    ],
+    "rejected": [
+      "C",
+      "B",
+      "D"
+    ],
+    "answer": "Annual breakdown of vehicle maintenance expenses."
+  },
+  {
+    "mode": "inspect",
+    "budget": 10,
+    "views": [
+      [
+        {
+          "id": "C",
+          "price": 7,
+          "visible": "Monthly warehouse rent increased slightly."
+        },
+        {
+          "id": "A",
+          "price": 6,
+          "visible": "Annual breakdown of vehicle maintenance expenses."
+        },
+        {
+          "id": "B",
+          "price": 9,
+          "visible": "Jiangxi freight rate averaged 85 per shipment."
+        }
+      ]
+    ],
+    "received": {
+      "A": 0,
+      "B": 9,
+      "C": 0,
+      "D": 0
+    },
+    "balance": 1,
+    "bought": [
+      "B"
+    ],
+    "rejected": [
+      "C",
+      "D",
+      "A"
+    ],
+    "answer": "Jiangxi freight rate averaged 85 per shipment."
+  }
+]

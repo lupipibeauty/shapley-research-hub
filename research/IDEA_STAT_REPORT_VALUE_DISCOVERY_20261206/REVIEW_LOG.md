@@ -433,3 +433,7 @@ R57基准中给定披露承诺与库存分布，C 主要推断报告价值。R54
 ## 2026-12-26　R61 统计生产特征与供数均衡
 
 [R61 阶段回顾与共读计划](experiments/R61/README.md) · [三个经济基准及证明](experiments/R61/BENCHMARKS_CN.md)。回溯 R36 至 R60。复核三项经济基准，10,560 种组合与上轮摘要一致。新增 SR127 至 SR130，原 A1、A2、A3、A4，定向查读。共读顺序 SR127、SR129、SR128、SR085，配读 SR130，再回 SR116 和 R60。
+
+## 2026-12-26　R62 受托评价与共同生产
+
+[R62 研究交接](experiments/R62/README.md) · [Codex 任务单](experiments/R62/CODEX.md) · [运行说明](experiments/R62/README_CN.md)。已核对 COLM 正式稿第3、4章与附录提示词，沿用 LLM003/A02。原项目选取模块附 MIT 许可。仓库布局复跑 7 项通过，baseline.json 和 64 种合成库存的完整结果与离线包一致。未调用真实模型。
