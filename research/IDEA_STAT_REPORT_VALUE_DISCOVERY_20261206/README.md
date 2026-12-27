@@ -1,6 +1,8 @@
 # 研究执行 README（2026-12-06 起）
 
-**2026-12-27 当前入口**　[统一模型 V0.9 与实验二](BASE_MODEL_V0.9_CN.md) · [每轮研究约束 V1.4](RESEARCH_GUARDRAILS_V1.4_CN.md) · [R63-C5 与 R64-3 核验](experiments/R65_0/README.md)。R65-0 已完成，下一步检验备用生产路径如何影响身份合并后的最优采购。
+**2026-12-27 当前入口**　[R65-1 与 R65-2](experiments/R65_1_2/README.md) 已完成单一关键授权者的确定性合同分析。下一步 R65-3 比较事前评价与条件合同。
+
+**R65-0 阶段入口**　[统一模型 V0.9 与实验二](BASE_MODEL_V0.9_CN.md) · [每轮研究约束 V1.4](RESEARCH_GUARDRAILS_V1.4_CN.md) · [R63-C5 与 R64-3 核验](experiments/R65_0/README.md)。R65-0 已完成，下一步检验备用生产路径如何影响身份合并后的最优采购。
 
 **2026-12-27　[R63–R64 阶段索引](experiments/R63_R64_20261227/README.md)**　[私人需求与披露证明](experiments/R63_R64_20261227/R63-C4.md) · [六表联合生产](experiments/R63_R64_20261227/R64-2C.md) · [实验与小型证据](experiments/R63_R64_20261227/REPRODUCE.md)。C4 在承诺授权、私人需求方向交叉等条件下给出完整披露利润和供数严格损失。真实订单只检验生产，不识别合同。
 

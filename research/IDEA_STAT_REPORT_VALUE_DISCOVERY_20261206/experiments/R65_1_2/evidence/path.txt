@@ -1,0 +1,15 @@
+all 105377 lost 1939 one 1482 left 457
+coarse available 1903 restored 1447 left 456
+seller months 1341 partial 133 zero residual 1019 unchanged 189
+           before      after
+market                      
+A       87.316854  25.864315
+B1      40.145459  12.179896
+B2      47.171394  13.684419
+C        0.000000   0.000000
+task score shrinks market
+A     1152
+B1     561
+B2     591
+dtype: int64
+distinct buyers both roles 1341

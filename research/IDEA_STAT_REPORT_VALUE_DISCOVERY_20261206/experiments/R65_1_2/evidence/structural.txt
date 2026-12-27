@@ -1,0 +1,7 @@
+focal 1939 rescued 1482 unreleased 457
+other exposure 4859 less than full 870 equal 3989
+rescues retaining exactly one private order 1212
+prior 1 focal mean rescue gain 0.30255088579471223 other mean rescue gain 0.30229479095381434 retained median 1.0
+prior 4 focal mean rescue gain 0.08443301927454577 other mean rescue gain 0.08218018805439088 retained median 1.0
+same count, impossible to restore by adding row with no extra independent source 103
+groups with unequal standalone increment from one previously unknown independent observation 3870 of 4215

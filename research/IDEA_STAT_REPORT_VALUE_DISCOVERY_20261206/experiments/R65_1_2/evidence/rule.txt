@@ -1,0 +1,12 @@
+table valid 96 of 96 valid_strict 84 wrong_strict 0 regret_valid_sum 0 unstable 0 valid_pairs 48
+regret_upper 0
+weights 96 of 96
+q 96 of 96
+out 96 of 96
+inside 96 of 96
+note valid 96 of 96 valid_strict 84 wrong_strict 0 regret_valid_sum 0 unstable 0 valid_pairs 48
+regret_upper 0
+weights 96 of 96
+q 96 of 96
+out 96 of 96
+inside 96 of 96
