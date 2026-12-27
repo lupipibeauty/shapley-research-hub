@@ -1,0 +1,13 @@
+own
+1    1157
+2     194
+3      53
+4      29
+dtype: int64
+no overlap 1 296
+yes overlap -1 281
+zero but both 202714
+orders at issue 582
+5 2 total 930347 positive 3787 disjoint + 1715 negative 2865 shared - 442
+7 3 total 923415 positive 4472 disjoint + 2500 negative 3611 shared - 591
+8 3 total 919706 positive 4279 disjoint + 2390 negative 3852 shared - 587

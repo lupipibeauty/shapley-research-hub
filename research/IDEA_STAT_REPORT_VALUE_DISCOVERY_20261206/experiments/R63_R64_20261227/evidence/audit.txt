@@ -1,0 +1,23 @@
+actual unique 75667 cross-checks 7852
+delta           -1       0     1
+intersection                    
+False         2423  720981  1715
+True           442  202714  2072
+groups 1 654
+groups -1 655
+                                    rows                  fine              coarse           
+                                    mean          sem     mean        sem     mean        sem
+mode       policy                                                                            
+horizontal same_actor          251340.24   279.053138  3796.07   2.585986  1423.17   0.498291
+           same_expected_rows  251651.94   279.668577  3802.06   2.419693  1423.05   0.492032
+mixed      same_actor          129461.71  1518.938847  2542.86  23.136739  1151.06   7.830590
+           same_expected_rows  249772.19  1484.578682  3730.25  15.046684  1394.20   3.178399
+vertical   same_actor          133520.93  4693.363388  1782.77  61.783377   613.10  21.354428
+           same_expected_rows  244923.22  3901.262969  3285.80  50.713505  1138.94  17.358000
+private            own                n            
+        median      mean median        mean
+trigger                                    
+0          1.0  2.874640  132.0  485.895812
+1          1.0  2.028881    5.0    5.884477
+seller residual raw True
+exact E vertical 1726.4640000000004 3372.0

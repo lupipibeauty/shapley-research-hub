@@ -1,0 +1,51 @@
+SHA256 967e41e04fc306fe604e2a693f488995a8b41e5047418f8a5c8e4abd6deca784
+orders 99441
+order_items 112650
+customers 99441
+sellers 3095
+products 32951
+order_payments 103886
+zone          0
+channel       0
+cat        1274
+arrived    2023
+dtype: int64 0
+support {'orig': 354851, 'matched': 314066, 'seller': 16995, 'logistics': 11308, 'payment': 60, 'category': 835, 'distinct_orders': 314066} unique 75667
+fine                 4215
+coarse               1460
+fine_orders        301281
+fallback_orders     12477
+dtype: int64
+          tests  drops  actors
+owner                         
+cat       56717   1937     374
+channel   19882   2690      56
+route     32721   2237    1446
+sid      114648   1939    1371
+          share                        external       
+           size      mean    median        mean median
+trigger                                               
+0        103438  0.034889  0.012048  483.021172  130.0
+1          1939  0.312604  0.200000    3.855596    4.0
+mixed delta           -1       0     1
+intersection                    
+False         2423  720981  1715
+True           442  202714  2072 301281 930347
+horizontal pairs    5512862
+pos         2400
+neg         2965
+dtype: int64
+          rows  sellers  users  joint_rows
+market                                    
+A       314066    16995  16995      314066
+B1      314066    16995  16995      154113
+B2      314066    16995  16995      159953
+C       314066    16995  16995           0
+                                    rows     fine   coarse   detailed  fallback
+mode       policy                                                              
+horizontal same_actor          251340.24  3796.07  1423.17  239685.75  11276.60
+           same_expected_rows  251651.94  3802.06  1423.05  240014.08  11259.34
+mixed      same_actor          129461.71  2542.86  1151.06  121124.86   7621.02
+           same_expected_rows  249772.19  3730.25  1394.20  238353.81  10998.55
+vertical   same_actor          133520.93  1782.77   613.10  128137.21   5253.74
+           same_expected_rows  244923.22  3285.80  1138.94  234949.99   9733.33
