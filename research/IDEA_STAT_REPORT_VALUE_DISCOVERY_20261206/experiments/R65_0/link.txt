@@ -1,0 +1,26 @@
+activation effect only value_sign    -1       0     1
+delta                         
+-1          2696     169     0
+ 0             0  923695     0
+ 1             0     156  3631
+col_0  False   True 
+delta               
+-1       169    2696
+ 0     64257  859438
+ 1       192    3595
+  market   tests  positive  negative    zero
+0      A  930347      3631      2696  924020
+1     B1  930347      1767      1320  927260
+2     B2  930347      1864      1376  927107
+3      C  930347         0         0  930347
+  month market  seller  dual  only_seller  only_buyer  logistics  payment  category  mixed_only_supply
+2018-08      A    1925  1925            0           0       1027        5        71               1103
+2018-08     B1    1925   954          971         971       1027        5        71               2074
+2018-08     B2    1925   971          954         954       1027        5        71               2057
+2018-08      C    1925     0         1925        1925       1027        5        71               3028
+        seller   dual  only_seller  only_buyer  logistics  payment  category  mixed_only_supply
+market                                                                                         
+A        16995  16995            0           0      11308       60       835              12203
+B1       16995   8394         8601        8601      11308       60       835              20804
+B2       16995   8601         8394        8394      11308       60       835              20597
+C        16995      0        16995       16995      11308       60       835              29198

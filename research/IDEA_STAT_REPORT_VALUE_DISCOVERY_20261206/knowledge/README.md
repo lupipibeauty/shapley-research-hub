@@ -18,7 +18,8 @@
 | [理论与建模](THEORY_CN.md) | 推导、设计经济实验、寻找理论贡献 |
 | [方法与文献](METHODS_CN.md) | 选择 LLM/ABM/行为理论/搜索/训练方法，寻找近邻论文 |
 | [实验工作手册](EXPERIMENTS_CN.md) | 复现、实验设计、测试、指标及信息权限 |
-| [V1.3 研究规则](../RESEARCH_GUARDRAILS_V1.3_CN.md) | 每轮适用，最新用户决定优先 |
+| [V1.4 研究规则](../RESEARCH_GUARDRAILS_V1.4_CN.md) | 每轮适用，最新用户决定优先 |
+| [统一模型 V0.9](../BASE_MODEL_V0.9_CN.md) | 当前基础模型、历史复用与实验二对照 |
 | [统一模型 V0.8](../BASE_MODEL_V0.8_DRAFT_CN.md) | 需要完整定义、时序和条件 |
 | [文献总表](../LITERATURE_QUEUE.tsv) · [LLM 专项表](../LLM_METHOD_LITERATURE_QUEUE.tsv) | 按主题查论文编号、原文与核验状态；更多历史方法由 [主 README](../README.md) 定位 |
 | [R61 阶段回顾](../experiments/R61/README.md) · [经济基准](../experiments/R61/BENCHMARKS_CN.md) | 证明、假设、数值复核及理论计划 |

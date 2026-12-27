@@ -1,5 +1,7 @@
 # 理论知识：生产、价值、贡献、市场
 
+**当前定义见 [V0.9](../BASE_MODEL_V0.9_CN.md)。** 第五节区分退出收益平移与类型排序反转。固定合同均衡保留直接用 R59，比较最优合同时另求实施同一配置所需的最低企业效用。不能从一对配置排序改变直接推出全局最优名单改变。
+
 来源：[V0.8](../BASE_MODEL_V0.8_DRAFT_CN.md)、[R51](../reviews/R51_THEORY_FRAMEWORK_20261218_CN.md)、[R53/R54](../reviews/R53_R54_STAGE_ARCHIVE_20261219_CN.md)、[R61](../experiments/R61/README.md)、[R61 证明](../experiments/R61/BENCHMARKS_CN.md)。这里是可检索摘要，推导与适用条件以原文件为准。
 
 ## 1. 统一市场

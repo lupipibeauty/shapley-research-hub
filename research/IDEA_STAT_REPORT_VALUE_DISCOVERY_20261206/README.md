@@ -1,5 +1,7 @@
 # 研究执行 README（2026-12-06 起）
 
+**2026-12-27 当前入口**　[统一模型 V0.9 与实验二](BASE_MODEL_V0.9_CN.md) · [每轮研究约束 V1.4](RESEARCH_GUARDRAILS_V1.4_CN.md) · [R63-C5 与 R64-3 核验](experiments/R65_0/README.md)。R65-0 已完成，下一步检验备用生产路径如何影响身份合并后的最优采购。
+
 **2026-12-27　[R63–R64 阶段索引](experiments/R63_R64_20261227/README.md)**　[私人需求与披露证明](experiments/R63_R64_20261227/R63-C4.md) · [六表联合生产](experiments/R63_R64_20261227/R64-2C.md) · [实验与小型证据](experiments/R63_R64_20261227/REPRODUCE.md)。C4 在承诺授权、私人需求方向交叉等条件下给出完整披露利润和供数严格损失。真实订单只检验生产，不识别合同。
 
 **Codex 研究知识入口（2026-12-27）**　[按需读取的知识库](knowledge/README.md) · [当前进度与下一步](knowledge/CURRENT_STATE_CN.md) · [项目级 AGENTS.md](AGENTS.md)。新会话先读入口，再按任务加载理论、方法或实验文件；保留原始研究证据和历史版本。
