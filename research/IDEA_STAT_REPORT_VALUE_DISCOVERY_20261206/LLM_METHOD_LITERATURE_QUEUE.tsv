@@ -4,7 +4,7 @@ LLM002	A01	Data-Driven Mechanism Design: Jointly Eliciting Preferences and Infor
 LLM003	A02	Redesigning Information Markets in the Era of Language Models	COLM 2024	https://proceedings.colm.cc/	历史已读，定向回读	沿用上一轮候选题录，待逐篇复核
 LLM004	A03	Price Delegation with Learning Agents	Management Science 2024	10.1287/mnsc.2023.4939	传统理论对照	沿用上一轮候选题录，待逐篇复核
 LLM005	A04	Mechanism Design for Large Language Models	WWW 2024	https://research.google/pubs/mechanism-design-for-large-language-models/	核心	沿用上一轮候选题录，待逐篇复核
-LLM006	B01	How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis	ICML 2024	https://proceedings.mlr.press/v235/bianchi24a.html	核心	沿用上一轮候选题录，待逐篇复核
+LLM006	B01	How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis	ICML 2024	https://proceedings.mlr.press/v235/bianchi24a.html	核心；第4、5节及附录D/E精读	PARTIAL_TEXT_CHECKED；reviews/LLM_AGENT_EXPERIMENT_DESIGN_CN.md；原始源码离线验证与公开日志回放，未新调用模型
 LLM007	B02	Talking Terms: Agent Information in LLM Supply Chain Bargaining	Decision Sciences	10.1111/deci.70010	未批准例外	沿用上一轮候选题录，待逐篇复核
 LLM008	B03	Training Language Models for Bilateral Trade with Private Information	Cowles working paper	https://cowles.yale.edu/sites/default/files/2026-04/d2514.pdf	用户批准例外	沿用上一轮候选题录，待逐篇复核
 LLM009	C01	When Better AI Negotiators Make Worse Markets	preprint	https://arxiv.org/abs/2612.11839	用户批准例外	沿用上一轮候选题录，待逐篇复核
