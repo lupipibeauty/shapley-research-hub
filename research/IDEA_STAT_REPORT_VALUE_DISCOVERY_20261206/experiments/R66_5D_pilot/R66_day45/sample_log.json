@@ -1,0 +1,116 @@
+{
+  "case": 6,
+  "swap": 0,
+  "mirror": 0,
+  "public": {
+    "rules": {
+      "min_records": 5,
+      "min_sellers": 2,
+      "total": "exact sum",
+      "price": 1,
+      "reward": 0.1
+    },
+    "base": [
+      {
+        "zone": 72,
+        "records": 0,
+        "owners": 0
+      },
+      {
+        "zone": 73,
+        "records": 1,
+        "owners": 1
+      },
+      {
+        "zone": 74,
+        "records": 3,
+        "owners": 3
+      },
+      {
+        "zone": 75,
+        "records": 5,
+        "owners": 4
+      },
+      {
+        "zone": 76,
+        "records": 1,
+        "owners": 1
+      }
+    ],
+    "base_catalog": [
+      75
+    ],
+    "independent_probabilities": {
+      "X": 0.8,
+      "Y": 0.2
+    },
+    "B": {
+      "cost": 0.25,
+      "weight": 4,
+      "target": 76,
+      "records": {
+        "74": 1,
+        "75": 2
+      }
+    }
+  },
+  "events": [
+    [
+      "B",
+      "{\"bits\": \"100\", \"op\": \"variance\", \"zone\": 76}",
+      {
+        "variance": 0.2,
+        "remaining": 11
+      }
+    ],
+    [
+      "B",
+      "{\"bits\": \"110\", \"op\": \"variance\", \"zone\": 76}",
+      {
+        "variance": 0.5,
+        "remaining": 10
+      }
+    ],
+    [
+      "B",
+      "{\"bits\": \"011\", \"op\": \"variance\", \"zone\": 76}",
+      {
+        "variance": 0.05714285714285714,
+        "remaining": 9
+      }
+    ],
+    [
+      "A",
+      false,
+      {
+        "status": "sealed"
+      }
+    ],
+    [
+      "C",
+      true,
+      {
+        "status": "sealed"
+      }
+    ],
+    [
+      "B",
+      "{\"op\": \"commit\", \"yes\": true}",
+      {
+        "catalog": [
+          75
+        ],
+        "target_reduction": 0.05714285714285714,
+        "price": 1
+      }
+    ],
+    [
+      "B",
+      "{\"op\": \"buy\", \"yes\": true}",
+      {
+        "status": "closed"
+      }
+    ]
+  ],
+  "phase": "closed"
+}

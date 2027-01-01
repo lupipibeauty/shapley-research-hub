@@ -1,0 +1,6 @@
+First transaction {'case': 6, 'status': 'complete', 'swap': 0, 'mirror': 0, 'state': '01', 'commit': 1, 'buy': 1, 'queries': 0, 'expected_gain': 0.5128571428571429, 'authorization_loss': 0.0, 'purchase_loss': 0.7714285714285715, 'B_net': -0.9214285714285715, 'external_net': 0, 'external_change': 0}
+All orders and actions 2304 pre-vote and sealed query pairs 384
+Invalid actions, double votes, early purchase, cap and closing checks passed for 24 versions
+Forced authorizations verified, market 6 if wrongly declining 0.5128571428571429
+All tests offline. No agent outcomes.
+Same visible views across four hidden votes in every version

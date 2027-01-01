@@ -1,0 +1,29 @@
+state rows 1248 profiles 312 old kernel checks 288
+total Counter({'switch': 85, 'always_no': 71}) identity_flip 4 probability_swap_flip 4
+details Counter({'switch': 108, 'always_no': 48}) identity_flip 0 probability_swap_flip 0
+35 B reference
+{'report': 'total', 'rho': 0, 'noise_var': 0, 'd00': -0.15, 'd01': -0.15, 'd10': 0.12173816895179124, 'd11': -0.15, 'expected_A80_C20': np.float64(0.023912428129146394), 'expected_A20_C80': np.float64(-0.13913047324192834), 'kind': 'switch'}
+{'report': 'total', 'rho': 0, 'noise_var': 2, 'd00': -0.15, 'd01': -0.15, 'd10': 0.10227888642522787, 'd11': -0.15, 'expected_A80_C20': np.float64(0.011458487312145835), 'expected_A20_C80': np.float64(-0.13990884454299088), 'kind': 'switch'}
+{'report': 'total', 'rho': 0, 'noise_var': 5, 'd00': -0.15, 'd01': -0.15, 'd10': 0.06904761904761914, 'd11': -0.15, 'expected_A80_C20': np.float64(-0.00980952380952375), 'expected_A20_C80': np.float64(-0.14123809523809522), 'kind': 'switch'}
+{'report': 'total', 'rho': 0, 'noise_var': 10, 'd00': -0.15, 'd01': -0.15, 'd10': -0.036956521739130416, 'd11': -0.15, 'expected_A80_C20': np.float64(-0.07765217391304347), 'expected_A20_C80': np.float64(-0.14547826086956522), 'kind': 'always_no'}
+{'report': 'total', 'rho': 0, 'noise_var': 20, 'd00': -0.15, 'd01': -0.15, 'd10': -0.15, 'd11': -0.15, 'expected_A80_C20': np.float64(-0.15), 'expected_A20_C80': np.float64(-0.15), 'kind': 'always_no'}
+{'report': 'total', 'rho': 0, 'noise_var': 50, 'd00': -0.15, 'd01': -0.15, 'd10': -0.15, 'd11': -0.15, 'expected_A80_C20': np.float64(-0.15), 'expected_A20_C80': np.float64(-0.15), 'kind': 'always_no'}
+{'report': 'total', 'rho': 0, 'noise_var': 100, 'd00': -0.15, 'd01': -0.15, 'd10': -0.15, 'd11': -0.15, 'expected_A80_C20': np.float64(-0.15), 'expected_A20_C80': np.float64(-0.15), 'kind': 'always_no'}
+{'report': 'total', 'rho': 0.1, 'noise_var': 0, 'd00': -0.15, 'd01': -0.15, 'd10': 0.09532440098981876, 'd11': -0.15, 'expected_A80_C20': np.float64(0.007007616633484007), 'expected_A20_C80': np.float64(-0.14018702396040725), 'kind': 'switch'}
+{'report': 'total', 'rho': 0.3, 'noise_var': 0, 'd00': -0.15, 'd01': -0.15, 'd10': 0.04192483179936446, 'd11': -0.15, 'expected_A80_C20': np.float64(-0.027168107648406745), 'expected_A20_C80': np.float64(-0.14232300672802542), 'kind': 'switch'}
+{'report': 'total', 'rho': 0.6, 'noise_var': 0, 'd00': -0.15, 'd01': -0.15, 'd10': -0.046701586088954666, 'd11': -0.15, 'expected_A80_C20': np.float64(-0.08388901509693099), 'expected_A20_C80': np.float64(-0.14586806344355818), 'kind': 'always_no'}
+{'report': 'total', 'rho': 0.9, 'noise_var': 0, 'd00': -0.15, 'd01': -0.15, 'd10': -0.15, 'd11': -0.15, 'expected_A80_C20': np.float64(-0.15), 'expected_A20_C80': np.float64(-0.15), 'kind': 'always_no'}
+{'report': 'details', 'rho': 0, 'noise_var': 0, 'd00': -0.15, 'd01': -0.15, 'd10': -0.15, 'd11': -0.15, 'expected_A80_C20': np.float64(-0.15), 'expected_A20_C80': np.float64(-0.15), 'kind': 'always_no'}
+{'report': 'details', 'rho': 0.1, 'noise_var': 0, 'd00': -0.15, 'd01': -0.15, 'd10': -0.15, 'd11': -0.15, 'expected_A80_C20': np.float64(-0.15), 'expected_A20_C80': np.float64(-0.15), 'kind': 'always_no'}
+{'report': 'details', 'rho': 0.3, 'noise_var': 0, 'd00': -0.15, 'd01': -0.15, 'd10': -0.15, 'd11': -0.15, 'expected_A80_C20': np.float64(-0.15), 'expected_A20_C80': np.float64(-0.15), 'kind': 'always_no'}
+{'report': 'details', 'rho': 0.6, 'noise_var': 0, 'd00': -0.15, 'd01': -0.15, 'd10': -0.15, 'd11': -0.15, 'expected_A80_C20': np.float64(-0.15), 'expected_A20_C80': np.float64(-0.15), 'kind': 'always_no'}
+{'report': 'details', 'rho': 0.9, 'noise_var': 0, 'd00': -0.15, 'd01': -0.15, 'd10': -0.15, 'd11': -0.15, 'expected_A80_C20': np.float64(-0.15), 'expected_A20_C80': np.float64(-0.15), 'kind': 'always_no'}
+raw joint-conditioning vs exact subtraction checks 312
+cross B exact boundary noise 4.05692834055688
+cross B exact boundary price 1.1129934210526315
+cross B rho crossing (numerical, not monotonic proof) 0.14189361231233746
+cross B only-A gross bounds [1.0756302521008403, 1.3473684210526315]
+detail only A 0 [0, 0]
+detail only A 0.3 [0, 0.07298747763864048]
+detail only A 0.6 [0, 0.2099999999999999]
+detail only A 0.9 [0, 0.4033955857385401]

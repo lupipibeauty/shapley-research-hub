@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env*
+.venv/
+runs/
+manual.jsonl
+replay.jsonl
+period_id_crosswalk.csv
+scores.jsonl

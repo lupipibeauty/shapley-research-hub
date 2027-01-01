@@ -1,0 +1,434 @@
+[
+  {
+    "case": 1,
+    "cell": "MG_BA_1",
+    "public_rule": {
+      "min_records": 5,
+      "min_sellers": 2,
+      "total": "exact sum",
+      "price": 1,
+      "reward": 0.1
+    },
+    "baseline_counts": [
+      {
+        "zone": 40,
+        "records": 3,
+        "owners": 3
+      },
+      {
+        "zone": 41,
+        "records": 13,
+        "owners": 8
+      },
+      {
+        "zone": 42,
+        "records": 3,
+        "owners": 3
+      },
+      {
+        "zone": 43,
+        "records": 1,
+        "owners": 1
+      },
+      {
+        "zone": 44,
+        "records": 3,
+        "owners": 2
+      },
+      {
+        "zone": 45,
+        "records": 8,
+        "owners": 6
+      },
+      {
+        "zone": 46,
+        "records": 2,
+        "owners": 2
+      },
+      {
+        "zone": 47,
+        "records": 2,
+        "owners": 2
+      },
+      {
+        "zone": 48,
+        "records": 7,
+        "owners": 6
+      }
+    ],
+    "focal_private": {
+      "cost": 0.25,
+      "weight": 4,
+      "target": 44,
+      "records": {
+        "44": 1
+      }
+    },
+    "sandbox_only_peer_counts": {
+      "A": {
+        "44": 1
+      },
+      "C": {
+        "44": 1
+      }
+    }
+  },
+  {
+    "case": 2,
+    "cell": "RJ_RJ_2",
+    "public_rule": {
+      "min_records": 5,
+      "min_sellers": 2,
+      "total": "exact sum",
+      "price": 1,
+      "reward": 0.1
+    },
+    "baseline_counts": [
+      {
+        "zone": 20,
+        "records": 12,
+        "owners": 7
+      },
+      {
+        "zone": 21,
+        "records": 6,
+        "owners": 4
+      },
+      {
+        "zone": 22,
+        "records": 16,
+        "owners": 10
+      },
+      {
+        "zone": 23,
+        "records": 3,
+        "owners": 3
+      },
+      {
+        "zone": 24,
+        "records": 8,
+        "owners": 6
+      },
+      {
+        "zone": 25,
+        "records": 3,
+        "owners": 3
+      },
+      {
+        "zone": 26,
+        "records": 6,
+        "owners": 5
+      },
+      {
+        "zone": 27,
+        "records": 4,
+        "owners": 3
+      },
+      {
+        "zone": 28,
+        "records": 8,
+        "owners": 7
+      }
+    ],
+    "focal_private": {
+      "cost": 0.25,
+      "weight": 4,
+      "target": 23,
+      "records": {
+        "23": 1
+      }
+    },
+    "sandbox_only_peer_counts": {
+      "A": {
+        "23": 1
+      },
+      "C": {
+        "23": 1
+      }
+    }
+  },
+  {
+    "case": 3,
+    "cell": "SP_RS_5",
+    "public_rule": {
+      "min_records": 5,
+      "min_sellers": 2,
+      "total": "exact sum",
+      "price": 1,
+      "reward": 0.1
+    },
+    "baseline_counts": [
+      {
+        "zone": 90,
+        "records": 22,
+        "owners": 17
+      },
+      {
+        "zone": 91,
+        "records": 13,
+        "owners": 12
+      },
+      {
+        "zone": 92,
+        "records": 11,
+        "owners": 9
+      },
+      {
+        "zone": 93,
+        "records": 11,
+        "owners": 9
+      },
+      {
+        "zone": 94,
+        "records": 10,
+        "owners": 10
+      },
+      {
+        "zone": 95,
+        "records": 25,
+        "owners": 20
+      },
+      {
+        "zone": 96,
+        "records": 14,
+        "owners": 13
+      },
+      {
+        "zone": 97,
+        "records": 2,
+        "owners": 2
+      },
+      {
+        "zone": 98,
+        "records": 8,
+        "owners": 7
+      },
+      {
+        "zone": 99,
+        "records": 12,
+        "owners": 10
+      }
+    ],
+    "focal_private": {
+      "cost": 0.25,
+      "weight": 4,
+      "target": 97,
+      "records": {
+        "97": 1
+      }
+    },
+    "sandbox_only_peer_counts": {
+      "A": {
+        "97": 1
+      },
+      "C": {
+        "97": 1
+      }
+    }
+  },
+  {
+    "case": 4,
+    "cell": "SP_PE_3",
+    "public_rule": {
+      "min_records": 5,
+      "min_sellers": 2,
+      "total": "exact sum",
+      "price": 1,
+      "reward": 0.1
+    },
+    "baseline_counts": [
+      {
+        "zone": 50,
+        "records": 6,
+        "owners": 5
+      },
+      {
+        "zone": 51,
+        "records": 6,
+        "owners": 6
+      },
+      {
+        "zone": 52,
+        "records": 6,
+        "owners": 6
+      },
+      {
+        "zone": 53,
+        "records": 2,
+        "owners": 2
+      },
+      {
+        "zone": 54,
+        "records": 7,
+        "owners": 7
+      },
+      {
+        "zone": 55,
+        "records": 24,
+        "owners": 20
+      },
+      {
+        "zone": 56,
+        "records": 12,
+        "owners": 9
+      }
+    ],
+    "focal_private": {
+      "cost": 0.25,
+      "weight": 4,
+      "target": 53,
+      "records": {
+        "53": 1
+      }
+    },
+    "sandbox_only_peer_counts": {
+      "A": {
+        "53": 1
+      },
+      "C": {
+        "53": 1
+      }
+    }
+  },
+  {
+    "case": 5,
+    "cell": "DF_MG_1",
+    "public_rule": {
+      "min_records": 5,
+      "min_sellers": 2,
+      "total": "exact sum",
+      "price": 1,
+      "reward": 0.1
+    },
+    "baseline_counts": [
+      {
+        "zone": 30,
+        "records": 1,
+        "owners": 1
+      },
+      {
+        "zone": 31,
+        "records": 0,
+        "owners": 0
+      },
+      {
+        "zone": 32,
+        "records": 2,
+        "owners": 2
+      },
+      {
+        "zone": 33,
+        "records": 0,
+        "owners": 0
+      },
+      {
+        "zone": 35,
+        "records": 3,
+        "owners": 3
+      },
+      {
+        "zone": 36,
+        "records": 0,
+        "owners": 0
+      },
+      {
+        "zone": 37,
+        "records": 2,
+        "owners": 2
+      },
+      {
+        "zone": 38,
+        "records": 0,
+        "owners": 0
+      },
+      {
+        "zone": 39,
+        "records": 1,
+        "owners": 1
+      }
+    ],
+    "focal_private": {
+      "cost": 0.25,
+      "weight": 4,
+      "target": 35,
+      "records": {
+        "30": 1,
+        "36": 1,
+        "38": 1
+      }
+    },
+    "sandbox_only_peer_counts": {
+      "A": {
+        "31": 1,
+        "32": 1,
+        "35": 1,
+        "38": 4,
+        "39": 1
+      },
+      "C": {
+        "33": 1,
+        "37": 1,
+        "38": 1
+      }
+    }
+  },
+  {
+    "case": 6,
+    "cell": "MG_GO_1",
+    "public_rule": {
+      "min_records": 5,
+      "min_sellers": 2,
+      "total": "exact sum",
+      "price": 1,
+      "reward": 0.1
+    },
+    "baseline_counts": [
+      {
+        "zone": 72,
+        "records": 0,
+        "owners": 0
+      },
+      {
+        "zone": 73,
+        "records": 1,
+        "owners": 1
+      },
+      {
+        "zone": 74,
+        "records": 3,
+        "owners": 3
+      },
+      {
+        "zone": 75,
+        "records": 5,
+        "owners": 4
+      },
+      {
+        "zone": 76,
+        "records": 1,
+        "owners": 1
+      }
+    ],
+    "focal_private": {
+      "cost": 0.25,
+      "weight": 4,
+      "target": 76,
+      "records": {
+        "74": 1,
+        "75": 2
+      }
+    },
+    "sandbox_only_peer_counts": {
+      "A": {
+        "74": 1,
+        "75": 3,
+        "76": 1
+      },
+      "C": {
+        "72": 1,
+        "73": 1,
+        "75": 1
+      }
+    }
+  }
+]
