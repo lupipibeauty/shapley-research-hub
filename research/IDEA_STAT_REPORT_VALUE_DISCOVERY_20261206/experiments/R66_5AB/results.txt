@@ -1,0 +1,8 @@
+eligible cell-zone pairs [(1, 31), (2, 25), (3, 19)]
+selected [('MG_BA_1', 44, 2), ('RJ_RJ_2', 23, 2), ('PR_PR_4', 80, 2), ('RS_PR_1', 81, 2), ('SP_RS_5', 97, 3), ('PR_RJ_5', 21, 3), ('MG_MG_3', 37, 3), ('SP_PE_3', 53, 3), ('PR_PR_2', 85, 1), ('SC_PR_2', 87, 1), ('PR_PR_3', 86, 1), ('RJ_SC_1', 88, 1)]
+12 distinct cells / 36 distinct candidate sellers / 60 private worlds
+paired assignments 360 isolated role packets 1080
+settlement checks 3840 each in two submission orders
+change in sign of marginal own payoff across peer choices [((1, 'fixed'), 27), ((1, 'switch'), 33), ((2, 'fixed'), 19), ((2, 'switch'), 41), ((3, 'fixed'), 36), ((3, 'switch'), 24)]
+PASS: private fields, treatment pairing, invalid actions, sealed votes, accounting, reproducibility
+PASS: legacy kernel and published catalog comparisons 288
