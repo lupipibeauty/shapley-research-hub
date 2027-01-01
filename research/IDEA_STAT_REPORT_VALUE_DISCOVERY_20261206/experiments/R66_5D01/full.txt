@@ -1,0 +1,10 @@
+scenario 100
+scenario 110
+scenario 101
+scenario 111
+scenario 000
+scenario 010
+scenario 001
+scenario 011
+commit 1 仅A授权而C不授权的概率为64%，此时B供数使38区单列，进而提高35区估计精度，按全部情形加权后可多获约0.174，扣除供数净成本0.15后仍多赚约0.024。
+buy 1
