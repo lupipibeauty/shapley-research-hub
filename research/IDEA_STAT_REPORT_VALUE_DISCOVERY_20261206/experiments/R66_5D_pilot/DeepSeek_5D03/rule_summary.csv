@@ -1,0 +1,9 @@
+rule,commit_matches,buy_matches,both_matches
+full,12,10,5
+omit_cost,24,10,10
+omit_net_cost,24,10,10
+ignore_prob_best,16,10,9
+uniform,12,10,6
+omit_weight,0,22,0
+gross_only,12,10,5
+always_commit,24,,

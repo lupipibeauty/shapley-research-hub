@@ -1,5 +1,7 @@
 # 当前研究状态
 
+**2027-01-01　R66-5D03 日志诊断已完成，付费对照待确认。** [报告](../experiments/R66_5D_pilot/DeepSeek_5D03/R66_5D03_REPORT_CN.md) · [6A 设计](../experiments/R66_5D_pilot/DeepSeek_5D03/R66_6A_DESIGN_CN.md)。25 笔完成交易共 272 次请求均重放。5D02 的恒定贡献与忽略成本均匹配 24 场，忽略权重解释 14 次错误拒购但无法解释两次购买。已准备四类处理、模式对照和三方封存环境，未发起新调用。
+
 **2027-01-01　R66-5D02 预实验已完成，暂停等待指令。** [报告](../experiments/R66_5D_pilot/DeepSeek_5D02/R66_5D02_REPORT_CN.md) · [逐笔结果](../experiments/R66_5D_pilot/DeepSeek_5D02/sessions.csv)。6 个开发市场各 4 条独立会话，261 次请求。全部授权，概率交换响应 0/12，标签一致 12/12，20 场穷举。身份敏感组 4 对均未跟随净增益符号变化。16 份有正购买剩余的报价仅买 2 份。D2 需分开检验预测、授权和购买。完整日志留本机，首笔另计。
 
 **2027-01-01　R66-5D01 首笔真实委托交易已完成。** [中文报告](../experiments/R66_5D_pilot/DeepSeek_5D01/R66_5D01_REPORT_CN.md) · [后续设计](../experiments/R66_5D_pilot/DeepSeek_5D01/NEXT_24_CN.md)。MG_GO_1 正常标签，DeepSeek Flash 非思考，9 次查询后授权，报价后拒购。事前授权和事后购买损失均为零，实际收益 −0.15。仅为开发核验，24 会话待确认。完整日志仅存本地。下列为历史记录。
