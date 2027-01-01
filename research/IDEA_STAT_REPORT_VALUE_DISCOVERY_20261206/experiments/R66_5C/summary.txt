@@ -1,0 +1,16 @@
+largest Counter({'firms': 756, 'multi': 526, 'cells': 252})
+('full', 'one') {'no': 18711, 'identity': 936, 'nonlocal': 877, 'switch': 1553, 'yes': 134, 'tie': 2}
+('full', 'all') {'no': 2683, 'identity': 177, 'nonlocal': 0, 'switch': 304, 'yes': 36, 'tie': 1}
+('detail', 'one') {'no': 19605, 'identity': 477, 'nonlocal': 0, 'switch': 720, 'yes': 75}
+('detail', 'all') {'no': 2861, 'identity': 83, 'nonlocal': 0, 'switch': 142, 'yes': 20, 'tie': 1}
+{'example': ['DF_MG_1', [638, 858, 891], 858, 35, 4, 0.25, [-0.15, -0.15, 0.121738169, -0.15], Counter({35: 3, 32: 2, 37: 2, 30: 1, 39: 1}), Counter({35: 3, 32: 2, 37: 2, 30: 1, 39: 1}), [Counter({38: 4, 31: 1, 32: 1, 35: 1, 39: 1}), Counter({30: 1, 36: 1, 38: 1}), Counter({33: 1, 37: 1, 38: 1})], [(0.32727272727272727, 0.32727272727272727), (0.24324324324324326, 0.24324324324324326), (0.2689075630252101, 0.3368421052631579), (0.2882882882882883, 0.2882882882882883)]]}
+random Counter({'firms': 834, 'cells': 278, 'multi': 200})
+('full', 'one') {'no': 21031, 'identity': 367, 'nonlocal': 424, 'switch': 517, 'yes': 219, 'tie': 1}
+('full', 'all') {'no': 3180, 'identity': 79, 'nonlocal': 0, 'switch': 96, 'yes': 60}
+('detail', 'one') {'no': 21432, 'identity': 144, 'nonlocal': 0, 'switch': 183, 'yes': 153}
+('detail', 'all') {'no': 3228, 'identity': 58, 'nonlocal': 0, 'yes': 38, 'switch': 70}
+{'example': ['DF_DF_1', [638, 509, 1383], 638, 73, 4, 0.25, [0.0141025641, 0.1042485103, -0.0242323753, -0.0071428571], Counter({73: 2, 72: 2, 71: 1}), Counter({72: 2, 73: 1, 71: 1}), [Counter({71: 6, 70: 1, 72: 1}), Counter({70: 1}), Counter({70: 1, 71: 1})], [(0.358974358974359, 0.4), (0.28426395939086296, 0.34782608695652173), (0.3163841807909605, 0.34782608695652173), (0.24137931034482762, 0.2857142857142857)]]}
+largest one detail/full Counter({(False, False): 18838, (False, True): 842, (True, True): 711, (True, False): 9})
+largest all detail/full Counter({(False, False): 2701, (False, True): 181, (True, True): 123, (True, False): 19})
+random one detail/full Counter({(False, False): 21233, (False, True): 352, (True, True): 165, (True, False): 18})
+random all detail/full Counter({(False, False): 3205, (False, True): 61, (True, True): 35, (True, False): 35})
