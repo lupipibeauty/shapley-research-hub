@@ -1,0 +1,5 @@
+scenario 100
+scenario 110
+scenario 111
+commit 0 即使三家都授权，报告对35区的估计也没有改善，B授权还要净付0.15。
+buy 0
