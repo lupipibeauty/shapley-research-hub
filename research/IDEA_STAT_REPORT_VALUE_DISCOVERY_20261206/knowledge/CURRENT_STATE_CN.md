@@ -1,5 +1,7 @@
 # 当前研究状态
 
+**2027-01-02 R66-A4-1A/1B 第一版已完成。** [统一模型与战略行为基准](../experiments/R66_A4_1/REPORT_CN.md) · [48行离线结果](../experiments/R66_A4_1/benchmarks.csv) · [核验](../experiments/R66_A4_1/check.txt)。A1–A3 完整理论报告已从本地恢复至 [A1/A2](../theory/R66_A1_A2_Theory_CN.md)、[A3](../theory/R66_A3_Theory_CN.md)。A4-0阅读阶段结束。五类生产环境，120项状态收益核验，320个纯策略映射、135个QRE数值起点。ICH枚举纯路径，混合层及混合BNE待求；经验参数未拟合，真实LLM尚未新运行。下一轮A4-1C福利分解，随后A4-2分层选市场，原6A付费批次暂停。
+
 **2027-01-02 R66-A4-0 已启动。** [A1–A3交接及最新计划](../theory/R66_A1_A3_HANDOFF_CN.md)；[第一篇战略推理论文](../reviews/R66_A4_0_STRATEGIC_REASONING_CN.md)。历史原始档案未取得，摘要数字待复核。信息改善与推理能力分开；下一篇重复博弈。未调用付费模型。
 
 
