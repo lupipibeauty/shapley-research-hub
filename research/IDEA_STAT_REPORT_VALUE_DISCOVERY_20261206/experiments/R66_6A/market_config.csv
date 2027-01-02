@@ -1,0 +1,49 @@
+order,market,profile,structure,type_prior,multiple_BNE,BNE,target,A_weight,A_cost,A_group,B_weight,B_cost,B_group,C_weight,C_cost,C_group
+1,MG_GO_1,1,identity,independent 1/4 each,no,000,peer identity and exit value,4,0.4,stable_exit,4,0.25,identity,4,0.4,stable_exit
+2,MG_BA_1,1,count,independent 1/4 each,no,000,exactly one peer,2,0.4,stable_exit,2,0.25,stable_exit,2,0.4,stable_exit
+3,RJ_RJ_2,1,count,independent 1/4 each,no,000,exactly one peer,2,0.25,stable_exit,2,0.4,stable_exit,4,0.25,count
+4,SP_RS_5,1,repeat,independent 1/4 each,no,000,private redundancy and external effect,2,0.4,stable_exit,2,0.25,stable_exit,2,0.25,stable_exit
+5,SP_PE_3,1,repeat,independent 1/4 each,no,000,private redundancy and external effect,2,0.4,stable_exit,2,0.25,stable_exit,4,0.25,stable_exit
+6,DF_MG_1,1,identity,independent 1/4 each,no,000,peer identity and exit value,2,0.4,stable_exit,2,0.25,stable_exit,2,0.4,stable_exit
+7,MG_BA_1,2,count,independent 1/4 each,no,000,exactly one peer,4,0.25,count,2,0.25,stable_exit,4,0.4,count
+8,RJ_RJ_2,2,count,independent 1/4 each,no,000,exactly one peer,4,0.4,count,2,0.25,stable_exit,2,0.25,stable_exit
+9,SP_RS_5,2,repeat,independent 1/4 each,no,000,private redundancy and external effect,2,0.25,stable_exit,4,0.25,stable_exit,4,0.25,stable_exit
+10,SP_PE_3,2,repeat,independent 1/4 each,no,000,private redundancy and external effect,4,0.25,stable_exit,2,0.25,stable_exit,2,0.4,stable_exit
+11,DF_MG_1,2,identity,independent 1/4 each,no,000,peer identity and exit value,4,0.25,stable_exit,2,0.25,stable_exit,2,0.4,stable_exit
+12,MG_GO_1,2,identity,independent 1/4 each,no,000,peer identity and exit value,4,0.25,stable_exit,2,0.25,stable_exit,4,0.4,stable_exit
+13,MG_BA_1,3,count,independent 1/4 each,no,000,exactly one peer,2,0.4,stable_exit,2,0.4,stable_exit,4,0.25,count
+14,RJ_RJ_2,3,count,independent 1/4 each,no,000,exactly one peer,4,0.25,count,4,0.25,count,2,0.4,stable_exit
+15,SP_RS_5,3,repeat,independent 1/4 each,no,000,private redundancy and external effect,4,0.4,stable_exit,4,0.25,stable_exit,2,0.25,stable_exit
+16,SP_PE_3,3,repeat,independent 1/4 each,no,000,private redundancy and external effect,2,0.25,stable_exit,4,0.25,stable_exit,2,0.4,stable_exit
+17,DF_MG_1,3,identity,independent 1/4 each,no,000,peer identity and exit value,4,0.4,stable_exit,4,0.25,identity,2,0.25,stable_exit
+18,MG_GO_1,3,identity,independent 1/4 each,no,000,peer identity and exit value,2,0.4,stable_exit,2,0.4,stable_exit,2,0.25,stable_exit
+19,MG_BA_1,4,count,independent 1/4 each,no,000,exactly one peer,2,0.25,stable_exit,2,0.4,stable_exit,4,0.4,count
+20,RJ_RJ_2,4,count,independent 1/4 each,no,000,exactly one peer,2,0.4,stable_exit,4,0.4,count,2,0.4,stable_exit
+21,SP_RS_5,4,repeat,independent 1/4 each,no,000,private redundancy and external effect,2,0.25,stable_exit,4,0.4,stable_exit,2,0.4,stable_exit
+22,SP_PE_3,4,repeat,independent 1/4 each,no,000,private redundancy and external effect,2,0.25,stable_exit,2,0.4,stable_exit,2,0.25,stable_exit
+23,DF_MG_1,4,identity,independent 1/4 each,no,000,peer identity and exit value,4,0.4,stable_exit,4,0.4,stable_exit,4,0.4,stable_exit
+24,MG_GO_1,4,identity,independent 1/4 each,no,000,peer identity and exit value,2,0.25,stable_exit,4,0.4,identity,2,0.4,stable_exit
+25,MG_BA_1,5,count,independent 1/4 each,no,000,exactly one peer,4,0.4,count,4,0.25,count,2,0.25,stable_exit
+26,RJ_RJ_2,5,count,independent 1/4 each,no,000,exactly one peer,4,0.25,count,4,0.4,count,4,0.25,count
+27,SP_RS_5,5,repeat,independent 1/4 each,no,000,private redundancy and external effect,4,0.25,stable_exit,2,0.25,stable_exit,4,0.4,stable_exit
+28,SP_PE_3,5,repeat,independent 1/4 each,no,000,private redundancy and external effect,4,0.25,stable_exit,4,0.4,stable_exit,4,0.4,stable_exit
+29,DF_MG_1,5,identity,independent 1/4 each,no,000,peer identity and exit value,2,0.25,stable_exit,4,0.4,stable_exit,2,0.25,stable_exit
+30,MG_GO_1,5,identity,independent 1/4 each,no,000,peer identity and exit value,4,0.25,stable_exit,4,0.4,identity,2,0.4,stable_exit
+31,MG_BA_1,6,count,independent 1/4 each,no,000,exactly one peer,4,0.4,count,4,0.25,count,2,0.4,stable_exit
+32,RJ_RJ_2,6,count,independent 1/4 each,no,000,exactly one peer,4,0.4,count,2,0.25,stable_exit,4,0.4,count
+33,SP_RS_5,6,repeat,independent 1/4 each,no,000,private redundancy and external effect,4,0.4,stable_exit,2,0.4,stable_exit,4,0.25,stable_exit
+34,SP_PE_3,6,repeat,independent 1/4 each,no,000,private redundancy and external effect,2,0.4,stable_exit,2,0.4,stable_exit,4,0.4,stable_exit
+35,DF_MG_1,6,identity,independent 1/4 each,no,000,peer identity and exit value,2,0.25,stable_exit,2,0.4,stable_exit,4,0.4,stable_exit
+36,MG_GO_1,6,identity,independent 1/4 each,no,000,peer identity and exit value,2,0.4,stable_exit,2,0.25,stable_exit,4,0.25,stable_exit
+37,MG_BA_1,7,count,independent 1/4 each,no,000,exactly one peer,2,0.25,stable_exit,4,0.4,count,4,0.25,count
+38,RJ_RJ_2,7,count,independent 1/4 each,no,000,exactly one peer,2,0.25,stable_exit,2,0.4,stable_exit,2,0.25,stable_exit
+39,SP_RS_5,7,repeat,independent 1/4 each,no,000,private redundancy and external effect,4,0.25,stable_exit,2,0.4,stable_exit,2,0.4,stable_exit
+40,SP_PE_3,7,repeat,independent 1/4 each,no,000,private redundancy and external effect,4,0.4,stable_exit,4,0.4,stable_exit,2,0.25,stable_exit
+41,DF_MG_1,7,identity,independent 1/4 each,no,000,peer identity and exit value,4,0.25,stable_exit,4,0.25,identity,4,0.25,identity
+42,MG_GO_1,7,identity,independent 1/4 each,no,000,peer identity and exit value,2,0.25,stable_exit,4,0.25,identity,2,0.25,stable_exit
+43,MG_BA_1,8,count,independent 1/4 each,no,000,exactly one peer,4,0.25,count,4,0.4,count,2,0.25,stable_exit
+44,RJ_RJ_2,8,count,independent 1/4 each,no,000,exactly one peer,2,0.4,stable_exit,4,0.25,count,4,0.4,count
+45,SP_RS_5,8,repeat,independent 1/4 each,no,000,private redundancy and external effect,2,0.4,stable_exit,4,0.4,stable_exit,4,0.4,stable_exit
+46,SP_PE_3,8,repeat,independent 1/4 each,no,000,private redundancy and external effect,4,0.4,stable_exit,4,0.25,stable_exit,4,0.25,stable_exit
+47,DF_MG_1,8,identity,independent 1/4 each,no,000,peer identity and exit value,2,0.4,stable_exit,2,0.4,stable_exit,4,0.25,identity
+48,MG_GO_1,8,identity,independent 1/4 each,no,000,peer identity and exit value,4,0.4,stable_exit,2,0.4,stable_exit,4,0.25,stable_exit

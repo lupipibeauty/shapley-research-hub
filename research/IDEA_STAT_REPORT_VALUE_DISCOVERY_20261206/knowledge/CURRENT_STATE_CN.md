@@ -1,5 +1,7 @@
 # 当前研究状态
 
+**2027-01-02　R66-6A 分阶段运行暂停。** [报告](../experiments/R66_6A/R66_6A_REPORT_CN.md) · [三场案例](../experiments/R66_6A/REPRESENTATIVE_CASES_CN.md)。Flash low 与 T1.2 启动六场，三场完成，三场预测在 6144 tokens 截断，未补跑。15 份有效评价均与自身预测下的净增益一致。MG_GO_1 的 B 预测关键来源参与并贡献，实际独自承担成本。剩余 42 场未启动。优先研究同伴激励能否由私人反事实识别。
+
 **2027-01-02　R66-5D05 已完成，6A 真实多代理实验暂停待确认。** [诊断报告](../experiments/R66_5D_pilot/DeepSeek_5D05/R66_5D05_REPORT_CN.md) · [提示审查](../experiments/R66_5D_pilot/DeepSeek_5D05/PROMPT_AUDIT_CN.md)。24 场含 8 场复用，23 场完成，1 场本地写入失败未补跑。新组 48 行状态记录均正确。非思考组 3 场净增益误报，思考 low 加 T1.2 六场净增益与行动均正确。建议采用后者，先封存自主预测再评价和授权。未启动 6A 或 Pro。
 
 **2027-01-02　R66-5D04 八场验证已完成，6A 真实规模待确认。** [验证报告](../experiments/R66_5D_pilot/DeepSeek_5D04/R66_5D04_REPORT_CN.md) · [6A 正式设计](../experiments/R66_5D_pilot/DeepSeek_5D04/R66_6A_FINAL_DESIGN_CN.md)。T1.1 与通用计算器保留自主决策。非思考六场仍全部贡献，购买损失为零。思考两场随概率交换改变授权。6A 离线验证联合预测、同时授权及外部收益，72 种类型中 16 种敏感。付费多代理待确认，完整日志仅存本机。

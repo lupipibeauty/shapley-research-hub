@@ -1,0 +1,4 @@
+market,profile,structure,contributors,cost,purchases,base_catalog,catalog,new_items,external_net,profit,welfare,A_improvement,A_net,B_improvement,B_net,C_improvement,C_net
+MG_GO_1,1,identity,1,0.25,0,[75],[75],[],0,-0.1,-0.25,-0.006598240469208212,-0.0,0.0,-0.15,-0.02196293754289636,-0.0
+SP_RS_5,1,repeat,0,0.0,0,"[90, 91, 92, 93, 94, 95, 96, 98, 99]","[90, 91, 92, 93, 94, 95, 96, 98, 99]",[],0,0.0,0.0,0.0,-0.0,0.0,-0.0,0.0,-0.0
+SP_PE_3,1,repeat,0,0.0,0,"[50, 51, 52, 54, 55, 56]","[50, 51, 52, 54, 55, 56]",[],0,0.0,0.0,0.0,-0.0,0.0,-0.0,0.0,0.0
