@@ -1,0 +1,49 @@
+market,method,pA,pB,pC,expected_W,note
+threshold_1,L0,0.5,0.5,0.5,3.9642857142857135,illustrative historical rate .5; not estimated
+threshold_1,Level-1,0.5,0.5,0.5,5.2767857142857135,
+threshold_1,Level-2,0.5,0.5,0.5,5.2767857142857135,
+threshold_1,Level-3,0.5,0.5,0.5,5.2767857142857135,
+threshold_1,CH,0.5,0.5,0.5,4.978384293326566,"tau=1.5,K=4 illustrative"
+threshold_1,ICH-pure-1,0.5,0.5,0.5,4.978384293326566,all pure paths; mixed layers not solved
+threshold_1,QRE-1,0.4170220517819222,0.4170220517819226,0.41702205178192275,4.8256469894821254,"gamma=4; 27 starts, not exhaustive"
+threshold_1,BNE-pure-1,0.5,0.5,0.5,5.2767857142857135,all deterministic type maps enumerated
+threshold_2,L0,0.5,0.5,0.5,1.4196428571428568,illustrative historical rate .5; not estimated
+threshold_2,Level-1,0.5,0.5,0.5,2.7321428571428568,
+threshold_2,Level-2,0.5,0.5,0.5,2.7321428571428568,
+threshold_2,Level-3,0.5,0.5,0.5,2.7321428571428568,
+threshold_2,CH,0.5,0.5,0.5,2.433741436183709,"tau=1.5,K=4 illustrative"
+threshold_2,ICH-pure-1,0.5,0.5,0.5,2.433741436183709,all pure paths; mixed layers not solved
+threshold_2,QRE-1,0.4784831540991389,0.4784831540991389,0.4784831540991389,2.5072114665422736,"gamma=4; 27 starts, not exhaustive"
+threshold_2,BNE-pure-1,0.0,0.0,0.0,0.0,all deterministic type maps enumerated
+threshold_2,BNE-pure-2,0.5,0.5,0.5,2.7321428571428568,all deterministic type maps enumerated
+threshold_3,L0,0.5,0.5,0.5,-0.9375,illustrative historical rate .5; not estimated
+threshold_3,Level-1,0.5,0.5,0.5,0.375,
+threshold_3,Level-2,0.5,0.5,0.5,0.375,
+threshold_3,Level-3,0.5,0.5,0.5,0.375,
+threshold_3,CH,0.5,0.5,0.5,0.07659857904085254,"tau=1.5,K=4 illustrative"
+threshold_3,ICH-pure-1,0.11367673179396093,0.11367673179396093,0.11367673179396093,-0.3748451130534267,all pure paths; mixed layers not solved
+threshold_3,ICH-pure-2,0.2841918294849023,0.2841918294849023,0.2841918294849023,-0.3738287813354587,all pure paths; mixed layers not solved
+threshold_3,ICH-pure-3,0.34813499111900537,0.34813499111900537,0.34813499111900537,-0.3063431347766933,all pure paths; mixed layers not solved
+threshold_3,ICH-pure-4,0.37211367673179396,0.37211367673179396,0.37211367673179396,-0.26833034523544663,all pure paths; mixed layers not solved
+threshold_3,ICH-pure-5,0.5,0.5,0.5,0.07659857904085254,all pure paths; mixed layers not solved
+threshold_3,QRE-1,0.15281441018540448,0.15281441018540448,0.15281441018540448,-0.09425063063930209,"gamma=4; 27 starts, not exhaustive"
+threshold_3,BNE-pure-1,0.0,0.0,0.0,0.0,all deterministic type maps enumerated
+threshold_3,BNE-pure-2,0.5,0.5,0.5,0.375,all deterministic type maps enumerated
+A3_detail,L0,0.5,0.5,0.5,3.5818722943722947,illustrative historical rate .5; not estimated
+A3_detail,Level-1,0.5,1.0,1.0,4.770292207792208,
+A3_detail,Level-2,0.5,1.0,1.0,4.770292207792208,
+A3_detail,Level-3,0.5,1.0,1.0,4.770292207792208,
+A3_detail,CH,0.5,0.8863232682060391,0.8863232682060391,4.555518591586906,"tau=1.5,K=4 illustrative"
+A3_detail,ICH-pure-1,0.5,0.8863232682060391,0.8863232682060391,4.555518591586906,all pure paths; mixed layers not solved
+A3_detail,QRE-1,0.4963570598278825,0.7328209830514189,0.5530779077914713,4.138430816316611,"gamma=4; 27 starts, not exhaustive"
+A3_detail,BNE-pure-1,0.5,1.0,1.0,4.770292207792208,all deterministic type maps enumerated
+A3_total,L0,0.5,0.5,0.5,4.314071399293551,illustrative historical rate .5; not estimated
+A3_total,Level-1,0.5,1.0,0.0,4.574818840579711,
+A3_total,Level-2,0.5,1.0,0.0,4.574818840579711,
+A3_total,Level-3,0.5,1.0,0.0,4.574818840579711,
+A3_total,CH,0.5,0.8863232682060391,0.11367673179396093,4.505411952398887,"tau=1.5,K=4 illustrative"
+A3_total,ICH-pure-1,0.11367673179396093,0.8863232682060391,0.8863232682060391,4.421986358782394,all pure paths; mixed layers not solved
+A3_total,ICH-pure-2,0.5,0.8863232682060391,0.11367673179396093,4.505411952398887,all pure paths; mixed layers not solved
+A3_total,QRE-1,0.2538076169484644,0.8588634935719027,0.4920535581767423,4.248151266631675,"gamma=4; 27 starts, not exhaustive"
+A3_total,BNE-pure-1,0.0,1.0,1.0,4.628571428571429,all deterministic type maps enumerated
+A3_total,BNE-pure-2,0.5,1.0,0.0,4.574818840579711,all deterministic type maps enumerated
