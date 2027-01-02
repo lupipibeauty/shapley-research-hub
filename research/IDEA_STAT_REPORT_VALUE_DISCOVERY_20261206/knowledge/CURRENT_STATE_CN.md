@@ -1,5 +1,8 @@
 # 当前研究状态
 
+**2027-01-02 R66-A4-0 已启动。** [A1–A3交接及最新计划](../theory/R66_A1_A3_HANDOFF_CN.md)；[第一篇战略推理论文](../reviews/R66_A4_0_STRATEGIC_REASONING_CN.md)。历史原始档案未取得，摘要数字待复核。信息改善与推理能力分开；下一篇重复博弈。未调用付费模型。
+
+
 **2027-01-02　R66-6A 分阶段运行暂停。** [报告](../experiments/R66_6A/R66_6A_REPORT_CN.md) · [三场案例](../experiments/R66_6A/REPRESENTATIVE_CASES_CN.md)。Flash low 与 T1.2 启动六场，三场完成，三场预测在 6144 tokens 截断，未补跑。15 份有效评价均与自身预测下的净增益一致。MG_GO_1 的 B 预测关键来源参与并贡献，实际独自承担成本。剩余 42 场未启动。优先研究同伴激励能否由私人反事实识别。
 
 **2027-01-02　R66-5D05 已完成，6A 真实多代理实验暂停待确认。** [诊断报告](../experiments/R66_5D_pilot/DeepSeek_5D05/R66_5D05_REPORT_CN.md) · [提示审查](../experiments/R66_5D_pilot/DeepSeek_5D05/PROMPT_AUDIT_CN.md)。24 场含 8 场复用，23 场完成，1 场本地写入失败未补跑。新组 48 行状态记录均正确。非思考组 3 场净增益误报，思考 low 加 T1.2 六场净增益与行动均正确。建议采用后者，先封存自主预测再评价和授权。未启动 6A 或 Pro。
